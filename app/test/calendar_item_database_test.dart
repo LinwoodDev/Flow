@@ -57,6 +57,52 @@ void main() {
     },
   );
 
+  test(
+    'colors persist, join with events, expand, and reset to default',
+    () async {
+      final event = (await database.event.createEvent(
+        const Event(name: 'School', color: 0xff123456),
+      ))!;
+      final item = (await database.calendarItem.createCalendarItem(
+        RepeatingCalendarItem(
+          name: 'Math',
+          eventId: event.id,
+          color: 0xffabcdef,
+          start: DateTime(2026, 7, 20, 9),
+          count: 3,
+        ),
+      ))!;
+      final results = await database.calendarItem.getCalendarItems(
+        start: DateTime(2026, 7, 20),
+        end: DateTime(2026, 7, 24),
+      );
+      expect(results, hasLength(3));
+      expect(
+        results.map((entry) => entry.source.color),
+        everyElement(0xffabcdef),
+      );
+      expect(
+        results.map((entry) => entry.model!.color),
+        everyElement(0xff123456),
+      );
+      expect(
+        await database.calendarItem.updateCalendarItem(
+          item.copyWith(color: null),
+        ),
+        isTrue,
+      );
+      expect(
+        (await database.calendarItem.getCalendarItem(item.id!))!.color,
+        isNull,
+      );
+      expect(
+        await database.event.updateEvent(event.copyWith(color: null)),
+        isTrue,
+      );
+      expect((await database.event.getEvent(event.id!))!.color, isNull);
+    },
+  );
+
   test('expands daily recurrence with count and exceptions', () async {
     final start = DateTime(2026, 7, 20, 9);
     await database.calendarItem.createCalendarItem(

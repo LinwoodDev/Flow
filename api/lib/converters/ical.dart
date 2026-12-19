@@ -96,6 +96,9 @@ class ICalConverter {
               status: _parseEventStatus(value),
             );
             break;
+          case 'X-FLOW-COLOR':
+            currentItem = currentItem.copyWith(color: _parseColor(value));
+            break;
           case 'RRULE':
             final rrule = _parseRRule(value);
             if (rrule != null) {
@@ -128,6 +131,9 @@ class ICalConverter {
         }
       } else {
         switch (key) {
+          case 'X-FLOW-COLOR':
+            currentEvent = currentEvent.copyWith(color: _parseColor(value));
+            break;
           case 'NAME':
           case 'X-WR-CALNAME':
             currentEvent = currentEvent.copyWith(name: value);
@@ -211,6 +217,7 @@ class ICalConverter {
       start: item.start,
       end: item.end,
       status: item.status,
+      color: item.color,
       repeatType: rrule.repeatType,
       interval: rrule.interval,
       variation: _variationFromRRule(rrule),
@@ -234,6 +241,7 @@ class ICalConverter {
       start: item.start,
       end: item.end,
       status: item.status,
+      color: item.color,
       exceptions: distinctExceptions,
     );
   }
@@ -367,6 +375,7 @@ class ICalConverter {
     if (item is RepeatingCalendarItem && item.exceptions.isNotEmpty)
       'EXDATE:${item.exceptions.map(_formatException).join(',')}',
     'STATUS:${_formatEventStatus(item.status)}',
+    if (item.color != null) 'X-FLOW-COLOR:${_formatColor(item.color!)}',
     'END:VEVENT',
   ];
 
@@ -460,6 +469,18 @@ class ICalConverter {
     }
   }
 
+  // A private iCalendar extension preserves arbitrary RGB colors. RFC 7986's
+  // COLOR property only accepts CSS color names, not hexadecimal values.
+  int? _parseColor(String value) {
+    final hex = value.trim().replaceFirst(RegExp(r'^#'), '');
+    return RegExp(r'^[0-9a-fA-F]{6}$').hasMatch(hex)
+        ? 0xff000000 | int.parse(hex, radix: 16)
+        : null;
+  }
+
+  String _formatColor(int value) =>
+      '#${(value & 0xffffff).toRadixString(16).padLeft(6, '0').toUpperCase()}';
+
   List<String> write([Event? event]) {
     final lines = <String>[];
     lines.add('BEGIN:VCALENDAR');
@@ -467,6 +488,9 @@ class ICalConverter {
     if (event != null) {
       lines.add('NAME:${_escape(event.name)}');
       lines.add('X-WR-CALNAME:${_escape(event.name)}');
+      if (event.color != null) {
+        lines.add('X-FLOW-COLOR:${_formatColor(event.color!)}');
+      }
     }
     lines.addAll(data?.items.expand(writeEvent) ?? []);
     lines.addAll(data?.notes.expand(writeNote) ?? []);

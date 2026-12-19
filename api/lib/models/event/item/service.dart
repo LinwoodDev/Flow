@@ -7,6 +7,9 @@ import '../model.dart';
 import 'model.dart';
 
 abstract class CalendarItemService extends ModelService {
+  /// Whether the source can persist per-entry color overrides.
+  bool get supportsColor => true;
+
   FutureOr<CalendarItem?> getCalendarItem(Uint8List id);
   FutureOr<List<ConnectedModel<CalendarItem, Event?>>> getCalendarItems({
     List<EventStatus>? status,

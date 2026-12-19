@@ -1,3 +1,4 @@
+import 'package:flow/helpers/event.dart';
 import 'package:flow/pages/calendar/item.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -116,6 +117,13 @@ class _DashboardEventsViewState extends State<DashboardEventsView> {
                     children: appointments
                         .map(
                           (e) => ListTile(
+                            leading: Tooltip(
+                              message: e.main.status.getLocalizedName(context),
+                              child: PhosphorIcon(
+                                e.main.status.icon.light,
+                                color: e.main.getColor(e.sub),
+                              ),
+                            ),
                             title: Text(e.main.name),
                             subtitle: MarkdownText(e.main.description),
                             onTap: () => showDialog(

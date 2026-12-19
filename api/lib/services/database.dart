@@ -37,7 +37,7 @@ typedef DatabaseFactory = Future<Database> Function({
   FutureOr<void> Function(Database, int)? onCreate,
 });
 
-const databaseVersion = 5;
+const databaseVersion = 6;
 
 class DatabaseService extends SourceService {
   late final Database db;

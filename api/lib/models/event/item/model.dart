@@ -67,6 +67,9 @@ sealed class CalendarItem
   final DateTime? start, end;
   final EventStatus status;
 
+  /// Optional opaque ARGB color. Null uses the default or linked event color.
+  final int? color;
+
   const CalendarItem({
     this.id,
     this.name = '',
@@ -76,6 +79,7 @@ sealed class CalendarItem
     this.start,
     this.end,
     this.status = EventStatus.confirmed,
+    this.color,
   });
 
   factory CalendarItem.fromDatabase(Map<String, dynamic> row) {
@@ -128,6 +132,7 @@ final class FixedCalendarItem extends CalendarItem
     super.start,
     super.end,
     super.status,
+    super.color,
   });
 
   @override
@@ -184,6 +189,7 @@ final class RepeatingCalendarItem extends CalendarItem
     super.start,
     super.end,
     super.status,
+    super.color,
     this.repeatType = RepeatType.daily,
     this.interval = 1,
     this.variation = 0,

@@ -168,6 +168,8 @@ class EventMapper extends ClassMapperBase<Event> {
     _$extra,
     opt: true,
   );
+  static int? _$color(Event v) => v.color;
+  static const Field<Event, int> _f$color = Field('color', _$color, opt: true);
 
   @override
   final MappableFields<Event> fields = const {
@@ -178,6 +180,7 @@ class EventMapper extends ClassMapperBase<Event> {
     #description: _f$description,
     #location: _f$location,
     #extra: _f$extra,
+    #color: _f$color,
   };
 
   static Event _instantiate(DecodingData data) {
@@ -189,6 +192,7 @@ class EventMapper extends ClassMapperBase<Event> {
       description: data.dec(_f$description),
       location: data.dec(_f$location),
       extra: data.dec(_f$extra),
+      color: data.dec(_f$color),
     );
   }
 
@@ -246,6 +250,7 @@ abstract class EventCopyWith<$R, $In extends Event, $Out>
     String? description,
     String? location,
     String? extra,
+    int? color,
   });
   EventCopyWith<$R2, $In, $Out2> $chain<$R2, $Out2>(Then<$Out2, $R2> t);
 }
@@ -265,6 +270,7 @@ class _EventCopyWithImpl<$R, $Out> extends ClassCopyWithBase<$R, Event, $Out>
     String? description,
     String? location,
     Object? extra = $none,
+    Object? color = $none,
   }) => $apply(
     FieldCopyWithData({
       if (id != $none) #id: id,
@@ -274,6 +280,7 @@ class _EventCopyWithImpl<$R, $Out> extends ClassCopyWithBase<$R, Event, $Out>
       if (description != null) #description: description,
       if (location != null) #location: location,
       if (extra != $none) #extra: extra,
+      if (color != $none) #color: color,
     }),
   );
   @override
@@ -285,6 +292,7 @@ class _EventCopyWithImpl<$R, $Out> extends ClassCopyWithBase<$R, Event, $Out>
     description: data.get(#description, or: $value.description),
     location: data.get(#location, or: $value.location),
     extra: data.get(#extra, or: $value.extra),
+    color: data.get(#color, or: $value.color),
   );
 
   @override

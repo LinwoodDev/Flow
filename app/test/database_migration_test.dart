@@ -13,20 +13,23 @@ void main() {
   setupAPI();
   sqfliteFfiInit();
 
-  test('version 4 recurrence aliases migrate without data loss', () async {
-    final tempDirectory = await Directory.systemTemp.createTemp(
-      'flow-migration-test-',
-    );
-    final databasePath = '${tempDirectory.path}/flow.db';
-    final id = Uint8List.fromList(List<int>.generate(16, (index) => index));
+  for (final oldVersion in [4, 5]) {
+    test(
+      'version $oldVersion migrates colors without data loss',
+      () async {
+        final tempDirectory = await Directory.systemTemp.createTemp(
+          'flow-migration-test-',
+        );
+        final databasePath = '${tempDirectory.path}/flow.db';
+        final id = Uint8List.fromList(List<int>.generate(16, (index) => index));
 
-    try {
-      final oldDatabase = await databaseFactoryFfi.openDatabase(
-        databasePath,
-        options: OpenDatabaseOptions(
-          version: 4,
-          onCreate: (db, version) async {
-            await db.execute('''
+        try {
+          final oldDatabase = await databaseFactoryFfi.openDatabase(
+            databasePath,
+            options: OpenDatabaseOptions(
+              version: oldVersion,
+              onCreate: (db, version) async {
+                await db.execute('''
               CREATE TABLE events (
                 id BLOB(16) PRIMARY KEY,
                 parentId BLOB(16),
@@ -37,7 +40,7 @@ void main() {
                 extra TEXT
               )
             ''');
-            await db.execute('''
+                await db.execute('''
               CREATE TABLE calendarItems (
                 runtimeType VARCHAR(32) NOT NULL DEFAULT 'FixedCalendarItem',
                 id BLOB(16) PRIMARY KEY,
@@ -56,54 +59,71 @@ void main() {
                 exceptions TEXT
               )
             ''');
-          },
-        ),
-      );
-      await oldDatabase.insert('calendarItems', {
-        'runtimeType': 'auto',
-        'id': id,
-        'name': 'Legacy recurrence',
-        'start': DateTime(2026, 7, 20, 9).millisecondsSinceEpoch ~/ 1000,
-        'end': DateTime(2026, 7, 20, 10).millisecondsSinceEpoch ~/ 1000,
-        'repeatType': 'weekly',
-        'interval': 2,
-        'variation': RepeatingCalendarItem.encodeWeeklyWeekdays([
-          DateTime.monday,
-        ]),
-        'count': 3,
-      });
-      await oldDatabase.close();
+              },
+            ),
+          );
+          await oldDatabase.insert('calendarItems', {
+            'runtimeType': oldVersion == 4 ? 'auto' : 'RepeatingCalendarItem',
+            'id': id,
+            'name': 'Legacy recurrence',
+            'start': DateTime(2026, 7, 20, 9).millisecondsSinceEpoch ~/ 1000,
+            'end': DateTime(2026, 7, 20, 10).millisecondsSinceEpoch ~/ 1000,
+            'repeatType': 'weekly',
+            'interval': 2,
+            'variation': RepeatingCalendarItem.encodeWeeklyWeekdays([
+              DateTime.monday,
+            ]),
+            'count': 3,
+          });
+          await oldDatabase.close();
 
-      Future<Database> openMigratedDatabase({
-        String name = '',
-        int? version,
-        FutureOr<void> Function(Database, int, int)? onUpgrade,
-        FutureOr<void> Function(Database, int)? onCreate,
-      }) => databaseFactoryFfi.openDatabase(
-        databasePath,
-        options: OpenDatabaseOptions(
-          version: version,
-          onUpgrade: onUpgrade,
-          onCreate: onCreate,
-          singleInstance: false,
-        ),
-      );
+          Future<Database> openMigratedDatabase({
+            String name = '',
+            int? version,
+            FutureOr<void> Function(Database, int, int)? onUpgrade,
+            FutureOr<void> Function(Database, int)? onCreate,
+          }) => databaseFactoryFfi.openDatabase(
+            databasePath,
+            options: OpenDatabaseOptions(
+              version: version,
+              onUpgrade: onUpgrade,
+              onCreate: onCreate,
+              singleInstance: false,
+            ),
+          );
 
-      final service = DatabaseService(openMigratedDatabase);
-      await service.setup('flow');
-      addTearDown(service.db.close);
+          final service = DatabaseService(openMigratedDatabase);
+          await service.setup('flow');
+          addTearDown(service.db.close);
 
-      expect(await service.getVersion(), databaseVersion);
-      final migrated = await service.calendarItem.getCalendarItem(id);
-      expect(migrated, isA<RepeatingCalendarItem>());
-      final recurrence = migrated! as RepeatingCalendarItem;
-      expect(recurrence.name, 'Legacy recurrence');
-      expect(recurrence.repeatType, RepeatType.weekly);
-      expect(recurrence.interval, 2);
-      expect(recurrence.count, 3);
-      expect(recurrence.weeklyWeekdays, [DateTime.monday]);
-    } finally {
-      await tempDirectory.delete(recursive: true);
-    }
-  });
+          expect(await service.getVersion(), databaseVersion);
+          final migrated = await service.calendarItem.getCalendarItem(id);
+          expect(migrated, isA<RepeatingCalendarItem>());
+          final recurrence = migrated! as RepeatingCalendarItem;
+          expect(recurrence.name, 'Legacy recurrence');
+          expect(recurrence.repeatType, RepeatType.weekly);
+          expect(recurrence.interval, 2);
+          expect(recurrence.count, 3);
+          expect(recurrence.weeklyWeekdays, [DateTime.monday]);
+          expect(recurrence.color, isNull);
+          final event = (await service.event.createEvent(
+            const Event(name: 'School', color: 0xffabcdef),
+          ))!;
+          expect((await service.event.getEvent(event.id!))!.color, 0xffabcdef);
+          expect(
+            await service.calendarItem.updateCalendarItem(
+              recurrence.copyWith(color: 0xff123456),
+            ),
+            isTrue,
+          );
+          expect(
+            (await service.calendarItem.getCalendarItem(id))!.color,
+            0xff123456,
+          );
+        } finally {
+          await tempDirectory.delete(recursive: true);
+        }
+      },
+    );
+  }
 }

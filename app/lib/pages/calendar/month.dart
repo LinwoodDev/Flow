@@ -1,3 +1,4 @@
+import 'package:flow/helpers/event.dart';
 import 'package:flow/cubits/flow.dart';
 import 'package:flow/pages/calendar/page.dart';
 import 'package:material_ui/material_ui.dart';
@@ -296,15 +297,36 @@ class _CalendarMonthViewState extends State<CalendarMonthView> {
                                     ),
                                     const SizedBox(height: 4),
                                     if (appointments[current].isNotEmpty)
-                                      Container(
-                                        height: 16,
-                                        width: 16,
-                                        decoration: BoxDecoration(
-                                          color: Theme.of(context)
-                                              .colorScheme
-                                              .primary,
-                                          shape: BoxShape.circle,
-                                        ),
+                                      Wrap(
+                                        spacing: 4,
+                                        runSpacing: 4,
+                                        alignment: WrapAlignment.center,
+                                        children: [
+                                          for (final entry
+                                              in appointments[current].take(4))
+                                            Tooltip(
+                                              message: entry.main.name.isEmpty
+                                                  ? entry.sub?.name ?? ''
+                                                  : entry.main.name,
+                                              child: Container(
+                                                height: 10,
+                                                width: 10,
+                                                decoration: BoxDecoration(
+                                                  color: entry.main.getColor(
+                                                    entry.sub,
+                                                  ),
+                                                  shape: BoxShape.circle,
+                                                ),
+                                              ),
+                                            ),
+                                          if (appointments[current].length > 4)
+                                            Text(
+                                              '+${appointments[current].length - 4}',
+                                              style: Theme.of(context)
+                                                  .textTheme
+                                                  .labelSmall,
+                                            ),
+                                        ],
                                       ),
                                   ],
                                 ),

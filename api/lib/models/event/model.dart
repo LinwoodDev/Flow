@@ -20,6 +20,9 @@ final class Event
   final String location;
   final String? extra;
 
+  /// Optional opaque ARGB color. Null uses the default or linked event color.
+  final int? color;
+
   const Event({
     this.id,
     this.parentId,
@@ -28,6 +31,7 @@ final class Event
     this.description = '',
     this.location = '',
     this.extra,
+    this.color,
   });
 
   factory Event.fromDatabase(Map<String, dynamic> row) =>

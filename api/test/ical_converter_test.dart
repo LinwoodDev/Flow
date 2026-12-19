@@ -20,6 +20,7 @@ void main() {
         'LOCATION:Room\\; 2',
         'DTSTART:20260720T090000Z',
         'DTEND:20260720T100000Z',
+        'X-FLOW-COLOR:#123456',
         'RRULE:FREQ=WEEKLY;INTERVAL=2;COUNT=4;BYDAY=MO,WE',
         'EXDATE:20260722T090000Z,20260803T090000Z',
         'STATUS:TENTATIVE',
@@ -36,6 +37,7 @@ void main() {
       expect(item.start, DateTime.utc(2026, 7, 20, 9));
       expect(item.end, DateTime.utc(2026, 7, 20, 10));
       expect(item.status, EventStatus.draft);
+      expect(item.color, 0xff123456);
       expect(item.repeatType, RepeatType.weekly);
       expect(item.interval, 2);
       expect(item.count, 4);
@@ -57,6 +59,7 @@ void main() {
         start: DateTime.utc(2026, 7, 21, 13, 30),
         end: DateTime.utc(2026, 7, 21, 14, 15),
         status: EventStatus.cancelled,
+        color: 0xffc0ffee,
         repeatType: RepeatType.monthly,
         interval: 3,
         count: 5,
@@ -67,7 +70,8 @@ void main() {
       );
       final writer = ICalConverter(CachedData(items: [item]));
 
-      final reader = ICalConverter()..read(writer.write(Event(name: 'Team')));
+      final reader = ICalConverter()
+        ..read(writer.write(Event(name: 'Team', color: 0xff123456)));
       final decoded = reader.data!.items.single as RepeatingCalendarItem;
 
       expect(decoded.name, item.name);
@@ -76,6 +80,8 @@ void main() {
       expect(decoded.start, item.start);
       expect(decoded.end, item.end);
       expect(decoded.status, item.status);
+      expect(decoded.color, item.color);
+      expect(reader.data!.events.single.color, 0xff123456);
       expect(decoded.repeatType, item.repeatType);
       expect(decoded.interval, item.interval);
       expect(decoded.count, item.count);

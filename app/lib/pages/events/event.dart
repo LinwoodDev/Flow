@@ -1,3 +1,4 @@
+import 'package:flow/widgets/event_color_field.dart';
 import 'package:flow/cubits/flow.dart';
 import 'package:flow/pages/groups/view.dart';
 import 'package:flow/pages/notes/view.dart';
@@ -26,6 +27,7 @@ class EventDialog extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final formKey = GlobalKey<FormState>();
     final create = this.create || event == null || source == null;
     final cubit = context.read<FlowCubit>();
     var currentEvent = event ?? const Event();
@@ -60,143 +62,157 @@ class EventDialog extends StatelessWidget {
             : AppLocalizations.of(context).editEvent,
       ),
       constraints: const BoxConstraints(maxWidth: 600, maxHeight: 600),
-      content: DefaultTabController(
-        length: tabs ? 5 : 1,
-        child: Column(
-          spacing: 8,
-          children: [
-            if (tabs)
-              TabBar(
-                isScrollable: true,
-                tabs:
-                    [
-                          (
-                            PhosphorIconsLight.faders,
-                            AppLocalizations.of(context).general,
-                          ),
-                          (
-                            PhosphorIconsLight.checkCircle,
-                            AppLocalizations.of(context).notes,
-                          ),
-                          (
-                            PhosphorIconsLight.cube,
-                            AppLocalizations.of(context).resources,
-                          ),
-                          (
-                            PhosphorIconsLight.user,
-                            AppLocalizations.of(context).users,
-                          ),
-                          (
-                            PhosphorIconsLight.usersThree,
-                            AppLocalizations.of(context).group,
-                          ),
-                        ]
-                        .map(
-                          (e) => HorizontalTab(
-                            icon: PhosphorIcon(e.$1),
-                            label: Text(e.$2),
-                          ),
-                        )
-                        .toList(),
-              ),
-            Flexible(
-              child: TabBarView(
-                children: [
-                  Material(
-                    color: Colors.transparent,
-                    child: ListView(
-                      shrinkWrap: true,
-                      children: [
-                        if (source == null) ...[
-                          SourceDropdown<EventService>(
-                            value: currentSource,
-                            buildService: (source) => source.event,
-                            onChanged: (connected) {
-                              currentSource = connected?.source ?? '';
-                              currentService = connected?.model;
-                            },
+      content: Form(
+        key: formKey,
+        child: DefaultTabController(
+          length: tabs ? 5 : 1,
+          child: Column(
+            spacing: 8,
+            children: [
+              if (tabs)
+                TabBar(
+                  isScrollable: true,
+                  tabs:
+                      [
+                            (
+                              PhosphorIconsLight.faders,
+                              AppLocalizations.of(context).general,
+                            ),
+                            (
+                              PhosphorIconsLight.checkCircle,
+                              AppLocalizations.of(context).notes,
+                            ),
+                            (
+                              PhosphorIconsLight.cube,
+                              AppLocalizations.of(context).resources,
+                            ),
+                            (
+                              PhosphorIconsLight.user,
+                              AppLocalizations.of(context).users,
+                            ),
+                            (
+                              PhosphorIconsLight.usersThree,
+                              AppLocalizations.of(context).group,
+                            ),
+                          ]
+                          .map(
+                            (e) => HorizontalTab(
+                              icon: PhosphorIcon(e.$1),
+                              label: Text(e.$2),
+                            ),
+                          )
+                          .toList(),
+                ),
+              Flexible(
+                child: TabBarView(
+                  children: [
+                    Material(
+                      color: Colors.transparent,
+                      child: ListView(
+                        shrinkWrap: true,
+                        children: [
+                          if (source == null) ...[
+                            SourceDropdown<EventService>(
+                              value: currentSource,
+                              buildService: (source) => source.event,
+                              onChanged: (connected) {
+                                currentSource = connected?.source ?? '';
+                                currentService = connected?.model;
+                              },
+                            ),
+                            const SizedBox(height: 16),
+                          ],
+                          TextFormField(
+                            controller: nameController,
+                            decoration: InputDecoration(
+                              labelText: AppLocalizations.of(context).name,
+                              icon: const PhosphorIcon(
+                                PhosphorIconsLight.textT,
+                              ),
+                              filled: true,
+                            ),
+                            onChanged: (value) => currentEvent = currentEvent
+                                .copyWith(name: value),
                           ),
                           const SizedBox(height: 16),
-                        ],
-                        TextFormField(
-                          controller: nameController,
-                          decoration: InputDecoration(
-                            labelText: AppLocalizations.of(context).name,
-                            icon: const PhosphorIcon(PhosphorIconsLight.textT),
-                            filled: true,
+                          EventColorField(
+                            value: currentEvent.color,
+                            onChanged: (color) => currentEvent = currentEvent
+                                .copyWith(color: color),
                           ),
-                          onChanged: (value) =>
-                              currentEvent = currentEvent.copyWith(name: value),
-                        ),
-                        const SizedBox(height: 16),
-                        MarkdownField(
-                          decoration: InputDecoration(
-                            labelText: AppLocalizations.of(context).description,
-                            border: const OutlineInputBorder(),
-                            icon: const PhosphorIcon(
-                              PhosphorIconsLight.fileText,
+                          const SizedBox(height: 16),
+                          MarkdownField(
+                            decoration: InputDecoration(
+                              labelText: AppLocalizations.of(context)
+                                  .description,
+                              border: const OutlineInputBorder(),
+                              icon: const PhosphorIcon(
+                                PhosphorIconsLight.fileText,
+                              ),
                             ),
+                            value: currentEvent.description,
+                            onChanged: (value) => currentEvent = currentEvent
+                                .copyWith(description: value),
                           ),
-                          value: currentEvent.description,
-                          onChanged: (value) => currentEvent = currentEvent
-                              .copyWith(description: value),
-                        ),
-                        const SizedBox(height: 8),
-                        StatefulBuilder(
-                          builder: (context, setState) => CheckboxListTile(
-                            secondary: const Icon(
-                              PhosphorIconsLight.circleHalfTilt,
-                            ),
-                            title: Text(AppLocalizations.of(context).blocked),
-                            value: currentEvent.blocked,
-                            onChanged: (value) => setState(
-                              () => currentEvent = currentEvent.copyWith(
-                                blocked: value ?? currentEvent.blocked,
+                          const SizedBox(height: 8),
+                          StatefulBuilder(
+                            builder: (context, setState) => CheckboxListTile(
+                              secondary: const Icon(
+                                PhosphorIconsLight.circleHalfTilt,
+                              ),
+                              title: Text(AppLocalizations.of(context).blocked),
+                              value: currentEvent.blocked,
+                              onChanged: (value) => setState(
+                                () => currentEvent = currentEvent.copyWith(
+                                  blocked: value ?? currentEvent.blocked,
+                                ),
                               ),
                             ),
                           ),
-                        ),
-                        const SizedBox(height: 8),
-                        TextField(
-                          decoration: InputDecoration(
-                            labelText: AppLocalizations.of(context).location,
-                            icon: const PhosphorIcon(PhosphorIconsLight.mapPin),
+                          const SizedBox(height: 8),
+                          TextField(
+                            decoration: InputDecoration(
+                              labelText: AppLocalizations.of(context).location,
+                              icon: const PhosphorIcon(
+                                PhosphorIconsLight.mapPin,
+                              ),
+                            ),
+                            minLines: 1,
+                            maxLines: 2,
+                            controller: locationController,
+                            onChanged: (value) => currentEvent = currentEvent
+                                .copyWith(location: value),
                           ),
-                          minLines: 1,
-                          maxLines: 2,
-                          controller: locationController,
-                          onChanged: (value) => currentEvent = currentEvent
-                              .copyWith(location: value),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
-                  ),
-                  if (tabs) ...[
-                    NotesView(
-                      model: currentEvent,
-                      connector: noteConnector,
-                      source: currentSource,
-                    ),
-                    ResourcesView(
-                      model: currentEvent,
-                      connector: resourceConnector,
-                      source: currentSource,
-                    ),
-                    UsersView(
-                      model: currentEvent,
-                      connector: userConnector,
-                      source: currentSource,
-                    ),
-                    GroupsView(
-                      model: currentEvent,
-                      connector: groupConnector,
-                      source: currentSource,
-                    ),
+                    if (tabs) ...[
+                      NotesView(
+                        model: currentEvent,
+                        connector: noteConnector,
+                        source: currentSource,
+                      ),
+                      ResourcesView(
+                        model: currentEvent,
+                        connector: resourceConnector,
+                        source: currentSource,
+                      ),
+                      UsersView(
+                        model: currentEvent,
+                        connector: userConnector,
+                        source: currentSource,
+                      ),
+                      GroupsView(
+                        model: currentEvent,
+                        connector: groupConnector,
+                        source: currentSource,
+                      ),
+                    ],
                   ],
-                ],
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
       actions: [
@@ -209,6 +225,7 @@ class EventDialog extends StatelessWidget {
         SaveDialogButton<SourcedModel<Event>>(
           errorMessage: AppLocalizations.of(context).saveFailed,
           onSave: () async {
+            if (formKey.currentState?.validate() != true) return null;
             final service = currentService;
             if (service == null || !service.isEditable) return null;
             if (create) {

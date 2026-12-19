@@ -25,6 +25,7 @@ class EventDatabaseService extends EventService with TableService {
         description TEXT NOT NULL DEFAULT '',
         location TEXT NOT NULL DEFAULT '',
         extra TEXT,
+        color INTEGER,
         FOREIGN KEY (parentId) REFERENCES events(id) ON DELETE CASCADE
       )
     """);

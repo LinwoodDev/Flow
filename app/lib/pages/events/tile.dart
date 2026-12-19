@@ -52,6 +52,10 @@ class EventTile extends StatelessWidget {
               )
               .toList(),
       builder: (context, button, controller) => ListTile(
+        leading: PhosphorIcon(
+          PhosphorIconsFill.calendar,
+          color: event.color == null ? null : Color(event.color!),
+        ),
         title: Text(event.name),
         subtitle: MarkdownText(event.description),
         onTap: () => _editEvent(context),

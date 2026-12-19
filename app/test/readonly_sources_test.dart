@@ -104,8 +104,12 @@ void main() {
   Widget app(Widget child) => BlocProvider.value(
     value: flow,
     child: MaterialApp(
+      // Match FlowApp's compatibility layer for markdown_widget.
+      // ignore: deprecated_member_use
+      builder: (_, child) => MaterialUiCompatibilityBridge(child: child!),
       localizationsDelegates: const [
         ...AppLocalizations.localizationsDelegates,
+        ...GlobalMaterialLocalizations.delegates,
         LeapLocalizations.delegate,
       ],
       supportedLocales: AppLocalizations.supportedLocales,

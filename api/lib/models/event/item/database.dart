@@ -40,6 +40,7 @@ class CalendarItemDatabaseService extends CalendarItemService
         count INTEGER NOT NULL DEFAULT 0,
         until INTEGER,
         exceptions TEXT,
+        color INTEGER,
         FOREIGN KEY (eventId) REFERENCES events(id) ON DELETE CASCADE
       )
     """);
@@ -205,6 +206,7 @@ class CalendarItemDatabaseService extends CalendarItemService
         'events.description AS ${eventPrefix}description',
         'events.location AS ${eventPrefix}location',
         'events.extra AS ${eventPrefix}extra',
+        'events.color AS ${eventPrefix}color',
         'calendarItems.*',
       ],
       where: where,

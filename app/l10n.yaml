@@ -3,3 +3,6 @@ template-arb-file: app_en.arb
 output-localization-file: app_localizations.dart
 nullable-getter: false
 output-dir: lib/src/generated/i18n
+# Flutter 3.50 gen-l10n still emits deprecated SDK design delegates.
+# App and test delegates are wired to material_ui explicitly.
+header: "// ignore_for_file: deprecated_member_use"

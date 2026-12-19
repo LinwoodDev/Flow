@@ -224,8 +224,8 @@ class FlowApp extends StatelessWidget {
         themeMode: state.themeMode,
         locale: state.locale.isEmpty ? null : Locale(state.locale),
         localizationsDelegates: const [
-          ...AppLocalizations.localizationsDelegates,
-          GlobalMaterialLocalizations.delegate,
+          AppLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
           LeapLocalizations.delegate,
           LocaleNamesLocalizationsDelegate(),
         ],
@@ -233,7 +233,9 @@ class FlowApp extends StatelessWidget {
           if (!state.nativeTitleBar) {
             child = virtualWindowFrameBuilder(context, child);
           }
-          return child ?? Container();
+          // markdown_widget still reads the SDK Material theme.
+          // ignore: deprecated_member_use
+          return MaterialUiCompatibilityBridge(child: child ?? Container());
         },
         supportedLocales: AppLocalizations.supportedLocales,
       ),

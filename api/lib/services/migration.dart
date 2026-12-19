@@ -42,7 +42,7 @@ Future<void> migrateDatabase(
     await db.transaction((txn) async {
       await service.event.create(txn, 'events_temp');
       await txn.execute(
-        "INSERT INTO events_temp SELECT id, parentId, blocked, name, description, location, extra FROM events",
+        "INSERT INTO events_temp (id, parentId, blocked, name, description, location, extra) SELECT id, parentId, blocked, name, description, location, extra FROM events",
       );
       await txn.execute(
         "INSERT INTO eventResources(eventId, resourceId) "
@@ -105,6 +105,8 @@ Future<void> migrateDatabase(
       await service.calendarItem.create(txn, 'calendarItems_temp_v5');
       await txn.execute(
         "INSERT INTO calendarItems_temp_v5 "
+        "(runtimeType, id, name, description, location, eventId, start, end, "
+        "status, repeatType, interval, variation, count, until, exceptions) "
         "SELECT "
         "CASE "
         "WHEN runtimeType IN ('RepeatingCalendarItem', 'repeating', 'AutoCalendarItem', 'auto') THEN 'RepeatingCalendarItem' "
@@ -120,5 +122,15 @@ Future<void> migrateDatabase(
       );
     });
     await db.execute("PRAGMA foreign_keys=on");
+  }
+
+  if (oldVersion < 6) {
+    // Earlier migrations rebuild these tables using the current schema.
+    for (final table in ['events', 'calendarItems']) {
+      final columns = await db.rawQuery('PRAGMA table_info($table)');
+      if (!columns.any((column) => column['name'] == 'color')) {
+        await db.execute('ALTER TABLE $table ADD color INTEGER');
+      }
+    }
   }
 }

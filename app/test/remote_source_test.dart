@@ -32,7 +32,10 @@ void main() {
         RepositoryProvider<SourcesService>.value(
           value: sources,
           child: MaterialApp(
-            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            localizationsDelegates: const [
+              ...AppLocalizations.localizationsDelegates,
+              ...GlobalMaterialLocalizations.delegates,
+            ],
             supportedLocales: AppLocalizations.supportedLocales,
             home: const Scaffold(body: CalDavSourceDialog()),
           ),

@@ -526,7 +526,7 @@ class _SingleDayListState extends State<SingleDayList> {
                     Positioned.fill(
                       child: Card(
                         clipBehavior: Clip.antiAliasWithSaveLayer,
-                        color: appointment.status.getColor().withAlpha(220),
+                        color: appointment.getColor(position.appointment.sub),
                         child: InkWell(
                           onTap: () => showDialog(
                             context: context,
@@ -541,14 +541,45 @@ class _SingleDayListState extends State<SingleDayList> {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text(
-                                  appointment.name,
-                                  style: const TextStyle(
-                                    fontWeight: FontWeight.bold,
-                                  ),
+                                Row(
+                                  children: [
+                                    Expanded(
+                                      child: Text(
+                                        appointment.name,
+                                        style: TextStyle(
+                                          fontWeight: FontWeight.bold,
+                                          color: eventColorForeground(
+                                            appointment.getColor(
+                                              position.appointment.sub,
+                                            ),
+                                          ),
+                                        ),
+                                      ),
+                                    ),
+                                    Tooltip(
+                                      message: appointment.status
+                                          .getLocalizedName(context),
+                                      child: PhosphorIcon(
+                                        appointment.status.icon.light,
+                                        size: 16,
+                                        color: eventColorForeground(
+                                          appointment.getColor(
+                                            position.appointment.sub,
+                                          ),
+                                        ),
+                                      ),
+                                    ),
+                                  ],
                                 ),
                                 Text(
                                   appointment.description,
+                                  style: TextStyle(
+                                    color: eventColorForeground(
+                                      appointment.getColor(
+                                        position.appointment.sub,
+                                      ),
+                                    ),
+                                  ),
                                   maxLines: 2,
                                   overflow: TextOverflow.ellipsis,
                                 ),

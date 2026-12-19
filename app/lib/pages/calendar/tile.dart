@@ -76,7 +76,7 @@ class CalendarListTile extends StatelessWidget {
           CalendarItemType.appointment => PhosphorIconsLight.calendar,
           CalendarItemType.moment => PhosphorIconsLight.smiley,
           CalendarItemType.pending => PhosphorIconsLight.clock,
-        }, color: model.status.getColor()),
+        }, color: model.getColor(eventItem.sub)),
       ),
       onTap: () {
         showDialog(

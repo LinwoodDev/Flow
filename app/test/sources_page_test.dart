@@ -56,6 +56,7 @@ void main() {
           child: MaterialApp(
             localizationsDelegates: const [
               ...AppLocalizations.localizationsDelegates,
+              ...GlobalMaterialLocalizations.delegates,
               LeapLocalizations.delegate,
             ],
             supportedLocales: AppLocalizations.supportedLocales,

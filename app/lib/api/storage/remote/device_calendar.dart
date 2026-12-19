@@ -14,9 +14,9 @@ import 'service.dart';
 abstract interface class DeviceCalendarGateway {
   Future<List<native.Calendar>> listCalendars();
 
-  Future<String> createCalendar(String name);
+  Future<String> createCalendar(String name, {int? color});
 
-  Future<void> updateCalendar(String id, String name);
+  Future<void> updateCalendar(String id, String name, {int? color});
 
   Future<void> deleteCalendar(String id);
 
@@ -63,12 +63,12 @@ final class PluginDeviceCalendarGateway implements DeviceCalendarGateway {
   Future<List<native.Calendar>> listCalendars() => plugin.listCalendars();
 
   @override
-  Future<String> createCalendar(String name) =>
-      plugin.createCalendar(name: name);
+  Future<String> createCalendar(String name, {int? color}) =>
+      plugin.createCalendar(name: name, colorHex: _colorHex(color));
 
   @override
-  Future<void> updateCalendar(String id, String name) =>
-      plugin.updateCalendar(id, name: name);
+  Future<void> updateCalendar(String id, String name, {int? color}) => plugin
+      .updateCalendar(id, name: name, colorHex: _colorHex(color ?? 0xff4caf50));
 
   @override
   Future<void> deleteCalendar(String id) => plugin.deleteCalendar(id);
@@ -230,7 +230,7 @@ final class DeviceCalendarEventService extends EventService {
   @override
   Future<Event?> createEvent(Event event) async {
     if (calendarIds.isNotEmpty) return null;
-    final id = await gateway.createCalendar(event.name);
+    final id = await gateway.createCalendar(event.name, color: event.color);
     return event.copyWith(id: _encodeId(id));
   }
 
@@ -240,7 +240,7 @@ final class DeviceCalendarEventService extends EventService {
     if (id == null) return false;
     final calendarId = _decodeId(id);
     if (!_includesCalendar(calendarId)) return false;
-    await gateway.updateCalendar(calendarId, event.name);
+    await gateway.updateCalendar(calendarId, event.name, color: event.color);
     return true;
   }
 
@@ -254,6 +254,10 @@ final class DeviceCalendarEventService extends EventService {
 }
 
 final class DeviceCalendarItemService extends CalendarItemService {
+  // The native plugin exposes event colors for reading, not writing.
+  @override
+  bool get supportsColor => false;
+
   final DeviceCalendarGateway gateway;
   final Set<String> calendarIds;
 
@@ -421,6 +425,7 @@ Event _calendarToEvent(native.Calendar calendar) => Event(
   id: _encodeId(calendar.id),
   name: calendar.name,
   description: calendar.accountName ?? '',
+  color: calendar.color?.toARGB32(),
   blocked: true,
 );
 
@@ -441,6 +446,7 @@ CalendarItem _nativeToItem(native.Event event) {
     start: event.startDate,
     end: end,
     status: _statusFromNative(event.status),
+    color: event.color?.toARGB32(),
   );
   final recurrence = event.recurrenceRule;
   if (!event.isRecurring || recurrence == null) {
@@ -453,6 +459,7 @@ CalendarItem _nativeToItem(native.Event event) {
       start: values.start,
       end: values.end,
       status: values.status,
+      color: values.color,
     );
   }
   final endCondition = recurrence.end;
@@ -484,6 +491,7 @@ CalendarItem _nativeToItem(native.Event event) {
     start: values.start,
     end: values.end,
     status: values.status,
+    color: values.color,
     repeatType: repeatType,
     interval: recurrence.interval,
     variation: variation,
@@ -552,3 +560,7 @@ EventStatus _statusFromNative(native.EventStatus status) => switch (status) {
 Uint8List _encodeId(String id) => Uint8List.fromList(utf8.encode(id));
 
 String _decodeId(Uint8List id) => utf8.decode(id);
+
+String? _colorHex(int? color) => color == null
+    ? null
+    : '#${(color & 0xffffff).toRadixString(16).padLeft(6, '0').toUpperCase()}';

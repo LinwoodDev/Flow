@@ -32,6 +32,7 @@ class EventSelectTile extends StatelessWidget {
         model?.model == null
             ? PhosphorIconsLight.calendar
             : PhosphorIconsFill.calendar,
+        color: model?.model?.color == null ? null : Color(model!.model!.color!),
       ),
       dialogBuilder: (context, sourcedModel) => EventDialog(
         source: sourcedModel?.source,
