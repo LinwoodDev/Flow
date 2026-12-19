@@ -36,6 +36,7 @@ abstract interface class DeviceCalendarGateway {
     required bool isAllDay,
     String? description,
     String? location,
+    required List<Duration> reminders,
     native.RecurrenceRule? recurrenceRule,
   });
 
@@ -47,6 +48,7 @@ abstract interface class DeviceCalendarGateway {
     required bool isAllDay,
     required String description,
     required String location,
+    required List<Duration> reminders,
     native.RecurrenceRule? recurrenceRule,
   });
 
@@ -92,6 +94,7 @@ final class PluginDeviceCalendarGateway implements DeviceCalendarGateway {
     required bool isAllDay,
     String? description,
     String? location,
+    required List<Duration> reminders,
     native.RecurrenceRule? recurrenceRule,
   }) => plugin.createEvent(
     calendarId: calendarId,
@@ -101,6 +104,7 @@ final class PluginDeviceCalendarGateway implements DeviceCalendarGateway {
     isAllDay: isAllDay,
     description: description,
     location: location,
+    reminders: reminders,
     recurrenceRule: recurrenceRule,
   );
 
@@ -113,8 +117,12 @@ final class PluginDeviceCalendarGateway implements DeviceCalendarGateway {
     required bool isAllDay,
     required String description,
     required String location,
+    required List<Duration> reminders,
     native.RecurrenceRule? recurrenceRule,
-  }) {
+  }) async {
+    final reminderPatch = reminders.isEmpty
+        ? const native.Patch<List<Duration>>.clear()
+        : native.Patch<List<Duration>>.set(reminders);
     final descriptionPatch = description.isEmpty
         ? const native.Patch<String>.clear()
         : native.Patch<String>.set(description);
@@ -122,17 +130,19 @@ final class PluginDeviceCalendarGateway implements DeviceCalendarGateway {
         ? const native.Patch<String>.clear()
         : native.Patch<String>.set(location);
     if (recurrenceRule != null) {
-      return plugin.updateRecurring(
-        id,
+      await plugin.updateRecurring(
+        (await plugin.getEvent(id))?.eventId ?? id,
         native.EventSpan.allEvents,
         title: title,
         start: start,
         duration: end.difference(start),
         isAllDay: isAllDay,
         description: descriptionPatch,
+        reminders: reminderPatch,
         location: locationPatch,
         recurrenceRule: native.Patch.set(recurrenceRule),
       );
+      return;
     }
     return plugin.updateEvent(
       instanceId: id,
@@ -141,6 +151,7 @@ final class PluginDeviceCalendarGateway implements DeviceCalendarGateway {
       endDate: end,
       isAllDay: isAllDay,
       description: descriptionPatch,
+      reminders: reminderPatch,
       location: locationPatch,
     );
   }
@@ -372,6 +383,7 @@ final class DeviceCalendarItemService extends CalendarItemService {
       isAllDay: dates.$3,
       description: item.description.isEmpty ? null : item.description,
       location: item.location.isEmpty ? null : item.location,
+      reminders: [for (final m in item.reminderMinutes) Duration(minutes: m)],
       recurrenceRule: _recurrenceToNative(item),
     );
     final created = await gateway.getEvent(id);
@@ -402,6 +414,7 @@ final class DeviceCalendarItemService extends CalendarItemService {
       isAllDay: dates.$3,
       description: item.description,
       location: item.location,
+      reminders: [for (final m in item.reminderMinutes) Duration(minutes: m)],
       recurrenceRule: _recurrenceToNative(item),
     );
     return true;
@@ -447,6 +460,9 @@ CalendarItem _nativeToItem(native.Event event) {
     end: end,
     status: _statusFromNative(event.status),
     color: event.color?.toARGB32(),
+    reminders:
+        event.reminders?.map((value) => value.inMinutes).toList() ??
+        const <int>[],
   );
   final recurrence = event.recurrenceRule;
   if (!event.isRecurring || recurrence == null) {
@@ -460,6 +476,7 @@ CalendarItem _nativeToItem(native.Event event) {
       end: values.end,
       status: values.status,
       color: values.color,
+      reminderMinutes: values.reminders,
     );
   }
   final endCondition = recurrence.end;
@@ -492,6 +509,7 @@ CalendarItem _nativeToItem(native.Event event) {
     end: values.end,
     status: values.status,
     color: values.color,
+    reminderMinutes: values.reminders,
     repeatType: repeatType,
     interval: recurrence.interval,
     variation: variation,

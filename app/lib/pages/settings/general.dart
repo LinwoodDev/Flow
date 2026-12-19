@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flow/cubits/settings.dart';
 import 'package:flow/main.dart';
+import 'package:flow/widgets/reminder_field.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flow/src/generated/i18n/app_localizations.dart';
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
@@ -31,6 +33,22 @@ final generalSettingsPage = SettingsLeapPage<FlowSettings>(
               AppLocalizations.of(context).checkForUpdates,
           enabled: (context, state) => !kIsWeb,
           builder: (context, state) => const _UpdateCheckSetting(),
+        ),
+      ],
+    ),
+    'reminders': SettingsLeapSection(
+      settings: [
+        SettingsLeapCustomSetting(
+          displayName: (context) =>
+              AppLocalizations.of(context).defaultReminders,
+          builder: (context, state) => Padding(
+            padding: const EdgeInsets.all(16),
+            child: ReminderField(
+              label: AppLocalizations.of(context).defaultReminders,
+              minutes: state.defaultReminderMinutes,
+              onChanged: context.read<SettingsCubit>().changeReminders,
+            ),
+          ),
         ),
       ],
     ),

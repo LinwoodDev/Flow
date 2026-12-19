@@ -119,7 +119,13 @@ class CalDavRemoteService extends RemoteService<CalDavStorage> {
           notebook: Notebook(id: id, name: name),
         );
       }
-      if (converter.data != null) import(converter.data!);
+      if (converter.data != null) {
+        await local.import(converter.data!);
+      } else if (xmlDocument.rootElement.name.local == 'multistatus' &&
+          data.isEmpty) {
+        // The last remote event may have been deleted.
+        await local.import(const CachedData());
+      }
     } finally {
       client.close();
     }
@@ -460,9 +466,10 @@ Future<void> _sendUpdatedCalendarObject(
   CalDavRemoteService remote,
   Uint8List id,
 ) async {
-  final items = (await remote.calendarItem.getCalendarItems(eventId: id))
-      .map((e) => e.source)
-      .toList();
+  final items = (await remote.calendarItem.getCalendarItems(
+    eventId: id,
+    limit: 1000000,
+  )).map((e) => e.source).toList();
   final notes = await remote.note.getNotes(notebook: id, limit: 1000000);
   final event = await remote.event.getEvent(id);
 

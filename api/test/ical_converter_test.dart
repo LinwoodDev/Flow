@@ -7,6 +7,46 @@ import 'package:test/test.dart';
 
 void main() {
   group('ICalConverter', () {
+    test(
+      'round trips relative DISPLAY alarms without leaking nested properties',
+      () {
+        final converter = ICalConverter()
+          ..read([
+            'BEGIN:VEVENT',
+            'SUMMARY:Meeting',
+            'DESCRIPTION:Keep me',
+            for (final trigger in [
+              'TRIGGER:-PT10M',
+              'TRIGGER:-P1D',
+              'TRIGGER:PT0S',
+              'TRIGGER;RELATED=START:-PT1H',
+              'TRIGGER:-PT10M',
+              'TRIGGER;RELATED=END:-PT5M',
+              'TRIGGER:PT2M',
+              'TRIGGER:-PT1S',
+              'TRIGGER;VALUE=DATE-TIME:20261225T090000Z',
+            ]) ...[
+              'BEGIN:VALARM',
+              trigger,
+              'ACTION:DISPLAY',
+              'DESCRIPTION:Alert',
+              'END:VALARM',
+            ],
+            'RRULE:FREQ=DAILY;COUNT=3',
+            'END:VEVENT',
+          ]);
+        final item = converter.data!.items.single;
+        expect(item.description, 'Keep me');
+        expect(item.reminderMinutes, [10, 1440, 0, 60]);
+        final roundTrip = ICalConverter()..read(converter.writeEvent(item));
+        expect(
+          roundTrip.data!.items.single.reminderMinutes,
+          item.reminderMinutes,
+        );
+        converter.read(['BEGIN:VEVENT', 'SUMMARY:Next', 'END:VEVENT']);
+        expect(converter.data!.items, hasLength(2));
+      },
+    );
     test('parses folded, escaped, recurring events with exceptions', () {
       final converter = ICalConverter();
 

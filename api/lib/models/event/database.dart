@@ -9,9 +9,12 @@ import 'model.dart';
 import 'service.dart';
 
 class EventDatabaseService extends EventService with TableService {
+  void Function()? onDeleted;
+
   @override
   Future<void> clear() async {
     await db?.delete('events');
+    onDeleted?.call();
   }
 
   @override
@@ -42,7 +45,10 @@ class EventDatabaseService extends EventService with TableService {
 
   @override
   Future<bool> deleteEvent(Uint8List id) async {
-    return await db?.delete('events', where: 'id = ?', whereArgs: [id]) == 1;
+    final deleted =
+        await db?.delete('events', where: 'id = ?', whereArgs: [id]) == 1;
+    if (deleted) onDeleted?.call();
+    return deleted;
   }
 
   @override

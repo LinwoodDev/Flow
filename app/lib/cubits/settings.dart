@@ -92,6 +92,8 @@ enum CalendarView {
 
 @MappableClass(includeCustomMappers: [ThemeModeMapper()])
 class FlowSettings with FlowSettingsMappable, LeapSettings {
+  static const reminderKey = 'defaultReminderMinutes';
+  final List<int> defaultReminderMinutes;
   static const String localeKey = 'locale';
   final String locale;
   static const String themeModeKey = 'themeMode';
@@ -115,6 +117,7 @@ class FlowSettings with FlowSettingsMappable, LeapSettings {
   final CalendarView calendarView;
 
   const FlowSettings({
+    this.defaultReminderMinutes = const [],
     this.locale = '',
     this.themeMode = ThemeMode.system,
     this.nativeTitleBar = false,
@@ -128,6 +131,8 @@ class FlowSettings with FlowSettingsMappable, LeapSettings {
   });
 
   factory FlowSettings.fromPrefs(SharedPreferences prefs) => FlowSettings(
+    defaultReminderMinutes:
+        prefs.getStringList(reminderKey)?.map(int.parse).toList() ?? const [],
     themeMode: ThemeMode.values.byName(
       prefs.getString(themeModeKey) ?? 'system',
     ),
@@ -162,6 +167,10 @@ class FlowSettings with FlowSettingsMappable, LeapSettings {
       prefs.getString(calendarViewKey) ?? 'list',
     ),
   );
+  Future<void> saveReminders(SharedPreferences prefs) => prefs.setStringList(
+    reminderKey,
+    defaultReminderMinutes.map((m) => m.toString()).toList(),
+  );
   Future<void> saveThemeMode(SharedPreferences prefs) =>
       prefs.setString(themeModeKey, themeMode.name);
   Future<void> saveDesign(SharedPreferences prefs) =>
@@ -184,6 +193,7 @@ class FlowSettings with FlowSettingsMappable, LeapSettings {
       prefs.setString(calendarViewKey, calendarView.name);
 
   Future<void> save(SharedPreferences prefs) async {
+    await saveReminders(prefs);
     await saveThemeMode(prefs);
     await saveDesign(prefs);
     await saveNativeTitleBar(prefs);
@@ -211,6 +221,11 @@ class SettingsCubit extends Cubit<FlowSettings>
   ) async {
     final prefs = await SharedPreferences.getInstance();
     await save(prefs);
+  }
+
+  Future<void> changeReminders(List<int> minutes) {
+    emit(state.copyWith(defaultReminderMinutes: minutes));
+    return _runSave(state.saveReminders);
   }
 
   Future<void> changeThemeMode(ThemeMode mode) {

@@ -43,6 +43,9 @@ class ICalConverter {
 
     CalendarItem? currentItem;
     Note? currentNote;
+    bool inAlarm = false;
+    String? action;
+    int? minutes;
     final items = List<CalendarItem>.from(data?.items ?? []);
     var currentEvent = event ?? Event(id: createUniqueUint8List());
     var currentNotebook = notebook ?? Notebook(id: createUniqueUint8List());
@@ -60,9 +63,48 @@ class ICalConverter {
 
       value = _unescape(value);
 
+      // Alarm properties (especially DESCRIPTION) belong to the nested component.
+      if (key == 'BEGIN' && value.toUpperCase() == 'VALARM') {
+        inAlarm = true;
+        action = null;
+        minutes = null;
+        continue;
+      }
+      if (inAlarm) {
+        if (key == 'END' && value.toUpperCase() == 'VALARM') {
+          if (currentItem != null && action == 'DISPLAY' && minutes != null) {
+            currentItem = currentItem.copyWith(
+              reminderMinutes: {
+                ...currentItem.reminderMinutes,
+                minutes,
+              }.toList(),
+            );
+          }
+          inAlarm = false;
+        } else if (key == 'ACTION') {
+          action = value.toUpperCase();
+        } else if (key == 'TRIGGER') {
+          minutes =
+              keyParts
+                  .skip(1)
+                  .every(
+                    (p) => const {
+                      'RELATED=START',
+                      'VALUE=DURATION',
+                    }.contains(p.toUpperCase()),
+                  )
+              ? _triggerMinutes(value)
+              : null;
+        }
+        if (key != 'END' || (value != 'VEVENT' && value != 'VTODO')) continue;
+        inAlarm = false;
+      }
       if (key == 'BEGIN') {
         if (value == 'VEVENT') {
-          currentItem = FixedCalendarItem(eventId: currentEvent.id);
+          currentItem = FixedCalendarItem(
+            id: createUniqueUint8List(),
+            eventId: currentEvent.id,
+          );
         } else if (value == 'VTODO') {
           currentNote = Note(notebookId: currentNotebook.id!);
         }
@@ -218,6 +260,7 @@ class ICalConverter {
       end: item.end,
       status: item.status,
       color: item.color,
+      reminderMinutes: item.reminderMinutes,
       repeatType: rrule.repeatType,
       interval: rrule.interval,
       variation: _variationFromRRule(rrule),
@@ -242,6 +285,7 @@ class ICalConverter {
       end: item.end,
       status: item.status,
       color: item.color,
+      reminderMinutes: item.reminderMinutes,
       exceptions: distinctExceptions,
     );
   }
@@ -376,8 +420,38 @@ class ICalConverter {
       'EXDATE:${item.exceptions.map(_formatException).join(',')}',
     'STATUS:${_formatEventStatus(item.status)}',
     if (item.color != null) 'X-FLOW-COLOR:${_formatColor(item.color!)}',
+    for (final m in item.reminderMinutes.toSet())
+      if (m >= 0) ...[
+        'BEGIN:VALARM',
+        'ACTION:DISPLAY',
+        'TRIGGER:${m == 0 ? "" : "-"}PT${m}M',
+        'DESCRIPTION:${_escape(item.name.isEmpty ? "Reminder" : item.name)}',
+        'END:VALARM',
+      ],
     'END:VEVENT',
   ];
+
+  // Flow stores start-relative, whole-minute reminders only.
+  int? _triggerMinutes(String value) {
+    final match = RegExp(
+      r'^([+-]?)P(?:(\d{1,8})W|(?:(\d{1,8})D)?(?:T(?:(\d{1,8})H)?(?:(\d{1,8})M)?(?:(\d{1,8})S)?)?)$',
+    ).firstMatch(value.toUpperCase());
+    if (match == null ||
+        value.toUpperCase().endsWith('T') ||
+        match.groups([2, 3, 4, 5, 6]).every((v) => v == null)) {
+      return null;
+    }
+    int part(int index) => int.parse(match[index] ?? '0');
+    final seconds = part(6);
+    final minutes =
+        ((part(2) * 7 + part(3)) * 24 + part(4)) * 60 + part(5) + seconds ~/ 60;
+    if (seconds % 60 != 0 ||
+        (minutes > 0 && match[1] != '-') ||
+        minutes > 5256000) {
+      return null;
+    }
+    return minutes;
+  }
 
   String _formatRRule(RepeatingCalendarItem item) {
     final parts = <String>['FREQ=${_formatRepeatType(item.repeatType)}'];

@@ -1,3 +1,4 @@
+import 'package:flow/widgets/reminder_field.dart';
 import 'package:flow/widgets/event_color_field.dart';
 import 'package:flow/cubits/alarm.dart';
 import 'package:flow/cubits/flow.dart';
@@ -65,6 +66,14 @@ class _CalendarItemDialogState extends State<CalendarItemDialog> {
     _source = widget.source ?? '';
     _item = widget.item ?? FixedCalendarItem(eventId: widget.event?.id);
     _service = context.read<FlowCubit>().getService(_source).calendarItem;
+    if (_create && _item.reminderMinutes.isEmpty) {
+      final settings = context
+          .read<FlowCubit>()
+          .sourcesService
+          .settingsCubit
+          .state;
+      _item = _item.copyWith(reminderMinutes: settings.defaultReminderMinutes);
+    }
     if (_item is RepeatingCalendarItem) {
       final repeating = _item as RepeatingCalendarItem;
       _isRepeating = true;
@@ -103,6 +112,7 @@ class _CalendarItemDialogState extends State<CalendarItemDialog> {
 
   CalendarItem _buildPersistedItem() {
     final start = _item.start;
+    final reminders = start != null ? _item.reminderMinutes : const <int>[];
     if (!_isRepeating ||
         start == null ||
         _item.type == CalendarItemType.pending) {
@@ -116,6 +126,7 @@ class _CalendarItemDialogState extends State<CalendarItemDialog> {
         end: _item.end,
         status: _item.status,
         color: _item.color,
+        reminderMinutes: reminders,
       );
     }
 
@@ -139,6 +150,7 @@ class _CalendarItemDialogState extends State<CalendarItemDialog> {
       end: _item.end,
       status: _item.status,
       color: _item.color,
+      reminderMinutes: reminders,
       repeatType: _repeatType,
       interval: _repeatInterval,
       variation: variation,
@@ -170,7 +182,7 @@ class _CalendarItemDialogState extends State<CalendarItemDialog> {
   Future<void> _save() async {
     if (_saving || _service?.isEditable != true) return;
     if (_formKey.currentState?.validate() != true) return;
-    final item = _buildPersistedItem();
+    var item = _buildPersistedItem();
     final validationError = _validate(item);
     if (validationError != null) {
       setState(() => _error = validationError);
@@ -192,6 +204,17 @@ class _CalendarItemDialogState extends State<CalendarItemDialog> {
         }
         _item = created;
       } else {
+        // Calendar views pass an expanded occurrence. Editing its reminders
+        // must not move the beginning of a finite series to that occurrence.
+        if (item is RepeatingCalendarItem &&
+            item.id != null &&
+            item.start == widget.item?.start &&
+            item.end == widget.item?.end) {
+          final series = await _service?.getCalendarItem(item.id!);
+          if (series is RepeatingCalendarItem) {
+            item = item.copyWith(start: series.start, end: series.end);
+          }
+        }
         final updated = await _service?.updateCalendarItem(item) ?? false;
         if (!updated) {
           if (mounted) {
@@ -312,6 +335,7 @@ class _CalendarItemDialogState extends State<CalendarItemDialog> {
             },
           ),
         IconButton(
+          tooltip: AppLocalizations.of(context).alarm,
           icon: const PhosphorIcon(PhosphorIconsLight.alarm),
           onPressed: () async {
             final alarm = Alarm(
@@ -673,6 +697,20 @@ class _CalendarItemDialogState extends State<CalendarItemDialog> {
                                   ],
                                   if (type != CalendarItemType.pending) ...[
                                     const SizedBox(height: 16),
+                                    if (!readOnly ||
+                                        _item.reminderMinutes.isNotEmpty)
+                                      ReminderField(
+                                        label: AppLocalizations.of(context)
+                                            .reminders,
+                                        minutes: _item.reminderMinutes,
+                                        onChanged: readOnly
+                                            ? null
+                                            : (values) => setState(() {
+                                                _item = _item.copyWith(
+                                                  reminderMinutes: values,
+                                                );
+                                              }),
+                                      ),
                                     CheckboxListTile(
                                       title: Text(
                                         AppLocalizations.of(context).repeat,

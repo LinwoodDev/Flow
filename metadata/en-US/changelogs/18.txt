@@ -1,2 +1,6 @@
 * Upgrade to Flutter 3.50 and Dart 3.14
 * Add preset and HEX colors for events and calendar entries (#157)
+* Add multiple reminders to calendar entries, including recurring events
+* Set default reminders in General settings
+* Sync reminders with device calendars and import and export iCalendar display alarms
+* Move existing standalone alarms to the local SQLite database

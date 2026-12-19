@@ -15,6 +15,26 @@ class CalendarItemDatabaseService extends CalendarItemService
     with TableService {
   CalendarItemDatabaseService();
 
+  void Function()? onChanged;
+
+  /// Load definitions without expanding unrelated calendar entries.
+  Future<List<CalendarItem>> reminderItems() async {
+    final rows = await db!.query(
+      'calendarItems',
+      where: "start IS NOT NULL AND reminderMinutes != '[]' AND status != ?",
+      whereArgs: [EventStatus.cancelled.name],
+    );
+    return rows.map(CalendarItem.fromDatabase).toList();
+  }
+
+  Iterable<CalendarItem> occurrences(
+    CalendarItem item,
+    DateTime from,
+    DateTime to,
+  ) => item is RepeatingCalendarItem
+      ? _expandRepeatingCalendarItem(item, from, to)
+      : [item];
+
   static const _defaultRangeDays = 31;
   static const _repeatingRuntimeType = 'RepeatingCalendarItem';
 
@@ -41,6 +61,7 @@ class CalendarItemDatabaseService extends CalendarItemService
         until INTEGER,
         exceptions TEXT,
         color INTEGER,
+        reminderMinutes TEXT NOT NULL DEFAULT '[]',
         FOREIGN KEY (eventId) REFERENCES events(id) ON DELETE CASCADE
       )
     """);
@@ -833,28 +854,31 @@ class CalendarItemDatabaseService extends CalendarItemService
     item = item.copyWith(id: id);
     final row = await db?.insert('calendarItems', item.toDatabase());
     if (row == null) return null;
+    onChanged?.call();
     return item;
   }
 
   @override
   Future<bool> updateCalendarItem(CalendarItem item) async {
-    return await db?.update(
+    final changed =
+        await db?.update(
           'calendarItems',
           item.toDatabase(),
           where: 'id = ?',
           whereArgs: [item.id],
         ) ==
         1;
+    if (changed) onChanged?.call();
+    return changed;
   }
 
   @override
   Future<bool> deleteCalendarItem(Uint8List id) async {
-    return await db?.delete(
-          'calendarItems',
-          where: 'id = ?',
-          whereArgs: [id],
-        ) ==
+    final changed =
+        await db?.delete('calendarItems', where: 'id = ?', whereArgs: [id]) ==
         1;
+    if (changed) onChanged?.call();
+    return changed;
   }
 
   @override
@@ -870,6 +894,7 @@ class CalendarItemDatabaseService extends CalendarItemService
   @override
   Future<void> clear() async {
     await db?.delete('calendarItems');
+    onChanged?.call();
   }
 }
 

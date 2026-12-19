@@ -125,6 +125,43 @@ void main() {
     await tester.pumpAndSettle();
   });
 
+  testWidgets('new entries use editable reminder defaults', (tester) async {
+    await settings.changeReminders([10]);
+    final result = Completer<Object?>();
+    await openDialog(
+      tester,
+      CalendarItemDialog(
+        source: '',
+        create: true,
+        item: FixedCalendarItem(start: DateTime(2027, 1, 1, 9)),
+      ),
+      result,
+    );
+    final chip = find.text('1 hour before');
+    await tester.dragUntilVisible(
+      chip,
+      find.byType(ListView).first,
+      const Offset(0, -150),
+    );
+    await tester.ensureVisible(chip);
+    await tester.pumpAndSettle();
+    await tester.tap(chip);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Save'));
+    await tester.pump();
+    await tester.runAsync(() async {
+      final item =
+          (await database.calendarItem.getCalendarItems()).single.source;
+      expect(item.reminderMinutes, [10, 60]);
+      expect(
+        FlowSettings.fromPrefs(await SharedPreferences.getInstance())
+            .defaultReminderMinutes,
+        [10],
+      );
+    });
+    await tester.pumpAndSettle();
+  });
+
   testWidgets('recurring entry editor persists its color', (tester) async {
     final result = Completer<Object?>();
     await openDialog(

@@ -45,6 +45,17 @@ class SourcesService {
 
   SourcesService(this.settingsCubit);
 
+  VoidCallback? onCalendarChanged;
+
+  void _watchCalendar(DatabaseService service) {
+    service.calendarItem.onChanged = _calendarChanged;
+    service.event.onDeleted = _calendarChanged;
+  }
+
+  void _calendarChanged() {
+    if (syncState.value.status != SyncStatus.syncing) onCalendarChanged?.call();
+  }
+
   Future<bool> shouldSync() async {
     final mode = settingsCubit.state.syncMode;
     if (mode == SyncMode.manual) {
@@ -61,6 +72,7 @@ class SourcesService {
   Future<void> setup() async {
     local = DatabaseService(openDatabase);
     await local.setup('local');
+    _watchCalendar(local);
     remotes.clear();
     for (var storage in settingsCubit.state.remotes) {
       await _connectRemote(
@@ -80,6 +92,7 @@ class SourcesService {
     return operation.whenComplete(() {
       if (identical(_activeSync, operation)) {
         _activeSync = null;
+        onCalendarChanged?.call();
       }
     });
   }
@@ -144,6 +157,7 @@ class SourcesService {
   Future<void> _connectRemote(RemoteStorage storage, String? password) async {
     final db = RemoteDatabaseService(openDatabase);
     await db.setup(storage.toFilename());
+    _watchCalendar(db);
 
     remotes.add(RemoteService.fromStorage(db, storage, password));
   }
@@ -183,6 +197,7 @@ class SourcesService {
     remotes.removeWhere(
       (element) => element.remoteStorage.toFilename() == name,
     );
+    onCalendarChanged?.call();
     await synchronize();
   }
 

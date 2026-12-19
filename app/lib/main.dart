@@ -5,6 +5,7 @@ import 'package:dynamic_color/dynamic_color.dart';
 import 'package:flow/cubits/alarm.dart';
 import 'package:flow/cubits/flow.dart';
 import 'package:flow/api/storage/sources.dart';
+import 'package:flow/api/storage/reminders.dart';
 import 'package:flow/pages/alarm/countdown.dart';
 import 'package:flow/pages/alarm/page.dart';
 import 'package:flow/pages/calendar/filter.dart';
@@ -43,6 +44,7 @@ import 'setup.dart'
     if (dart.library.io) 'setup_io.dart';
 
 String? dataPath;
+final _messenger = GlobalKey<ScaffoldMessengerState>();
 
 Future<void> main(List<String> args) async {
   setupAPI();
@@ -58,12 +60,36 @@ Future<void> main(List<String> args) async {
 
   final prefs = await SharedPreferences.getInstance();
   final settingsCubit = SettingsCubit(prefs);
-  final alarmCubit = AlarmCubit(prefs);
 
   final sourcesService = SourcesService(settingsCubit);
   await sourcesService.setup();
+  final alarmCubit = await AlarmCubit.open(sourcesService.local.db, prefs);
 
   await setup(settingsCubit, sourcesService, alarmCubit);
+  ReminderScheduler(
+    sourcesService,
+    showInApp: (alarm) {
+      _messenger.currentState?.showSnackBar(
+        SnackBar(
+          content: Text(
+            [
+              alarm.title,
+              alarm.description,
+            ].where((text) => text.isNotEmpty).join('\n'),
+          ),
+        ),
+      );
+    },
+    onError: () {
+      final messenger = _messenger.currentState;
+      if (messenger == null) return;
+      messenger.showSnackBar(
+        SnackBar(
+          content: Text(AppLocalizations.of(messenger.context).reminderFailed),
+        ),
+      );
+    },
+  ).start();
   FlutterNativeSplash.remove();
   runApp(
     MultiBlocProvider(
@@ -206,6 +232,7 @@ class FlowApp extends StatelessWidget {
       builder: (context, state) => MaterialApp.router(
         debugShowCheckedModeBanner: false,
         routerConfig: _router,
+        scaffoldMessengerKey: _messenger,
         title: applicationName,
         theme: getThemeData(
           state.design,

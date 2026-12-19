@@ -8,7 +8,7 @@ import '../model.dart';
 
 part 'model.mapper.dart';
 
-List<int> _decodeExceptions(dynamic value) {
+List<int> _decodeIntegers(dynamic value) {
   if (value == null) return const [];
   if (value is List) {
     return value
@@ -70,6 +70,9 @@ sealed class CalendarItem
   /// Optional opaque ARGB color. Null uses the default or linked event color.
   final int? color;
 
+  /// Minutes before the start of each occurrence. Zero means at start.
+  final List<int> reminderMinutes;
+
   const CalendarItem({
     this.id,
     this.name = '',
@@ -80,10 +83,15 @@ sealed class CalendarItem
     this.end,
     this.status = EventStatus.confirmed,
     this.color,
+    this.reminderMinutes = const [],
   });
 
   factory CalendarItem.fromDatabase(Map<String, dynamic> row) {
-    final mapped = {...row, 'exceptions': _decodeExceptions(row['exceptions'])};
+    final mapped = {
+      ...row,
+      'reminderMinutes': _decodeIntegers(row['reminderMinutes']),
+      'exceptions': _decodeIntegers(row['exceptions']),
+    };
     final runtimeType = row['runtimeType']?.toString();
     if (runtimeType == 'RepeatingCalendarItem' ||
         runtimeType == 'repeating' ||
@@ -117,7 +125,10 @@ sealed class CalendarItem
         (start == null || (date.end?.isAfter(start!) ?? true));
   }
 
-  Map<String, dynamic> toDatabase() => {...toMap()};
+  Map<String, dynamic> toDatabase() => {
+    ...toMap(),
+    'reminderMinutes': jsonEncode(reminderMinutes),
+  };
 }
 
 @MappableClass()
@@ -133,11 +144,12 @@ final class FixedCalendarItem extends CalendarItem
     super.end,
     super.status,
     super.color,
+    super.reminderMinutes,
   });
 
   @override
   Map<String, dynamic> toDatabase() => {
-    ...toMap(),
+    ...super.toDatabase(),
     'runtimeType': 'FixedCalendarItem',
   };
 }
@@ -190,6 +202,7 @@ final class RepeatingCalendarItem extends CalendarItem
     super.end,
     super.status,
     super.color,
+    super.reminderMinutes,
     this.repeatType = RepeatType.daily,
     this.interval = 1,
     this.variation = 0,
@@ -200,7 +213,7 @@ final class RepeatingCalendarItem extends CalendarItem
 
   @override
   Map<String, dynamic> toDatabase() => {
-    ...toMap(),
+    ...super.toDatabase(),
     'runtimeType': 'RepeatingCalendarItem',
     'exceptions': jsonEncode(exceptions),
   };

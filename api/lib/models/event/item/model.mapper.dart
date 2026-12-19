@@ -133,6 +133,13 @@ class CalendarItemMapper extends ClassMapperBase<CalendarItem> {
     _$color,
     opt: true,
   );
+  static List<int> _$reminderMinutes(CalendarItem v) => v.reminderMinutes;
+  static const Field<CalendarItem, List<int>> _f$reminderMinutes = Field(
+    'reminderMinutes',
+    _$reminderMinutes,
+    opt: true,
+    def: const [],
+  );
 
   @override
   final MappableFields<CalendarItem> fields = const {
@@ -145,6 +152,7 @@ class CalendarItemMapper extends ClassMapperBase<CalendarItem> {
     #end: _f$end,
     #status: _f$status,
     #color: _f$color,
+    #reminderMinutes: _f$reminderMinutes,
   };
 
   static CalendarItem _instantiate(DecodingData data) {
@@ -171,6 +179,7 @@ mixin CalendarItemMappable {
 
 abstract class CalendarItemCopyWith<$R, $In extends CalendarItem, $Out>
     implements ClassCopyWith<$R, $In, $Out> {
+  ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>> get reminderMinutes;
   $R call({
     Uint8List? id,
     String? name,
@@ -181,6 +190,7 @@ abstract class CalendarItemCopyWith<$R, $In extends CalendarItem, $Out>
     DateTime? end,
     EventStatus? status,
     int? color,
+    List<int>? reminderMinutes,
   });
   CalendarItemCopyWith<$R2, $In, $Out2> $chain<$R2, $Out2>(Then<$Out2, $R2> t);
 }
@@ -259,6 +269,13 @@ class FixedCalendarItemMapper extends ClassMapperBase<FixedCalendarItem> {
     _$color,
     opt: true,
   );
+  static List<int> _$reminderMinutes(FixedCalendarItem v) => v.reminderMinutes;
+  static const Field<FixedCalendarItem, List<int>> _f$reminderMinutes = Field(
+    'reminderMinutes',
+    _$reminderMinutes,
+    opt: true,
+    def: const [],
+  );
 
   @override
   final MappableFields<FixedCalendarItem> fields = const {
@@ -271,6 +288,7 @@ class FixedCalendarItemMapper extends ClassMapperBase<FixedCalendarItem> {
     #end: _f$end,
     #status: _f$status,
     #color: _f$color,
+    #reminderMinutes: _f$reminderMinutes,
   };
 
   static FixedCalendarItem _instantiate(DecodingData data) {
@@ -284,6 +302,7 @@ class FixedCalendarItemMapper extends ClassMapperBase<FixedCalendarItem> {
       end: data.dec(_f$end),
       status: data.dec(_f$status),
       color: data.dec(_f$color),
+      reminderMinutes: data.dec(_f$reminderMinutes),
     );
   }
 
@@ -359,6 +378,8 @@ abstract class FixedCalendarItemCopyWith<
 >
     implements CalendarItemCopyWith<$R, $In, $Out> {
   @override
+  ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>> get reminderMinutes;
+  @override
   $R call({
     Uint8List? id,
     String? name,
@@ -369,6 +390,7 @@ abstract class FixedCalendarItemCopyWith<
     DateTime? end,
     EventStatus? status,
     int? color,
+    List<int>? reminderMinutes,
   });
   FixedCalendarItemCopyWith<$R2, $In, $Out2> $chain<$R2, $Out2>(
     Then<$Out2, $R2> t,
@@ -384,6 +406,13 @@ class _FixedCalendarItemCopyWithImpl<$R, $Out>
   late final ClassMapperBase<FixedCalendarItem> $mapper =
       FixedCalendarItemMapper.ensureInitialized();
   @override
+  ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>> get reminderMinutes =>
+      ListCopyWith(
+        $value.reminderMinutes,
+        (v, t) => ObjectCopyWith(v, $identity, t),
+        (v) => call(reminderMinutes: v),
+      );
+  @override
   $R call({
     Object? id = $none,
     String? name,
@@ -394,6 +423,7 @@ class _FixedCalendarItemCopyWithImpl<$R, $Out>
     Object? end = $none,
     EventStatus? status,
     Object? color = $none,
+    List<int>? reminderMinutes,
   }) => $apply(
     FieldCopyWithData({
       if (id != $none) #id: id,
@@ -405,6 +435,7 @@ class _FixedCalendarItemCopyWithImpl<$R, $Out>
       if (end != $none) #end: end,
       if (status != null) #status: status,
       if (color != $none) #color: color,
+      if (reminderMinutes != null) #reminderMinutes: reminderMinutes,
     }),
   );
   @override
@@ -418,6 +449,7 @@ class _FixedCalendarItemCopyWithImpl<$R, $Out>
     end: data.get(#end, or: $value.end),
     status: data.get(#status, or: $value.status),
     color: data.get(#color, or: $value.color),
+    reminderMinutes: data.get(#reminderMinutes, or: $value.reminderMinutes),
   );
 
   @override
@@ -502,6 +534,10 @@ class RepeatingCalendarItemMapper
     _$color,
     opt: true,
   );
+  static List<int> _$reminderMinutes(RepeatingCalendarItem v) =>
+      v.reminderMinutes;
+  static const Field<RepeatingCalendarItem, List<int>> _f$reminderMinutes =
+      Field('reminderMinutes', _$reminderMinutes, opt: true, def: const []);
   static RepeatType _$repeatType(RepeatingCalendarItem v) => v.repeatType;
   static const Field<RepeatingCalendarItem, RepeatType> _f$repeatType = Field(
     'repeatType',
@@ -555,6 +591,7 @@ class RepeatingCalendarItemMapper
     #end: _f$end,
     #status: _f$status,
     #color: _f$color,
+    #reminderMinutes: _f$reminderMinutes,
     #repeatType: _f$repeatType,
     #interval: _f$interval,
     #variation: _f$variation,
@@ -574,6 +611,7 @@ class RepeatingCalendarItemMapper
       end: data.dec(_f$end),
       status: data.dec(_f$status),
       color: data.dec(_f$color),
+      reminderMinutes: data.dec(_f$reminderMinutes),
       repeatType: data.dec(_f$repeatType),
       interval: data.dec(_f$interval),
       variation: data.dec(_f$variation),
@@ -653,6 +691,8 @@ abstract class RepeatingCalendarItemCopyWith<
   $Out
 >
     implements CalendarItemCopyWith<$R, $In, $Out> {
+  @override
+  ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>> get reminderMinutes;
   ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>> get exceptions;
   @override
   $R call({
@@ -665,6 +705,7 @@ abstract class RepeatingCalendarItemCopyWith<
     DateTime? end,
     EventStatus? status,
     int? color,
+    List<int>? reminderMinutes,
     RepeatType? repeatType,
     int? interval,
     int? variation,
@@ -686,6 +727,13 @@ class _RepeatingCalendarItemCopyWithImpl<$R, $Out>
   late final ClassMapperBase<RepeatingCalendarItem> $mapper =
       RepeatingCalendarItemMapper.ensureInitialized();
   @override
+  ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>> get reminderMinutes =>
+      ListCopyWith(
+        $value.reminderMinutes,
+        (v, t) => ObjectCopyWith(v, $identity, t),
+        (v) => call(reminderMinutes: v),
+      );
+  @override
   ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>> get exceptions =>
       ListCopyWith(
         $value.exceptions,
@@ -703,6 +751,7 @@ class _RepeatingCalendarItemCopyWithImpl<$R, $Out>
     Object? end = $none,
     EventStatus? status,
     Object? color = $none,
+    List<int>? reminderMinutes,
     RepeatType? repeatType,
     int? interval,
     int? variation,
@@ -720,6 +769,7 @@ class _RepeatingCalendarItemCopyWithImpl<$R, $Out>
       if (end != $none) #end: end,
       if (status != null) #status: status,
       if (color != $none) #color: color,
+      if (reminderMinutes != null) #reminderMinutes: reminderMinutes,
       if (repeatType != null) #repeatType: repeatType,
       if (interval != null) #interval: interval,
       if (variation != null) #variation: variation,
@@ -739,6 +789,7 @@ class _RepeatingCalendarItemCopyWithImpl<$R, $Out>
     end: data.get(#end, or: $value.end),
     status: data.get(#status, or: $value.status),
     color: data.get(#color, or: $value.color),
+    reminderMinutes: data.get(#reminderMinutes, or: $value.reminderMinutes),
     repeatType: data.get(#repeatType, or: $value.repeatType),
     interval: data.get(#interval, or: $value.interval),
     variation: data.get(#variation, or: $value.variation),

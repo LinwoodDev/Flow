@@ -13,9 +13,9 @@ void main() {
   setupAPI();
   sqfliteFfiInit();
 
-  for (final oldVersion in [4, 5]) {
+  for (final oldVersion in [4, 5, 6]) {
     test(
-      'version $oldVersion migrates colors without data loss',
+      'version $oldVersion migrates colors and reminders without data loss',
       () async {
         final tempDirectory = await Directory.systemTemp.createTemp(
           'flow-migration-test-',
@@ -59,6 +59,12 @@ void main() {
                 exceptions TEXT
               )
             ''');
+                if (oldVersion == 6) {
+                  await db.execute('ALTER TABLE events ADD color INTEGER');
+                  await db.execute(
+                    'ALTER TABLE calendarItems ADD color INTEGER',
+                  );
+                }
               },
             ),
           );
@@ -106,6 +112,7 @@ void main() {
           expect(recurrence.count, 3);
           expect(recurrence.weeklyWeekdays, [DateTime.monday]);
           expect(recurrence.color, isNull);
+          expect(recurrence.reminderMinutes, isEmpty);
           final event = (await service.event.createEvent(
             const Event(name: 'School', color: 0xffabcdef),
           ))!;

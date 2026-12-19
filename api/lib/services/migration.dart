@@ -133,4 +133,13 @@ Future<void> migrateDatabase(
       }
     }
   }
+
+  if (oldVersion < 7) {
+    final columns = await db.rawQuery('PRAGMA table_info(calendarItems)');
+    if (!columns.any((column) => column['name'] == 'reminderMinutes')) {
+      await db.execute(
+        "ALTER TABLE calendarItems ADD reminderMinutes TEXT NOT NULL DEFAULT '[]'",
+      );
+    }
+  }
 }

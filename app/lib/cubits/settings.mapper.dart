@@ -197,6 +197,14 @@ class FlowSettingsMapper extends ClassMapperBase<FlowSettings> {
   @override
   final String id = 'FlowSettings';
 
+  static List<int> _$defaultReminderMinutes(FlowSettings v) =>
+      v.defaultReminderMinutes;
+  static const Field<FlowSettings, List<int>> _f$defaultReminderMinutes = Field(
+    'defaultReminderMinutes',
+    _$defaultReminderMinutes,
+    opt: true,
+    def: const [],
+  );
   static String _$locale(FlowSettings v) => v.locale;
   static const Field<FlowSettings, String> _f$locale = Field(
     'locale',
@@ -270,6 +278,7 @@ class FlowSettingsMapper extends ClassMapperBase<FlowSettings> {
 
   @override
   final MappableFields<FlowSettings> fields = const {
+    #defaultReminderMinutes: _f$defaultReminderMinutes,
     #locale: _f$locale,
     #themeMode: _f$themeMode,
     #nativeTitleBar: _f$nativeTitleBar,
@@ -284,6 +293,7 @@ class FlowSettingsMapper extends ClassMapperBase<FlowSettings> {
 
   static FlowSettings _instantiate(DecodingData data) {
     return FlowSettings(
+      defaultReminderMinutes: data.dec(_f$defaultReminderMinutes),
       locale: data.dec(_f$locale),
       themeMode: data.dec(_f$themeMode),
       nativeTitleBar: data.dec(_f$nativeTitleBar),
@@ -359,6 +369,8 @@ extension FlowSettingsValueCopy<$R, $Out>
 
 abstract class FlowSettingsCopyWith<$R, $In extends FlowSettings, $Out>
     implements ClassCopyWith<$R, $In, $Out> {
+  ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>>
+  get defaultReminderMinutes;
   ListCopyWith<
     $R,
     RemoteStorage,
@@ -366,6 +378,7 @@ abstract class FlowSettingsCopyWith<$R, $In extends FlowSettings, $Out>
   >
   get remotes;
   $R call({
+    List<int>? defaultReminderMinutes,
     String? locale,
     ThemeMode? themeMode,
     bool? nativeTitleBar,
@@ -389,6 +402,13 @@ class _FlowSettingsCopyWithImpl<$R, $Out>
   late final ClassMapperBase<FlowSettings> $mapper =
       FlowSettingsMapper.ensureInitialized();
   @override
+  ListCopyWith<$R, int, ObjectCopyWith<$R, int, int>>
+  get defaultReminderMinutes => ListCopyWith(
+    $value.defaultReminderMinutes,
+    (v, t) => ObjectCopyWith(v, $identity, t),
+    (v) => call(defaultReminderMinutes: v),
+  );
+  @override
   ListCopyWith<
     $R,
     RemoteStorage,
@@ -401,6 +421,7 @@ class _FlowSettingsCopyWithImpl<$R, $Out>
   );
   @override
   $R call({
+    List<int>? defaultReminderMinutes,
     String? locale,
     ThemeMode? themeMode,
     bool? nativeTitleBar,
@@ -413,6 +434,8 @@ class _FlowSettingsCopyWithImpl<$R, $Out>
     CalendarView? calendarView,
   }) => $apply(
     FieldCopyWithData({
+      if (defaultReminderMinutes != null)
+        #defaultReminderMinutes: defaultReminderMinutes,
       if (locale != null) #locale: locale,
       if (themeMode != null) #themeMode: themeMode,
       if (nativeTitleBar != null) #nativeTitleBar: nativeTitleBar,
@@ -427,6 +450,10 @@ class _FlowSettingsCopyWithImpl<$R, $Out>
   );
   @override
   FlowSettings $make(CopyWithData data) => FlowSettings(
+    defaultReminderMinutes: data.get(
+      #defaultReminderMinutes,
+      or: $value.defaultReminderMinutes,
+    ),
     locale: data.get(#locale, or: $value.locale),
     themeMode: data.get(#themeMode, or: $value.themeMode),
     nativeTitleBar: data.get(#nativeTitleBar, or: $value.nativeTitleBar),
