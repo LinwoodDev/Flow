@@ -7,10 +7,9 @@ list(APPEND FLUTTER_PLUGIN_LIST
   dynamic_color
   flutter_secure_storage_windows
   flutter_timezone
-  screen_retriever_windows
   url_launcher_windows
   share_plus
-  window_manager
+  lw_sysapi
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

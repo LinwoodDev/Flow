@@ -8,6 +8,7 @@ import 'package:timezone/data/latest_all.dart' as tz;
 import 'package:timezone/timezone.dart' as tz;
 
 import 'api/storage/sources.dart';
+import 'api/window.dart';
 import 'cubits/alarm.dart';
 import 'cubits/settings.dart';
 import 'main.dart';
@@ -19,18 +20,12 @@ Future<void> setup(
   AlarmCubit alarmCubit,
 ) async {
   if (Platform.isWindows || Platform.isLinux || Platform.isMacOS) {
-    await windowManager.ensureInitialized();
-
-    final windowOptions = WindowOptions(
-      minimumSize: const Size(420, 300),
-      titleBarStyle: settingsCubit.state.nativeTitleBar
-          ? TitleBarStyle.normal
-          : TitleBarStyle.hidden,
-      title: applicationName,
-    );
-    windowManager.waitUntilReadyToShow(windowOptions, () async {
-      await windowManager.show();
-      await windowManager.focus();
+    withCurrentWindow((window) {
+      window.minimumSize = const Size(420, 300).toNative();
+      window.title = applicationName;
+      window.applyNativeTitleBar(settingsCubit.state.nativeTitleBar);
+      window.show();
+      window.focus();
     });
   }
   await general_setup.setup(settingsCubit, sourcesService, alarmCubit);

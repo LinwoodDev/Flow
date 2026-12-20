@@ -26,6 +26,7 @@ import 'package:flow_api/models/model.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter_localized_locales/flutter_localized_locales.dart';
+import 'package:settings_leap/settings_leap.dart';
 import 'package:window_manager/window_manager.dart';
 
 import 'cubits/settings.dart';
@@ -114,9 +115,9 @@ final GoRouter _router = GoRouter(
       path: '/settings',
       builder: (context, state) => const SettingsPage(),
       routes: [
-        for (final id in settingsTree.pages.keys)
+        for (final id in settingsTree.pageIds)
           GoRoute(
-            path: id,
+            path: settingsLeapPagePath(id),
             builder: (context, state) => SettingsDetailsPage(
               id: id,
               focusedId: state.extra is String ? state.extra as String : null,
@@ -228,7 +229,8 @@ class FlowApp extends StatelessWidget {
           previous.themeMode != current.themeMode ||
           previous.locale != current.locale ||
           previous.density != current.density ||
-          previous.highContrast != current.highContrast,
+          previous.highContrast != current.highContrast ||
+          previous.nativeTitleBar != current.nativeTitleBar,
       builder: (context, state) => MaterialApp.router(
         debugShowCheckedModeBanner: false,
         routerConfig: _router,

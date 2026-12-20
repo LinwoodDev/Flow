@@ -242,6 +242,7 @@ export default defineConfig({
       },
     }),
     AstroPWAIntegration({
+      includeManifestIcons: false, // The PNG glob below already caches these icons.
       generateSW: {
         skipWaiting: true,
         clientsClaim: true,

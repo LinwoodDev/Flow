@@ -13,12 +13,9 @@ import '../../cubits/settings.dart';
 
 import 'package:settings_leap/settings_leap.dart';
 
-import 'home.dart';
-
 final dataSettingsPage = SettingsLeapPage<FlowSettings>(
   displayName: (context) => AppLocalizations.of(context).data,
   icon: PhosphorIconsLight.database,
-  appBarBuilder: flowSettingsAppBar,
   sections: {
     'database': SettingsLeapSection(
       settings: [

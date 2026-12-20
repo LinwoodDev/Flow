@@ -63,7 +63,7 @@ jobs:
       - name: Set source timestamp
         shell: bash
         run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
           cache: true

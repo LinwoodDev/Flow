@@ -11,6 +11,7 @@ import 'package:flow/src/generated/i18n/app_localizations.dart';
 import 'package:material_leap/material_leap.dart';
 import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:window_manager/window_manager.dart';
+import 'package:flow/api/window.dart';
 
 import '../main.dart';
 
@@ -154,7 +155,12 @@ class _NativeWindowArea extends StatelessWidget {
   Widget build(BuildContext context) {
     return DragToMoveArea(
       child: GestureDetector(
-        onSecondaryTap: () => windowManager.popUpWindowMenu(),
+        onSecondaryTapUp: (details) {
+          if (!Window.isSystemMenuSupported()) return;
+          withCurrentWindow((window) {
+            window.showSystemMenu(details.globalPosition.toNative());
+          });
+        },
         child: child,
       ),
     );

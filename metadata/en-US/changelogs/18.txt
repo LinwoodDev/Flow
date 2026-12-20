@@ -4,3 +4,6 @@
 * Set default reminders in General settings
 * Sync reminders with device calendars and import and export iCalendar display alarms
 * Move existing standalone alarms to the local SQLite database
+* Improve settings navigation and desktop window controls
+
+Read more here: https://linwood.dev/flow/0.7.2

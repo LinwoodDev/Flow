@@ -5,7 +5,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_leap/material_leap.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:settings_leap/settings_leap.dart';
 
 import 'general.dart';
@@ -16,7 +15,7 @@ final settingsTree = SettingsLeapTree<FlowSettings>({
   'general': generalSettingsPage,
   'data': dataSettingsPage,
   'personalization': personalizationSettingsPage,
-});
+}, appBarBuilder: settingsLeapWindowAppBar<SettingsCubit, FlowSettings>);
 
 class SettingsPage extends StatelessWidget {
   final bool isDialog;
@@ -39,22 +38,10 @@ class SettingsPage extends StatelessWidget {
             ? null
             : (context, id, page, focusedId) {
                 context.go(
-                  '/settings/${id.replaceAll('.', '/')}',
+                  '/settings/${settingsLeapPagePath(id)}',
                   extra: focusedId,
                 );
               },
-        closeButton: IconButton.outlined(
-          icon: const PhosphorIcon(PhosphorIconsLight.x),
-          onPressed: () {
-            final navigator = Navigator.of(context, rootNavigator: isDialog);
-            if (isDialog) {
-              navigator.pop();
-            } else {
-              navigator.maybePop();
-            }
-          },
-          tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
-        ),
       ),
     );
 
@@ -98,6 +85,7 @@ class SettingsDetailsPage extends StatelessWidget {
       builder: (context, state) => SettingsLeapGeneratedPage<FlowSettings>(
         page: page,
         pageId: id,
+        appBarBuilder: settingsTree.appBarBuilder,
         focusedId: focusedId,
         state: state,
         inView: inView,
@@ -108,20 +96,3 @@ class SettingsDetailsPage extends StatelessWidget {
     );
   }
 }
-
-PreferredSizeWidget flowSettingsAppBar(
-  BuildContext context,
-  FlowSettings state,
-  bool inView,
-  Widget title,
-  List<Widget>? actions,
-) => inView
-    ? AppBar(
-        title: title,
-        backgroundColor: Colors.transparent,
-        actions: actions ?? const [],
-      )
-    : WindowTitleBar<SettingsCubit, FlowSettings>(
-        title: title,
-        actions: actions ?? const [],
-      );

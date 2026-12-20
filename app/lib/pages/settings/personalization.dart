@@ -11,11 +11,9 @@ import 'package:flow/theme.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flow/src/generated/i18n/app_localizations.dart';
-import 'package:window_manager/window_manager.dart';
+import 'package:flow/api/window.dart';
 
 import 'package:settings_leap/settings_leap.dart';
-
-import 'home.dart';
 
 String _getLocaleName(BuildContext context, String locale) => locale.isNotEmpty
     ? LocaleNames.of(context)?.nameOf(locale.replaceAll('-', '_')) ?? locale
@@ -34,7 +32,6 @@ String _getDensityName(BuildContext context, ThemeDensity density) =>
 final personalizationSettingsPage = SettingsLeapPage<FlowSettings>(
   displayName: (context) => AppLocalizations.of(context).personalization,
   icon: PhosphorIconsLight.monitor,
-  appBarBuilder: flowSettingsAppBar,
   sections: {
     'appearance': SettingsLeapSection(
       settings: [
@@ -108,9 +105,7 @@ final personalizationSettingsPage = SettingsLeapPage<FlowSettings>(
           read: (state) => state.nativeTitleBar,
           write: (context, value) {
             context.read<SettingsCubit>().changeNativeTitleBar(value);
-            windowManager.setTitleBarStyle(
-              value ? TitleBarStyle.normal : TitleBarStyle.hidden,
-            );
+            withCurrentWindow((window) => window.applyNativeTitleBar(value));
           },
         ),
         SettingsLeapBoolSetting(

@@ -14,12 +14,10 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:http/http.dart' as http;
 
 import '../intro/dialog.dart';
-import 'home.dart';
 
 final generalSettingsPage = SettingsLeapPage<FlowSettings>(
   displayName: (context) => AppLocalizations.of(context).general,
   icon: PhosphorIconsLight.gear,
-  appBarBuilder: flowSettingsAppBar,
   sections: {
     'update': SettingsLeapSection(
       displayName: (context) => AppLocalizations.of(context).update,

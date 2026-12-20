@@ -47,7 +47,7 @@ jobs:
         with:
           java-version: "25"
           distribution: "temurin"
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
           cache: true
@@ -200,7 +200,7 @@ jobs:
           $version = (Select-String -Path pubspec.yaml -Pattern '^  flutter: (.+)$').Matches.Groups[1].Value.Trim()
           if (-not $version) { throw 'Flutter version is missing from pubspec.yaml' }
           "version=$version" >> $env:GITHUB_OUTPUT
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version: ${{ steps.flutter-version.outputs.version }}
           channel: "master"
@@ -278,7 +278,7 @@ jobs:
           $version = (Select-String -Path pubspec.yaml -Pattern '^  flutter: (.+)$').Matches.Groups[1].Value.Trim()
           if (-not $version) { throw 'Flutter version is missing from pubspec.yaml' }
           "version=$version" >> $env:GITHUB_OUTPUT
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version: ${{ steps.flutter-version.outputs.version }}
           cache: true
@@ -337,6 +337,7 @@ jobs:
             fuse \
             libgtk-3-dev \
             libx11-dev \
+            libxi-dev \
             pkg-config \
             cmake \
             ninja-build \
@@ -349,7 +350,7 @@ jobs:
             libsecret-1-dev \
             libjsoncpp-dev \
             rpm
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
           # Use the pinned Git tag when no native ARM64 SDK archive exists.
@@ -520,7 +521,7 @@ jobs:
       - name: Set source timestamp
         shell: bash
         run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
           cache: true
@@ -577,7 +578,7 @@ jobs:
       - name: Set source timestamp
         shell: bash
         run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
           cache: true
@@ -911,7 +912,7 @@ jobs:
         with:
           java-version: "25"
           distribution: "temurin"
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
           cache: true
@@ -922,7 +923,7 @@ jobs:
       - name: Setup Fastlane
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "4.0.9"
+          ruby-version: "4.0.10"
           bundler-cache: true
           working-directory: app/android
       - name: 🚀 Deploy to Play Store
@@ -947,14 +948,14 @@ jobs:
         with:
           token: ${{ secrets.CI_PAT }}
       - if: ${{ github.ref == 'refs/tags/stable' }}
-        uses: vedantmgoyal2009/winget-releaser@v2
+        uses: vedantmgoyal9/winget-releaser@v2
         with:
           identifier: LinwoodDev.Flow
           version: ${{ needs.deploy.outputs.version }}
           release-tag: v${{ needs.deploy.outputs.version }}
           token: ${{ secrets.CI_PAT }}
       - if: ${{ github.ref == 'refs/tags/nightly' }}
-        uses: vedantmgoyal2009/winget-releaser@v2
+        uses: vedantmgoyal9/winget-releaser@v2
         with:
           identifier: LinwoodDev.Flow.Nightly
           version: ${{ needs.deploy.outputs.version }}
