@@ -1,11 +1,11 @@
 ---
 import SharedDownloadButton from "@linwooddev/starlight-style/components/DownloadButton.astro";
+import type { ComponentProps } from "astro/types";
 
-export interface Props {
-  title: string;
-  href: string;
-  after?: string;
-}
+export type Props = ComponentProps<typeof SharedDownloadButton>;
+
+// Translated web pages also use this component for the hosted preview.
+const { href, download = !/^https:\/\/(?:preview|web)\.flow\.linwood\.dev(?:[/?#]|$)/i.test(href), ...props } = Astro.props;
 ---
 
-<SharedDownloadButton {...Astro.props} />
+<SharedDownloadButton {...props} href={href} download={download} />
