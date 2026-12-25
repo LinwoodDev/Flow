@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Greške
 ---
 
-| Error code | HTTP status code | Opis                |
+| Kôd greške | HTTP statusni kôd | Opis         |
 | ---------- | ---------------- | ------------------- |
-| `0`        | `404`            | Page not found      |
-| `1`        | `404`            | Invalid api version |
-| `2`        | `403`            | Forbidden           |
-| `3`        | `400`            | Bad request         |
+| `0`        | `404`            | Stranica nije pronađena      |
+| `1`        | `404`            | Nevažeća verzija API-ja |
+| `2`        | `403`            | Pristup zabranjen           |
+| `3`        | `400`            | Neispravan zahtev         |

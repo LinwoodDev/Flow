@@ -1,71 +1,62 @@
 ---
-title: Política de Privacidade
+title: Política de privacidade
 tableOfContents: false
 ---
 
-Esta é a política de privacidade do aplicativo. Por favor, leia-o com cuidado.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Esta é a política de privacidade da aplicação. Leia-a com atenção.
+[Leia a política de privacidade do site](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor criou o aplicativo Flow como um aplicativo Open Source. Este SERVIÇO é fornecido pelo CodeDoctor sem nenhum custo e destina-se a ser usado como está.
+A CodeDoctor desenvolveu o Flow como uma aplicação de código aberto. A CodeDoctor disponibiliza este SERVIÇO gratuitamente para utilização tal como se encontra.
 
-Esta página é usada para informar aos visitantes sobre minhas políticas com a coleção, uso, e divulgação de Informações Pessoais, se alguém decidir usar meu Serviço.
+Esta página informa os visitantes sobre as minhas práticas de recolha, utilização e divulgação de dados pessoais de quem decidir utilizar o meu Serviço.
 
-Se você optar por usar meu Serviço, você concorda com a coleta e utilização de informações em relação a esta política. As Informações pessoais que eu coleto são usadas para fornecer e melhorar o
-Serviço. Eu não usarei ou compartilharei suas informações com ninguém, exceto como descrito nesta Política de Privacidade.
+Ao optar por utilizar o meu Serviço, aceita a recolha e a utilização de informações nos termos desta política. Os dados pessoais que recolho destinam-se a prestar e a melhorar o Serviço. Só utilizarei ou partilharei os seus dados com terceiros nos casos descritos nesta Política de Privacidade.
 
-Os termos usados nesta Política de Privacidade têm os mesmos significados em nossos Termos e Condições, que é acessível no Flow, a menos que esteja definido de outra forma nesta Política de Privacidade.
+Salvo indicação em contrário nesta Política de Privacidade, os termos aqui utilizados têm o mesmo significado que nos nossos Termos e Condições, disponíveis no Flow.
 
-**Coleta e Uso de Informações**
+**Recolha e utilização de informações**
 
-Para uma melhor experiência, ao usar nosso Serviço, posso exigir que você nos forneça certas informações de identificação pessoal. As informações que eu solicitei serão mantidas no seu dispositivo e
-não são coletadas por mim de forma alguma.
+Para melhorar a sua experiência ao utilizar o nosso Serviço, poderei pedir-lhe que nos forneça determinados dados que permitam identificá-lo. Os dados solicitados permanecem no seu dispositivo e não são recolhidos por mim de forma alguma.
 
-O aplicativo usa serviços de terceiros que podem coletar informações usadas para identificá-lo.
+A aplicação utiliza serviços de terceiros que podem recolher informações que permitam identificá-lo.
 
-Link para a política de privacidade de provedores de serviços de terceiros usados pelo aplicativo
+Ligação para a política de privacidade dos prestadores de serviços externos utilizados pela aplicação
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
 **Cookies**
 
-Cookies são arquivos com uma pequena quantidade de dados que são comumente usados como identificadores únicos anônimos. Estes são enviados para seu navegador a partir dos sites que você visita e são armazenados na memória interna
-do seu dispositivo.
+Os cookies são ficheiros com uma pequena quantidade de dados, normalmente utilizados como identificadores únicos e anónimos. Os sites que visita enviam-nos para o seu navegador e estes ficam guardados na memória interna do dispositivo.
 
-Este Serviço não usa esses "cookies" explicitamente. No entanto, o app pode usar códigos de terceiros e bibliotecas que usam "cookies" para coletar informações e melhorar seus serviços. Você tem a opção
-de aceitar ou recusar esses cookies e saber quando um cookie está sendo enviado para seu dispositivo. Se você optar por recusar nossos cookies, pode não ser capaz de usar algumas partes deste Serviço.
+Este Serviço não utiliza explicitamente estes cookies. No entanto, a aplicação pode utilizar código e bibliotecas de terceiros que usam cookies para recolher informações e melhorar os respetivos serviços. Pode aceitar ou recusar estes cookies e saber quando é enviado um cookie para o seu dispositivo. Se recusar os nossos cookies, poderá não conseguir utilizar algumas partes deste Serviço.
 
 **Prestadores de serviços**
 
-Eu posso empregar empresas e indivíduos de terceiros pelas seguintes razões:
+Posso contratar empresas ou pessoas externas pelos seguintes motivos:
 
-- Para facilitar nosso Serviço;
-- Fornecer o Serviço em nosso nome;
-- Para executar serviços relacionados ao serviço; ou
-- Para nos ajudar a analisar como é usado nosso Serviço.
+* Facilitar o funcionamento do nosso Serviço
+* Prestar o Serviço em nosso nome
+* Prestar serviços relacionados com o Serviço
+* Ajudar-nos a analisar a utilização do nosso Serviço
 
-Eu quero informar aos usuários deste Serviço que estes terceiros têm acesso às suas Informações Pessoais. O motivo é executar as tarefas que lhes foram atribuídas em nosso nome. No entanto, eles são obrigados
-a não divulgar ou usar as informações para qualquer outro propósito.
+Gostaria de informar os utilizadores deste Serviço de que estes terceiros têm acesso aos seus dados pessoais. O acesso permite-lhes executar as tarefas que lhes foram atribuídas em nosso nome. Contudo, são obrigados a não divulgar nem utilizar as informações para qualquer outra finalidade.
 
-**Security**
+**Segurança**
 
-Valorizo a sua confiança ao fornecer-nos suas Informações Pessoais, assim nos esforçamos por utilizar meios comercialmente aceitáveis para as proteger. Mas lembre-se de que nenhum método de transmissão pela internet,
-ou método de armazenamento eletrônico é 100% seguro e confiável, e não posso garantir sua absoluta segurança.
+Agradeço a confiança que deposita em nós ao fornecer-nos os seus dados pessoais. Procuramos protegê-los através de meios comercialmente aceitáveis. No entanto, nenhum método de transmissão pela Internet ou de armazenamento eletrónico é totalmente seguro e fiável, pelo que não posso garantir a segurança absoluta dos dados.
 
-**Links para Outros Sites**
+**Ligações para outros sites**
 
-Este Serviço pode conter links para outros sites. Se você clicar em um link de terceiros, você será direcionado para esse site. Note-se que estes sítios externos não são operados por mim. Portanto,
-recomendo que você revise a Política de Privacidade destes sites. Eu não tenho controle e não assumo nenhuma responsabilidade pelo conteúdo, políticas de privacidade ou práticas de sites ou serviços de terceiros.
+Este Serviço pode conter ligações para outros sites. Ao clicar numa ligação de terceiros, será encaminhado para o site correspondente. Não sou responsável pela gestão desses sites externos. Por isso, recomendo vivamente que consulte a política de privacidade desses sites. Não controlo nem assumo qualquer responsabilidade pelo conteúdo, pelas políticas de privacidade ou pelas práticas de sites ou serviços de terceiros.
 
-**Alterações nesta Política de Privacidade**
+**Alterações a esta Política de Privacidade**
 
-Eu posso atualizar nossa Política de Privacidade de vez em quando. Assim, recomendamos que você revise esta página periodicamente para quaisquer alterações. Eu irei notificá-lo de qualquer alteração publicando a nova Política de Privacidade nesta
-página.
+Posso atualizar a nossa Política de Privacidade ocasionalmente. Por isso, recomendo que consulte esta página periodicamente para verificar se houve alterações. Informarei os utilizadores de quaisquer alterações através da publicação da nova Política de Privacidade nesta página.
 
-Esta política é eficaz a partir de 2021-02-07
+Esta política entra em vigor a 7 de fevereiro de 2021.
 
-**Contact Us**
+**Contacte-nos**
 
-Se você tiver dúvidas ou sugestões sobre a minha Política de Privacidade, não hesite em me contatar pelo contact@linwood.dev.
+Se tiver dúvidas ou sugestões sobre a minha Política de Privacidade, contacte-me através de contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Esta política foi criada em [privacypolicytemplate.net](https://privacypolicytemplate.net) e adaptada com o [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

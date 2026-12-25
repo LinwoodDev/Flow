@@ -6,17 +6,17 @@ Topluluk bölümüne hoş geldiniz.
 
 ## Teşekkürler
 
-Özel teşekkürler:
+Aşağıdaki projelere özellikle teşekkür ederiz
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) ile platformlar arası arayüz geliştirme
+* [window_manager](https://github.com/leanflutter/window_manager) ile masaüstü pencerelerini yönetme
+* [Starlight](https://github.com/withastro/starlight) ile belge hazırlama
+* [Phosphor Icons](https://phosphoricons.com/) ile simgeler
 
-Diğer tüm lisansları ayarlar bölümünde bulabilirsiniz.
+Diğer tüm lisansları Ayarlar bölümünde bulabilirsiniz.
 
-## Kullanışlı bağlantılar
+## Yararlı bağlantılar
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Planifică evenimente, gestionează sarcini și ia notițe într-un singur calendar

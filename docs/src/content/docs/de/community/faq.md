@@ -2,25 +2,25 @@
 title: Häufig gestellte Fragen
 ---
 
-Hier sind einige häufig gestellte Fragen.
+Hier findest du Antworten auf häufige Fragen zu Flow.
 
 ## Web
 
-### Wie installiere ich die Web-Version?
+### Wie installiere ich die Webversion?
 
-Sie können die Web-Version installieren, indem Sie auf den Installations-Button in der Titelleiste klicken.
-Danach können Sie diese App offline nutzen.
+Klicke in der Titelleiste deines Browsers auf das Symbol zum Installieren.
+Anschließend kannst du Flow auch offline verwenden.
 
-### Flow does not load on Brave
+### Flow lädt in Brave nicht
 
-Brave Benutzer, die die 'Fingerabdruck blockieren'-Einstellung auf "Aggressiv" eingestellt haben, müssen diese in "Standard" oder einfach nur 'Fingerabdruckblock' ändern.
-Klicken Sie auf das Schildsymbol in der Adressleiste, um die Einstellung zu ändern.
-Versuchen Sie, Ihren Browser auf die neueste Version zu aktualisieren.
+Wenn du in Brave den Schutz vor Fingerprinting auf „Aggressiv“ gesetzt hast, wechsle zu „Standard“ oder aktiviere nur „Fingerprinting blockieren“.
+Klicke dazu in der Adressleiste auf das Schildsymbol.
+Versuche auch, deinen Browser zu aktualisieren.
 
-## Mobil
+## Mobilgeräte
 
-### iOS support
+### Unterstützung für iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Für iOS gibt es eine Vorschauversion von Flow. [Hier kannst du sie herunterladen](https://flow.linwood.dev/downloads/ios). [Warum gibt es Flow nicht im App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

@@ -1,71 +1,62 @@
 ---
-title: Privacy Policy
+title: מדיניות פרטיות
 tableOfContents: false
 ---
 
-This is the privacy policy of the app. Please read it carefully.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+זוהי מדיניות הפרטיות של היישום. יש לקרוא אותה בעיון.
+[לקריאת מדיניות הפרטיות של האתר](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor built the Flow app as an Open Source app. This SERVICE is provided by CodeDoctor at no cost and is intended for use as is.
+CodeDoctor פיתח את Flow כיישום בקוד פתוח. CodeDoctor מספק את השירות ללא תשלום לשימוש כפי שהוא.
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+דף זה מסביר למבקרים את המדיניות שלי בנוגע לאיסוף מידע אישי, לשימוש בו ולמסירתו בעת השימוש בשירות שלי.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the
-Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+הבחירה להשתמש בשירות מהווה הסכמה לאיסוף מידע ולשימוש בו בהתאם למדיניות זו. המידע האישי שאני אוסף משמש לאספקת השירות ולשיפורו. לא אשתמש במידע שלכם ולא אשתף אותו עם אחרים אלא כמתואר במדיניות פרטיות זו.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Flow unless otherwise defined in this Privacy Policy.
+למונחים במדיניות פרטיות זו אותה משמעות כמו בתנאי השימוש הזמינים ב־Flow, אלא אם הוגדרו אחרת במדיניות זו.
 
-**Information Collection and Use**
+**איסוף מידע ושימוש בו**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and
-is not collected by me in any way.
+כדי לשפר את חוויית השימוש בשירות, ייתכן שאבקש מכם למסור פרטים מסוימים המאפשרים לזהות אתכם. המידע שאבקש יישמר במכשיר שלכם ולא ייאסף על ידי בשום דרך.
 
-The app does use third party services that may collect information used to identify you.
+היישום נעזר בשירותים חיצוניים שעשויים לאסוף מידע שניתן להשתמש בו כדי לזהות אתכם.
 
-Link to privacy policy of third party service providers used by the app
+קישור למדיניות הפרטיות של ספקי השירות החיצוניים שהיישום נעזר בהם
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**קובצי עוגיות**
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's
-internal memory.
+עוגיות הן קבצים המכילים מעט נתונים ובדרך כלל משמשים כמזהים ייחודיים אנונימיים. האתרים שבהם אתם מבקרים שולחים אותן לדפדפן והן נשמרות בזיכרון הפנימי של המכשיר.
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option
-to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+שירות זה אינו משתמש בעוגיות במישרין. עם זאת, היישום עשוי להשתמש בקוד ובספריות של צדדים שלישיים שנעזרים בעוגיות כדי לאסוף מידע ולשפר את שירותיהם. אפשר לקבל את העוגיות או לדחות אותן ולקבל הודעה כשעוגייה נשלחת למכשיר. דחיית העוגיות שלנו עלולה למנוע שימוש בחלקים מסוימים של השירות.
 
-**Service Providers**
+**ספקי שירות**
 
-I may employ third-party companies and individuals due to the following reasons:
+ייתכן שאיעזר בחברות ובאנשים חיצוניים מהסיבות הבאות.
 
-- To facilitate our Service;
-- To provide the Service on our behalf;
-- To perform Service-related services; or
-- To assist us in analyzing how our Service is used.
+* הקלה על תפעול השירות
+* אספקת השירות מטעמנו
+* ביצוע עבודות הקשורות לשירות
+* סיוע בניתוח אופן השימוש בשירות
 
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated
-not to disclose or use the information for any other purpose.
+חשוב לי ליידע את המשתמשים שלגורמים האלה יש גישה למידע האישי שלהם. הגישה נועדה לאפשר להם לבצע את המשימות שהטלנו עליהם מטעמנו. עם זאת, הם מחויבים שלא למסור את המידע או להשתמש בו לכל מטרה אחרת.
 
-**Security**
+**אבטחה**
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet,
-or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+אני מעריך את האמון שאתם נותנים בנו במסירת מידע אישי ולכן אנו שואפים להגן עליו באמצעים המקובלים מבחינה מסחרית. עם זאת, שום שיטה להעברת מידע באינטרנט או לאחסון אלקטרוני אינה בטוחה ואמינה לחלוטין, ואיני יכול להבטיח אבטחה מוחלטת.
 
-**Links to Other Sites**
+**קישורים לאתרים אחרים**
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly
-advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+השירות עשוי לכלול קישורים לאתרים אחרים. לחיצה על קישור חיצוני תעביר אתכם לאתר המתאים. האתרים החיצוניים האלה אינם מופעלים על ידי. לכן אני ממליץ בחום לעיין במדיניות הפרטיות שלהם. אין לי שליטה על התוכן, מדיניות הפרטיות או נוהלי העבודה של אתרים ושירותים של צדדים שלישיים ואיני נושא באחריות להם.
 
-**Changes to This Privacy Policy**
+**שינויים במדיניות הפרטיות**
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this
-page.
+ייתכן שאעדכן את מדיניות הפרטיות מעת לעת. לכן מומלץ לחזור לדף זה מדי פעם כדי לבדוק אם חלו שינויים. אודיע על כל שינוי באמצעות פרסום מדיניות הפרטיות החדשה בדף זה.
 
-This policy is effective as of 2021-02-07
+מדיניות זו בתוקף מ־7 בפברואר 2021.
 
-**Contact Us**
+**יצירת קשר**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at contact@linwood.dev.
+לשאלות או להצעות בנוגע למדיניות הפרטיות שלי אפשר לפנות אליי בכתובת contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+המדיניות נוצרה באתר [privacypolicytemplate.net](https://privacypolicytemplate.net) והותאמה באמצעות [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

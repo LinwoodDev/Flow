@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Plan events, manage tasks and take notes in one calendar

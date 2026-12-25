@@ -1,15 +1,15 @@
 {
-  "dashboard": "Hallintapaneeli",
+  "dashboard": "Yleiskatsaus",
   "translate": "Käännä",
   "calendar": "Kalenteri",
   "resources": "Resurssit",
   "users": "Käyttäjät",
   "user": "Käyttäjä",
   "sources": "Lähteet",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sourceNameHint": "Valinnainen, esim. Työkalenteri",
+  "readOnly": "Vain luku",
+  "readOnlySourceDescription": "Voit tarkastella tämän lähteen tietoja, mutta et voi lisätä, muokata tai poistaa kohteita.",
+  "storedItems": "{count, plural, =0{Ei tallennettuja kohteita} =1{1 tallennettu kohde} other{{count} tallennettua kohdetta}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,45 +17,45 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "Määrät perustuvat tämän laitteen tietoihin. Toistuva kalenterimerkintä lasketaan vain kerran. Päivitä määrät synkronoimalla yhdistetyt lähteet.",
+  "sourceCountsUnavailable": "Kohteiden määrä ei ole saatavilla",
+  "calendarEntries": "Kalenterimerkinnät",
+  "syncNow": "Synkronoi nyt",
+  "sourcesDescription": "Valitse, minne tietosi tallennetaan, ja pidä yhdistetyt kalenterit ajan tasalla.",
+  "connectedSources": "Yhdistetyt lähteet",
+  "noConnectedSources": "Ei vielä yhdistettyjä lähteitä",
+  "noConnectedSourcesDescription": "Yhdistä kalenteri, jotta voit synkronoida sen toisen laitteen tai palvelun kanssa. Paikalliset tiedot ovat aina käytettävissä täällä.",
+  "localSourceDescription": "Tälle laitteelle tallennetut tiedot. Avaa lähde, jos haluat viedä tietokannan tai tarkastella tallennustilan tietoja.",
+  "sourceDetails": "Lähteen tiedot",
+  "sourceType": "Lähteen tyyppi",
+  "sourceBehavior": "Näin lähde toimii",
+  "allDeviceCalendars": "Kaikki laitteen käytettävissä olevat kalenterit",
+  "selectedCalendars": "Valittujen kalenterien tunnukset",
   "settings": "Asetukset",
   "create": "Luo",
   "information": "Tiedot",
   "source": "Lähde",
   "license": "Lisenssi",
-  "thirdPartyLicenses": "Kolmannen Osapuolen Lisenssit",
+  "thirdPartyLicenses": "Kolmansien osapuolten lisenssit",
   "documentation": "Dokumentaatio",
-  "privacyPolicy": "Yksityisyyden Suoja",
-  "imprint": "Jälki",
-  "releaseNotes": "Julkaise Muistiinpanot",
+  "privacyPolicy": "Tietosuojaseloste",
+  "imprint": "Julkaisijan tiedot",
+  "releaseNotes": "Julkaisutiedot",
   "changelog": "Muutosloki",
-  "legal": "Oikeudellinen",
+  "legal": "Oikeudelliset tiedot",
   "personalization": "Mukauttaminen",
-  "design": "Ulkoasu",
+  "design": "Värimalli",
   "language": "Kieli",
   "theme": "Teema",
   "classic": "Klassinen",
-  "systemDefault": "Järjestelmän Oletus",
+  "systemDefault": "Järjestelmän oletus",
   "light": "Vaalea",
   "dark": "Tumma",
   "createResource": "Luo resurssi",
   "cancel": "Peruuta",
   "name": "Nimi",
   "description": "Kuvaus",
-  "start": "Aloita",
+  "start": "Alku",
   "next": "Seuraava",
   "skip": "Ohita",
   "back": "Takaisin",
@@ -69,12 +69,12 @@
   "month": "Kuukausi",
   "version": "Versio",
   "intro": "Esittely",
-  "caldavDescription": "CalDAV käyttöliittymän avulla voit käyttää tietoja tahansa CalDAV palvelimen. Se on rajoitettu tuki ja vain perustoiminnot ovat tuettuja. Voit käyttää sitä synkronoidaksesi dataa muiden laitteiden tai palveluiden kanssa.",
-  "webdavDescription": "WebDAV käyttöliittymän avulla voit käyttää tietoja tahansa WebDAV palvelimella. Se tiedostoja ja hakemistoja tallentaa tietoja. Voit käyttää sitä synkronoida tietoja muiden laitteiden tai palvelujen kanssa.",
+  "caldavDescription": "Synkronoi kalenterit muiden laitteiden ja palveluiden kanssa CalDAV-palvelimen kautta. Flow tukee CalDAVin perustoimintoja.",
+  "webdavDescription": "Synkronoi tiedot muiden laitteiden ja palveluiden kanssa WebDAV-palvelimen tiedostojen ja kansioiden avulla.",
   "server": "Palvelin",
-  "serverDescription": "Synkronoi tietosi natiivin Linwood Flow palvelimen kanssa. Tätä suositellaan käyttäjille, jotka haluavat itse isännöidä tietojaan.",
-  "googleDescription": "Synkronoi tietosi Googlen kanssa. Tämä on suositeltavaa käyttäjille, jotka haluavat käyttää Google-tiliään päästäkseen käsiksi tietoihinsa. Kaikki ominaisuudet eivät ole käytettävissä tällä asetuksella.",
-  "microsoftDescription": "Synkronoi tietosi Microsoftin kanssa. Tämä on suositeltavaa käyttäjille, jotka haluavat käyttää Microsoft-tiliään päästäkseen käsiksi tietoihinsa. Kaikki ominaisuudet eivät ole käytettävissä tällä asetuksella.",
+  "serverDescription": "Synkronoi tietosi oman Linwood Flow -palvelimesi kanssa.",
+  "googleDescription": "Synkronoi tietosi Google-tilisi kanssa. Kaikki toiminnot eivät ole käytettävissä.",
+  "microsoftDescription": "Synkronoi tietosi Microsoft-tilisi kanssa. Kaikki toiminnot eivät ole käytettävissä.",
   "addSource": "Lisää lähde",
   "local": "Paikallinen",
   "close": "Sulje",
@@ -88,13 +88,17 @@
   "end": "Loppu",
   "location": "Sijainti",
   "status": "Tila",
+  "color": "Väri",
+  "defaultColor": "Oletusväri",
+  "colorHex": "Heksavärikoodi",
+  "invalidColorHex": "Anna kuusinumeroinen heksavärikoodi, esimerkiksi #4CAF50.",
   "confirmed": "Vahvistettu",
   "draft": "Luonnos",
   "cancelled": "Peruutettu",
   "general": "Yleiset",
   "notes": "Muistiinpanot",
-  "createNote": "Luo merkintä",
-  "editNote": "Muokkaa merkintää",
+  "createNote": "Luo muistiinpano",
+  "editNote": "Muokkaa muistiinpanoa",
   "indicatorEmpty": "Kohteita ei löytynyt",
   "indicatorEmptyDescription": "Luettelo on tällä hetkellä tyhjä.",
   "indicatorLoading": "Ladataan",
@@ -102,8 +106,8 @@
   "indicatorErrorDescription": "Dataa ladattaessa tapahtui virhe.",
   "tryAgain": "Yritä uudelleen",
   "refresh": "Päivitä",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "Ei vielä synkronoitu",
+  "lastSuccessfulSync": "Viimeisin onnistunut synkronointi: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "Anna kelvollinen HTTP- tai HTTPS-osoite.",
+  "sourceAlreadyExists": "Lähde on jo yhdistetty.",
+  "connectionFailed": "Yhteyden muodostaminen epäonnistui: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "Näytä salasana",
+  "hidePassword": "Piilota salasana",
+  "endBeforeStart": "Loppuaika ei voi olla ennen alkuaikaa.",
+  "repeatUntilBeforeStart": "Toisto ei voi päättyä ennen ensimmäistä tapahtumaa.",
+  "saveFailed": "Muutoksia ei voitu tallentaa. Yritä uudelleen.",
+  "deleteFailed": "Kohdetta ei voitu poistaa. Yritä uudelleen.",
+  "futureAlarmRequired": "Valitse hälytykselle tuleva ajankohta.",
+  "deleteAlarm": "Poista hälytys {name}",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "Haluatko poistaa hälytyksen {name}?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "Poista kalenterimerkintä {name}",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "Haluatko poistaa kalenterimerkinnän {name}?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} {date} klo {time} {location} ({status})",
+  "eventInfo": "{event} {date} klo {time}, {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -187,8 +191,8 @@
   },
   "filter": "Suodatin",
   "done": "Valmis",
-  "inProgress": "Toiminto käynnissä",
-  "note": "Huomautus",
+  "inProgress": "Kesken",
+  "note": "Muistiinpano",
   "delete": "Poista",
   "edit": "Muokkaa",
   "deleteGroup": "Poista ryhmä {name}",
@@ -219,18 +223,18 @@
     }
   },
   "noData": "Tietoja ei ole näytettäväksi.",
-  "noEvents": "Ei ole mitään näytettäviä tapahtumia.",
+  "noEvents": "Ei näytettäviä tapahtumia.",
   "group": "Ryhmä",
   "search": "Etsi",
   "events": "Tapahtumat",
-  "past": "Menneisyys",
+  "past": "Menneet",
   "decentralized": "Hajautettu",
-  "decentralizedDescription": "Hajautetun käyttöliittymän avulla voit käyttää tietoja miltä tahansa hajautetulta palvelimelta. Voit käyttää sitä synkronoidaksesi tietosi muiden laitteiden tai palveluiden kanssa.",
+  "decentralizedDescription": "Synkronoi tietoja laitteiden ja palveluiden välillä hajautetun palvelimen kautta.",
   "importFile": "Tuo tiedosto",
-  "importFileDescription": "Tuo tiedosto laitteestasi. Voit tuoda tietokantatiedoston toisesta Linwood Flow instanssista tai tavallisesta kalenteritiedostosta.",
-  "icalDescription": "ICal käyttöliittymän avulla voit käyttää tietoja tahansa iCal palvelimella. Se voi vain lukea tietoja ja ei tue kirjoittamista. Voit käyttää sitä synkronoidaksesi dataa muiden laitteiden tai palvelujen kanssa, jotka eivät tue CalDAV:ta.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
+  "importFileDescription": "Tuo laitteelta Flow-tietokanta tai kalenteritiedosto.",
+  "icalDescription": "Tilaa iCal-kalenteri vain luku -tilassa palvelusta, joka ei tue CalDAVia.",
+  "deviceCalendar": "Laitteen kalenteri",
+  "deviceCalendarDescription": "Katsele ja hallinnoi laitteen kalenterien tapahtumia.",
   "resource": "Resurssi",
   "editResource": "Muokkaa resurssia",
   "deleteResource": "Poista resurssi {name}",
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Odottaa",
+  "pending": "Ajastamaton",
   "removeEvent": "Poista tapahtuma",
   "event": "Tapahtuma",
-  "nativeTitleBar": "Alkuperäinen otsikkopalkki",
+  "nativeTitleBar": "Järjestelmän otsikkopalkki",
   "blocked": "Estetty",
-  "countEvents": "{count, plural, =0 {Ei tapahtumia} one {1 tapahtuma} other {{count} tapahtumia}}",
+  "countEvents": "{count, plural, =0{Ei tapahtumia} =1{1 tapahtuma} other{{count} tapahtumaa}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,7 +294,7 @@
     }
   },
   "import": "Tuo",
-  "confirmImport": "Oletko varma, että haluat tuoda sen?",
+  "confirmImport": "Haluatko tuoda tiedoston?",
   "welcome": "Tervetuloa",
   "url": "URL-osoite",
   "username": "Käyttäjätunnus",
@@ -301,12 +305,12 @@
   "synced": "Synkronoitu",
   "error": "Virhe",
   "always": "Aina",
-  "noMobile": "Ei matkapuhelinta",
+  "noMobile": "Ei mobiilidatayhteydellä",
   "manual": "Manuaalinen",
-  "syncMode": "Synkronoinnin tila",
-  "todo": "Todo",
+  "syncMode": "Synkronointitapa",
+  "todo": "Tehtävä",
   "appointment": "Tapaaminen",
-  "moment": "Hetki",
+  "moment": "Ajankohta",
   "time": "Aika",
   "deleteEvent": "Poista tapahtuma {name}",
   "@deleteEvent": {
@@ -328,25 +332,25 @@
   },
   "createAppointment": "Luo tapaaminen",
   "editAppointment": "Muokkaa tapaamista",
-  "createMoment": "Luo hetki",
-  "editMoment": "Muokkaa hetkeä",
-  "convertToNote": "Muunna muistiksi",
-  "convertToTodo": "Muunna todoksi",
+  "createMoment": "Luo ajankohta",
+  "editMoment": "Muokkaa ajankohtaa",
+  "convertToNote": "Muunna muistiinpanoksi",
+  "convertToTodo": "Muunna tehtäväksi",
   "open": "Avaa",
   "limited": "Rajoitettu",
   "notSet": "Ei asetettu",
-  "createPending": "Luo odottaa",
-  "editPending": "Muokkaa odottavia",
+  "createPending": "Luo ajastamaton merkintä",
+  "editPending": "Muokkaa ajastamatonta merkintää",
   "convertTo": "Muunna muotoon",
   "comingSoon": "Tulossa pian",
   "notSupported": "Ei tuettu",
   "databaseVersion": "Tietokannan versio",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
+  "minimize": "Pienennä",
+  "maximize": "Suurenna",
   "restore": "Palauta",
   "markdownIsSupported": "Markdown on tuettu",
   "createLabel": "Luo tunniste",
-  "editLabel": "Muokkaa nimikettä",
+  "editLabel": "Muokkaa tunnistetta",
   "deleteLabel": "Poista tunniste {name}",
   "@deleteLabel": {
     "placeholders": {
@@ -368,17 +372,17 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
+  "bold": "Lihavointi",
+  "italic": "Kursivointi",
   "strikethrough": "Yliviivaus",
   "code": "Koodi",
   "link": "Linkki",
   "codeBlock": "Koodilohko",
-  "quote": "Tarjous",
+  "quote": "Lainaus",
   "numberedList": "Numeroitu luettelo",
-  "density": "Tiheys",
+  "density": "Näyttötiheys",
   "compact": "Kompakti",
-  "comfortable": "Mukava",
+  "comfortable": "Väljä",
   "standard": "Normaali",
   "highContrast": "Korkea kontrasti",
   "labels": "Tunnisteet",
@@ -389,14 +393,14 @@
   "update": "Päivitä",
   "currentVersion": "Nykyinen versio",
   "checkForUpdates": "Tarkista päivitykset",
-  "checkForUpdatesWarning": "Tarkistamalla päivityksiä voit ottaa yhteyttä Flow verkkosivustoon saadaksesi tiedot.",
+  "checkForUpdatesWarning": "Flow tarkistaa päivitykset ottamalla yhteyden verkkosivustoonsa.",
   "usingLatestStable": "Käytät viimeisintä vakaata versiota",
-  "usingLatestNightly": "Olet käyttämässä uusinta yöllä versiota",
+  "usingLatestNightly": "Käytät uusinta Nightly-versiota",
   "updateNow": "Päivitä nyt",
   "stable": "Vakaa",
-  "nightly": "Yöllä",
+  "nightly": "Nightly",
   "updateAvailable": "Päivitys saatavilla",
-  "countItems": "{count, plural, =0 {Ei esineitä} one {1 esine} other {{count} esineitä}}",
+  "countItems": "{count, plural, =0{Ei kohteita} =1{1 kohde} other{{count} kohdetta}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -405,15 +409,43 @@
       }
     }
   },
-  "systemTheme": "Järjestelmän teema",
+  "systemTheme": "Järjestelmän oletus",
   "desktop": "Työpöytä",
   "restoreSettingsFromFile": "Palauta asetukset tiedostosta",
   "exportSettingsToFile": "Vie asetukset tiedostoon",
-  "alarm": "Alarm",
+  "reminders": "Muistutukset",
+  "defaultReminders": "Uusien kalenterimerkintöjen oletusmuistutukset",
+  "atStart": "Alkaessa",
+  "minutesBefore": "{count, plural, =1{1 minuutti ennen} other{{count} minuuttia ennen}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{1 tunti ennen} other{{count} tuntia ennen}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{1 päivä ennen} other{{count} päivää ennen}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "Kalenteri-ilmoituksia ei voitu päivittää. Tarkista ilmoitus- ja hälytysoikeudet.",
+  "alarm": "Hälytys",
   "enabled": "Käytössä",
   "countdown": "Lähtölaskenta",
-  "unlink": "Irrota",
-  "removeSource": "Remove source {name}",
+  "unlink": "Poista linkitys",
+  "removeSource": "Poista lähde {name}",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Poistetaanko {name} Flow’sta? Myös lähteen tiliasetukset ja tallennetut kirjautumistiedot poistetaan.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "Ei ole hälytyksiä näytettäväksi.",
+  "noAlarms": "Ei hälytyksiä.",
   "allDay": "Koko päivä",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeat": "Toista",
+  "repeatFrequency": "Toistumistiheys",
+  "repeatInterval": "Toistoväli",
+  "repeatIntervalHelper": "Anna toistojen väli päivinä, viikkoina, kuukausina tai vuosina.",
+  "repeatDaily": "Päivittäin",
+  "repeatWeekly": "Viikoittain",
+  "repeatMonthly": "Kuukausittain",
+  "repeatYearly": "Vuosittain",
+  "repeatWeekdays": "Viikonpäivät",
+  "repeatMonthDays": "Kuukauden päivät",
+  "repeatOccurrences": "Kertojen määrä (valinnainen)",
+  "repeatOccurrencesHelper": "Jätä tyhjäksi, jos et halua rajoittaa määrää.",
+  "repeatUntil": "Päättyy (valinnainen)"
 }

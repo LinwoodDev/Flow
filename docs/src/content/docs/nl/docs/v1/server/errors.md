@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Fouten
 ---
 
-| Foutmelding code | HTTP status code | Beschrijving         |
-| ---------------- | ---------------- | -------------------- |
-| `0`              | `404`            | Pagina niet gevonden |
-| `1`              | `404`            | Ongeldige API versie |
-| `2`              | `403`            | Verboden             |
-| `3`              | `400`            | Slecht verzoek       |
+| Foutcode | HTTP-statuscode | Beschrijving         |
+| ---------- | ---------------- | ------------------- |
+| `0`        | `404`            | Pagina niet gevonden      |
+| `1`        | `404`            | Ongeldige API-versie |
+| `2`        | `403`            | Toegang verboden           |
+| `3`        | `400`            | Ongeldig verzoek         |

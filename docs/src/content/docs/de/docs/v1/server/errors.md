@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Fehler
 ---
 
-| Fehlercode | HTTP-Statuscode | Beschreibung          |
-| ---------- | --------------- | --------------------- |
-| `0`        | `404`           | Seite nicht gefunden  |
-| `1`        | `404`           | Ungültige Api-Version |
-| `2`        | `403`           | Verboten              |
-| `3`        | `400`           | Falsche Anfrage       |
+| Fehlercode | HTTP-Statuscode | Beschreibung         |
+| ---------- | ---------------- | ------------------- |
+| `0`        | `404`            | Seite nicht gefunden      |
+| `1`        | `404`            | Ungültige API-Version |
+| `2`        | `403`            | Zugriff verweigert           |
+| `3`        | `400`            | Ungültige Anfrage         |

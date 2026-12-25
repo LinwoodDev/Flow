@@ -1,23 +1,22 @@
 ---
-title: Nachtelijke builds
+title: Ontwikkelversies
 ---
 
 :::warning
 
-Gebruik niet de nachtelijke versie van Flow voor productie.
+Gebruik de ontwikkelversie van Flow niet in productie.
 
 :::
 
-Nightly builds zijn ontworpen om je de optie te geven om de laatste versie te testen en de nieuwste functies te krijgen
-en om feedback te geven.
+Met de ontwikkelversies kun je de nieuwste functies uitproberen en ons feedback geven.
 
-## Verkrijg de builds
+## Ontwikkelversies downloaden
 
-Ga naar de downloadpagina's van uw platform.
-Alle nightly builds worden ook gepubliceerd als pre-release op github.
+Ga naar de downloadpagina van je platform.
+Alle ontwikkelversies verschijnen ook op GitHub als voorlopige versie.
 
-## Experimenten
+## Experimentele functies
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Experimentele functies zijn nog niet klaar voor gebruik in productie.
+Ze staan standaard uit. Schakel ze in via Experimentele functies in de instellingen.
+Dit tabblad is alleen zichtbaar in de ontwikkelversie.

@@ -3,69 +3,60 @@ title: Polityka prywatności
 tableOfContents: false
 ---
 
-To jest polityka prywatności aplikacji. Należy uważnie przeczytać ten dokument.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+To polityka prywatności aplikacji. Przeczytaj ją uważnie.
+[Przeczytaj politykę prywatności strony](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor zbudował aplikację Flow jako aplikację Open Source. Usługa ta jest świadczona przez CodeDoctor za wszelką cenę i jest przeznaczona do użytku.
+CodeDoctor stworzył Flow jako aplikację z otwartym kodem źródłowym. CodeDoctor udostępnia tę USŁUGĘ bezpłatnie w jej obecnym stanie.
 
-Ta strona jest używana do informowania odwiedzających o moich zasadach z kolekcją, wykorzystanie i ujawnianie informacji osobowych, jeżeli ktoś zdecydował się skorzystać z mojej usługi.
+Na tej stronie wyjaśniam odwiedzającym, jak zbieram, wykorzystuję i ujawniam dane osobowe osób korzystających z mojej Usługi.
 
-Jeśli zdecydujesz się korzystać z mojej usługi, zgadzasz się na zbieranie i wykorzystywanie informacji w związku z tą polityką. Osobiste informacje, które gromadzę, są wykorzystywane do świadczenia i doskonalenia usługi
-. Nie wykorzystam ani nie udostępnię twoich informacji nikomu poza opisem w niniejszej Polityce prywatności.
+Korzystając z Usługi, zgadzasz się na zbieranie i wykorzystywanie informacji zgodnie z tą polityką. Zebrane dane osobowe wykorzystuję do świadczenia i doskonalenia Usługi. Nie wykorzystam Twoich danych ani nikomu ich nie udostępnię poza przypadkami opisanymi w tej polityce.
 
-Terminy używane w niniejszej Polityce Prywatności mają takie same znaczenie jak w naszym Regulaminie, które są dostępne przy przepływie danych, chyba że określono inaczej w niniejszej polityce prywatności.
+O ile niniejsza polityka prywatności nie stanowi inaczej, użyte w niej pojęcia mają takie samo znaczenie jak w naszym regulaminie dostępnym we Flow.
 
-**Gromadzenie i wykorzystanie informacji**
+**Zbieranie i wykorzystywanie informacji**
 
-Dla lepszego doświadczenia, korzystając z naszego serwisu, mogę wymagać od Państwa dostarczenia pewnych informacji możliwych do identyfikacji osobiście. Informacje, których zażądam, zostaną zachowane na Twoim urządzeniu i
-nie są zbierane przez mnie w żaden sposób.
+Aby ułatwić korzystanie z Usługi, mogę poprosić Cię o podanie pewnych danych pozwalających ustalić Twoją tożsamość. Dane te pozostaną na Twoim urządzeniu i nie będę ich w żaden sposób zbierać.
 
-Aplikacja korzysta z usług firm trzecich, które mogą gromadzić informacje używane do identyfikacji Ciebie.
+Aplikacja korzysta z usług podmiotów zewnętrznych, które mogą zbierać informacje umożliwiające identyfikację użytkownika.
 
-Link do polityki prywatności dostawców usług będących osobami trzecimi używanych przez aplikację
+Odnośniki do polityk prywatności zewnętrznych dostawców usług wykorzystywanych przez aplikację
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**Pliki cookie**
 
-Pliki cookie to pliki z niewielką ilością danych, które są powszechnie używane jako anonimowe niepowtarzalne identyfikatory. Są one wysyłane do Twojej przeglądarki ze stron, które odwiedzasz i są przechowywane w
-pamięci wewnętrznej urządzenia.
+Pliki cookie zawierają niewielkie ilości danych i zwykle służą jako unikalne, anonimowe identyfikatory. Odwiedzane strony wysyłają je do przeglądarki, a ta zapisuje je w pamięci wewnętrznej urządzenia.
 
-Ta usługa nie używa tych "ciasteczek" bezpośrednio. Aplikacja może jednak używać kodu firm trzecich i bibliotek, które używają plików cookie do zbierania informacji i ulepszania swoich usług. Masz opcję
-, aby zaakceptować lub odrzucić te ciasteczka i wiedzieć kiedy ciasteczka są wysyłane na twoje urządzenie. Jeśli zdecydujesz się odrzucić nasze ciasteczka, możesz nie być w stanie użyć części tej usługi.
+Usługa nie korzysta bezpośrednio z plików cookie. Aplikacja może jednak używać zewnętrznego kodu i bibliotek, które za pomocą plików cookie zbierają informacje i ulepszają swoje usługi. Możesz zaakceptować lub odrzucić te pliki oraz otrzymywać informacje o przesyłaniu ich na urządzenie. Jeśli odrzucisz nasze pliki cookie, niektóre części Usługi mogą być niedostępne.
 
 **Dostawcy usług**
 
-Mogę zatrudniać przedsiębiorstwa i osoby fizyczne z następujących powodów:
+Mogę korzystać z pomocy zewnętrznych firm i osób w następujących celach.
 
-- Ułatwić korzystanie z naszych usług;
-- świadczyć usługę w naszym imieniu;
-- Do świadczenia usług związanych z usługami; lub
-- Aby pomóc nam przeanalizować sposób korzystania z naszej usługi.
+* Ułatwienie działania Usługi,
+* świadczenie Usługi w naszym imieniu,
+* wykonywanie powiązanych usług lub
+* pomoc w analizie sposobu korzystania z Usługi.
 
-Chcę poinformować użytkowników tej usługi o tym, że te osoby trzecie mają dostęp do Twoich danych osobowych. Powodem jest wykonanie zadań przydzielonych im w naszym imieniu. Są one jednak zobowiązane
-do nieujawniania lub wykorzystywania informacji do innych celów.
+Informuję użytkowników Usługi, że te podmioty mają dostęp do ich danych osobowych. Potrzebują go do realizacji zadań zleconych im w naszym imieniu. Nie wolno im ujawniać tych danych ani używać ich w żadnym innym celu.
 
-**Security**
+**Bezpieczeństwo**
 
-Doceniam wasze zaufanie do dostarczania nam Twoich danych osobowych, dlatego staramy się wykorzystać akceptowalne z handlowego punktu widzenia sposoby ich ochrony. Należy jednak pamiętać, że nie ma żadnej metody transmisji przez Internet,
-lub metoda przechowywania elektronicznego jest w 100% bezpieczna i niezawodna i nie mogę zagwarantować jej absolutnego bezpieczeństwa.
+Doceniam zaufanie, jakim nas obdarzasz, przekazując swoje dane osobowe, dlatego staramy się chronić je środkami przyjętymi w praktyce handlowej. Żadna metoda przesyłania danych przez internet ani przechowywania ich elektronicznie nie jest całkowicie bezpieczna i niezawodna, więc nie mogę zagwarantować pełnego bezpieczeństwa.
 
-**Linki do innych witryn**
+**Odnośniki do innych stron**
 
-Ta usługa może zawierać linki do innych witryn. Jeśli klikniesz na link osoby trzeciej, zostaniesz przekierowany na tę stronę. Pamiętaj, że te zewnętrzne strony nie są obsługiwane przeze mnie. Dlatego też zdecydowanie
-zalecam zapoznanie się z Polityką Prywatności tych stron. Nie mam kontroli nad treścią, polityką ochrony prywatności ani praktykami stron internetowych lub usług osób trzecich.
+Usługa może zawierać odnośniki do innych stron. Kliknięcie zewnętrznego odnośnika przeniesie Cię na odpowiednią stronę. Nie zarządzam tymi zewnętrznymi stronami. Dlatego zdecydowanie zalecam zapoznanie się z ich politykami prywatności. Nie kontroluję treści, polityk prywatności ani praktyk zewnętrznych stron i usług i nie ponoszę za nie odpowiedzialności.
 
-**Zmiany w polityce prywatności**
+**Zmiany polityki prywatności**
 
-Mogę od czasu do czasu aktualizować naszą Politykę prywatności. Zaleca się zatem, aby okresowo przeglądać tę stronę pod kątem jakichkolwiek zmian. Powiadomię Cię o wszelkich zmianach, publikując nową Politykę prywatności na tej stronie
-.
+Od czasu do czasu mogę aktualizować naszą politykę prywatności. Dlatego warto regularnie sprawdzać, czy na tej stronie pojawiły się zmiany. O zmianach poinformuję, publikując tutaj nową politykę prywatności.
 
-Polityka ta jest skuteczna od 2021-02-07
+Ta polityka obowiązuje od 7 lutego 2021 r.
 
-**Contact Us**
+**Kontakt**
 
-Jeśli masz jakiekolwiek pytania lub sugestie dotyczące mojej polityki prywatności, nie wahaj się skontaktować ze mną pod adresem contact@linwood.dev.
+Pytania i sugestie dotyczące mojej polityki prywatności kieruj na adres contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Politykę opracowano na stronie [privacypolicytemplate.net](https://privacypolicytemplate.net) i dostosowano za pomocą [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

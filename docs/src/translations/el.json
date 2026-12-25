@@ -1,13 +1,15 @@
 {
+  "guides": "Οδηγοί",
+  "introduction": "Εισαγωγή",
   "downloads": "Λήψεις",
   "community": "Κοινότητα",
   "home": "Αρχική",
-  "branding": "Μάρκα",
-  "changelog": "Αρχείο Αλλαγών",
+  "branding": "Εταιρική ταυτότητα",
+  "changelog": "Ιστορικό αλλαγών",
   "contributing": "Συνεισφορά",
   "code_of_conduct": "Κώδικας συμπεριφοράς",
-  "faq": "Συχνές",
+  "faq": "Συχνές ερωτήσεις",
   "versions": "Εκδόσεις",
-  "nightly": "Νυχτερινή",
-  "privacy_policy": "Πολιτική απορρήτου"
+  "privacy_policy": "Πολιτική απορρήτου",
+  "nightly_builds": "Νυχτερινές εκδόσεις"
 }

@@ -1,26 +1,26 @@
 ---
-title: Frequently Asked Questions
+title: Preguntes freqüents
 ---
 
-Here are some frequently asked questions.
+Aquí trobaràs respostes a algunes preguntes freqüents.
 
 ## Web
 
-### How do I install the web version?
+### Com instal·lo la versió web?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+Per instal·lar la versió web, fes clic al botó d’instal·lació de la barra de títol.
+Després podràs fer servir l’aplicació sense connexió.
 
-### Flow does not load on Brave
+### El Flow no es carrega al Brave
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Si als escuts del Brave has configurat el bloqueig de la identificació per empremta digital en mode agressiu, tria el mode estàndard o activa només el bloqueig bàsic.
+Fes clic a la icona de l’escut de la barra d’adreces per canviar aquest paràmetre.
+Prova d’actualitzar el navegador a l’última versió.
 
-## Mòbil
+## Dispositius mòbils
 
-### iOS support
+### Compatibilitat amb l’iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Hi ha una versió preliminar del Flow per a l’iOS. [Baixa-la aquí](https://flow.linwood.dev/downloads/ios). [Per què no és a l’App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

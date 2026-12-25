@@ -1,14 +1,14 @@
 ---
-title: Selfhosting
+title: Găzduire pe server propriu
 ---
 
-![Nightly release version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+![Numărul versiunii nocturne](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
 
-It is very easy to host your own Flow web server.
+Este ușor să rulezi propriul server web Flow.
 
 ## Server simplu
 
-Instalați flutter și construiți aplicația folosind:
+Instalează Flutter și compilează aplicația cu următoarea comandă
 
 ```bash
 cd app
@@ -16,9 +16,9 @@ flutter pub get
 flutter build web
 ```
 
-All the files are in the `app/build/web` directory.
+Toate fișierele sunt în `app/build/web`.
 
-## Doctor
+## Docker
 
-Clone the repository and build the `Dockerfile` using: `docker build -t linwood-flow`.
-Start the server using: `docker run -p 8080:8080 -d linwood-flow`.
+Clonează depozitul și compilează `Dockerfile` folosind `docker build -t linwood-flow`.
+Pornește serverul cu `docker run -p 8080:8080 -d linwood-flow`.

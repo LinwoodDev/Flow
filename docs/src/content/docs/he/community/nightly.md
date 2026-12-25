@@ -1,22 +1,22 @@
 ---
-title: Nightly Builds
+title: גרסאות ליליות
 ---
 
 :::warning
 
-Do not use the nightly version of Flow for production.
+אין להשתמש בגרסה הלילית של Flow בסביבת ייצור.
 
 :::
 
-Nightly builds are designed to give you the option to test the latest version and get the newest features and give feedback.
+הגרסאות הליליות מאפשרות לבדוק את הגרסה העדכנית ביותר, להתנסות בתכונות החדשות ולשלוח משוב.
 
-## Get the builds
+## קבלת הגרסאות
 
-Go to the download pages of your platform.
-All nightly builds get also published as pre-release on github.
+יש לעבור לדף ההורדות של הפלטפורמה שלכם.
+כל הגרסאות הליליות זמינות גם ב־GitHub כגרסאות קדם־הפצה.
 
 ## ניסויים
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+תכונות ניסיוניות עדיין אינן מוכנות לשימוש בסביבת ייצור.
+כברירת מחדל הן כבויות. אפשר להפעיל אותן בסעיף ״ניסויים״ בהגדרות.
+הלשונית הזאת מופיעה רק בגרסה הלילית.

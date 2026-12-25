@@ -1,26 +1,26 @@
 ---
-title: Найчастіші питання
+title: Поширені запитання
 ---
 
-Ось кілька питань, що часто ставляться.
+Тут зібрано відповіді на поширені запитання.
 
-## Веб
+## Вебверсія
 
-### Як встановити веб-версію?
+### Як установити вебверсію?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+Натисніть кнопку встановлення в рядку заголовка.
+Після цього застосунок працюватиме й без інтернету.
 
-### Flow does not load on Brave
+### Flow не завантажується в Brave
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Якщо в налаштуваннях захисту Brave для блокування цифрових відбитків вибрано агресивний режим, змініть його на стандартний або просто ввімкніть блокування цифрових відбитків.
+Для цього натисніть значок щита в адресному рядку.
+Спробуйте оновити браузер до останньої версії.
 
-## Мобільний
+## Мобільні пристрої
 
-### iOS support
+### Підтримка iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Для iOS доступна попередня версія Flow. [Завантажте її тут](https://flow.linwood.dev/downloads/ios). [Чому застосунку немає в App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

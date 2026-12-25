@@ -1,5 +1,5 @@
 ---
-title: Introductie
+title: Inleiding
 sidebar_position: 1
 ---
 

@@ -2,25 +2,25 @@
 title: Często zadawane pytania
 ---
 
-Tutaj często zadawane są pytania.
+Tutaj znajdziesz odpowiedzi na częste pytania.
 
-## Web
+## Przeglądarka
 
-### Jak zainstalować wersję sieciową?
+### Jak zainstalować wersję internetową?
 
-Możesz zainstalować wersję internetową klikając na przycisk Instaluj na pasku tytułu.
-Następnie możesz używać tej aplikacji offline.
+Kliknij przycisk instalacji na pasku tytułu.
+Po instalacji aplikacja działa również offline.
 
-### Flow does not load on Brave
+### Flow nie ładuje się w Brave
 
-Odważni użytkownicy, którzy ustawili tarczę "Zablokuj odcisk palca" na Aggresywny, muszą zmienić ją na "Standard" lub po prostu po prostu "Blokuj odcisk palca".
-Kliknij ikonę tarczy na pasku adresu, aby zmienić ustawienie.
+Jeśli w ustawieniach tarcz Brave włączono agresywne blokowanie identyfikacji przeglądarki, wybierz tryb standardowy lub po prostu włącz blokowanie identyfikacji.
+Aby zmienić ustawienie, kliknij ikonę tarczy na pasku adresu.
 Spróbuj zaktualizować przeglądarkę do najnowszej wersji.
 
-## Komórka
+## Urządzenia mobilne
 
-### iOS support
+### Obsługa iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Na iOS dostępna jest wstępna wersja Flow. [Pobierz ją tutaj](https://flow.linwood.dev/downloads/ios). [Dlaczego nie ma jej w App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

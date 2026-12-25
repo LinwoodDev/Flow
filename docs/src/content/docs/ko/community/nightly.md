@@ -1,22 +1,22 @@
 ---
-title: Nightly Builds
+title: 나이틀리 빌드
 ---
 
 :::warning
 
-Do not use the nightly version of Flow for production.
+실제 운영 환경에서 Flow 나이틀리 버전을 사용하지 마세요.
 
 :::
 
-Nightly builds are designed to give you the option to test the latest version and get the newest features and give feedback.
+나이틀리 빌드로 최신 버전과 새 기능을 미리 시험해 보고 의견을 보낼 수 있습니다.
 
-## Get the builds
+## 빌드 다운로드
 
-Go to the download pages of your platform.
-All nightly builds get also published as pre-release on github.
+사용 중인 플랫폼의 다운로드 페이지로 이동하세요.
+모든 나이틀리 빌드는 GitHub에도 사전 출시 버전으로 게시됩니다.
 
-## 실험 기능
+## 실험실
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+실험적 기능은 아직 실제 운영에 사용하기 어려운 기능입니다.
+기본적으로 꺼져 있습니다. 설정의 ‘실험실’에서 켤 수 있습니다.
+이 탭은 나이틀리 버전에서만 표시됩니다.

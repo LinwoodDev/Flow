@@ -1,26 +1,26 @@
 ---
-title: Často kladené otázky
+title: Časté dotazy
 ---
 
-Zde jsou některé často kladené otázky.
+Zde najdete odpovědi na časté dotazy.
 
-## Webová
+## Web
 
 ### Jak nainstaluji webovou verzi?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+V záhlaví okna klikněte na tlačítko instalace.
+Pak můžete aplikaci používat i offline.
 
-### Flow does not load on Brave
+### Flow se v prohlížeči Brave nenačte
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Pokud máte ve štítech Brave nastavené agresivní blokování digitálních otisků, přepněte ho na standardní nebo jen zapněte blokování digitálních otisků.
+Nastavení změníte kliknutím na ikonu štítu v adresním řádku.
+Zkuste aktualizovat prohlížeč na nejnovější verzi.
 
-## Mobil
+## Mobilní zařízení
 
-### iOS support
+### Podpora iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Pro iOS je k dispozici předběžná verze Flow. [Stáhněte si ji zde](https://flow.linwood.dev/downloads/ios). [Proč není v App Storu?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

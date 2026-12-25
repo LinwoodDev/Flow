@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: 錯誤
 ---
 
-| Error code | HTTP status code | 說明                  |
+| 錯誤代碼 | HTTP 狀態碼 | 說明         |
 | ---------- | ---------------- | ------------------- |
-| `0`        | `404`            | Page not found      |
-| `1`        | `404`            | Invalid api version |
-| `2`        | `403`            | Forbidden           |
-| `3`        | `400`            | Bad request         |
+| `0`        | `404`            | 找不到頁面      |
+| `1`        | `404`            | API 版本無效 |
+| `2`        | `403`            | 禁止存取           |
+| `3`        | `400`            | 要求無效         |

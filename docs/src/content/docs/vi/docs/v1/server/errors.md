@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Lỗi
 ---
 
-| Error code | HTTP status code | Mô tả               |
+| Mã lỗi | Mã trạng thái HTTP | Mô tả         |
 | ---------- | ---------------- | ------------------- |
-| `0`        | `404`            | Page not found      |
-| `1`        | `404`            | Invalid api version |
-| `2`        | `403`            | Forbidden           |
-| `3`        | `400`            | Bad request         |
+| `0`        | `404`            | Không tìm thấy trang      |
+| `1`        | `404`            | Phiên bản API không hợp lệ |
+| `2`        | `403`            | Truy cập bị từ chối           |
+| `3`        | `400`            | Yêu cầu không hợp lệ         |

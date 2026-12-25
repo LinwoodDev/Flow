@@ -1,13 +1,15 @@
 {
+  "guides": "Guider",
+  "introduction": "Introduktion",
   "downloads": "Nedladdningar",
   "community": "Gemenskap",
-  "home": "Hem",
-  "branding": "Varumärke",
+  "home": "Startsida",
+  "branding": "Grafisk profil",
   "changelog": "Ändringslogg",
-  "contributing": "Bidragande",
+  "contributing": "Bidra",
   "code_of_conduct": "Uppförandekod",
   "faq": "Vanliga frågor",
   "versions": "Versioner",
-  "nightly": "Nattlig",
-  "privacy_policy": "Integritetspolicy"
+  "privacy_policy": "Integritetspolicy",
+  "nightly_builds": "Utvecklingsversioner"
 }

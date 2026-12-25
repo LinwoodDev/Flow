@@ -1,14 +1,14 @@
 ---
-title: Selfhosting
+title: Sopstveni server
 ---
 
-![Nightly release version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+![Verzija noćnog izdanja](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
 
-It is very easy to host your own Flow web server.
+Lako možete pokrenuti sopstveni Flow veb server.
 
-## Simple server
+## Jednostavan server
 
-Install flutter and build the app using:
+Instalirajte Flutter i napravite aplikaciju sledećom komandom
 
 ```bash
 cd app
@@ -16,9 +16,9 @@ flutter pub get
 flutter build web
 ```
 
-All the files are in the `app/build/web` directory.
+Sve datoteke su u `app/build/web`.
 
 ## Docker
 
-Clone the repository and build the `Dockerfile` using: `docker build -t linwood-flow`.
-Start the server using: `docker run -p 8080:8080 -d linwood-flow`.
+Klonirajte repozitorijum i napravite `Dockerfile` pomoću `docker build -t linwood-flow`.
+Pokrenite server komandom `docker run -p 8080:8080 -d linwood-flow`.

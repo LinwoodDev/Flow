@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Hatalar
 ---
 
-| Error code | HTTP status code | Açıklama            |
+| Hata kodu | HTTP durum kodu | Açıklama         |
 | ---------- | ---------------- | ------------------- |
-| `0`        | `404`            | Page not found      |
-| `1`        | `404`            | Invalid api version |
-| `2`        | `403`            | Forbidden           |
-| `3`        | `400`            | Bad request         |
+| `0`        | `404`            | Sayfa bulunamadı      |
+| `1`        | `404`            | Geçersiz API sürümü |
+| `2`        | `403`            | Erişim yasak           |
+| `3`        | `400`            | Geçersiz istek         |

@@ -1,24 +1,22 @@
 ---
-title: 每晚生成
+title: 每夜构建版
 ---
 
 :::warning
 
-不要使用流的夜间版本进行生产。
+请勿在生产环境中使用 Flow 每夜构建版。
 
 :::
 
-每晚构建是为了让您可以选择测试最新版本，获得最新功能
-并提供反馈。
+通过每夜构建版，您可以测试最新版本、体验新功能并提供反馈。
 
-## 获取版本
+## 获取每夜构建版
 
-转到您平台的下载页面。
-所有夜间构建也会在Github上发布预发布版本。
+请前往您所用平台的下载页面。
+所有每夜构建版也会在 GitHub 上以预发行版的形式发布。
 
-## 实验
+## 实验性功能
 
-实验是尚未准备好生产的功能。
-默认禁用。 You can enable them in the settings under `Experiments`.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+这些功能尚不适合在生产环境中使用。
+默认情况下，这些功能处于关闭状态。 您可以在设置的“实验性功能”中启用它们。
+此选项卡仅在每夜构建版中显示。

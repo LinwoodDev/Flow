@@ -1,14 +1,14 @@
 ---
-title: Selfhosting
+title: Oma palvelin
 ---
 
-![Nightly release version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+![Yöversio](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
 
-It is very easy to host your own Flow web server.
+Voit helposti ylläpitää omaa Flow-verkkopalvelinta.
 
 ## Yksinkertainen palvelin
 
-Asenna leikkuri ja rakenna sovellus käyttäen:
+Asenna Flutter ja käännä sovellus seuraavalla komennolla.
 
 ```bash
 cd app
@@ -16,9 +16,9 @@ flutter pub get
 flutter build web
 ```
 
-All the files are in the `app/build/web` directory.
+Kaikki tiedostot ovat hakemistossa `app/build/web`.
 
-## Telakoitsija
+## Docker
 
-Clone the repository and build the `Dockerfile` using: `docker build -t linwood-flow`.
-Start the server using: `docker run -p 8080:8080 -d linwood-flow`.
+Kloonaa lähdekoodivarasto ja käännä `Dockerfile` komennolla `docker build -t linwood-flow`.
+Käynnistä palvelin komennolla `docker run -p 8080:8080 -d linwood-flow`.

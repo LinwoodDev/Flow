@@ -1,15 +1,15 @@
 {
-  "dashboard": "Dashboard",
+  "dashboard": "Übersicht",
   "translate": "Übersetzen",
   "calendar": "Kalender",
   "resources": "Ressourcen",
   "users": "Benutzer",
   "user": "Benutzer",
   "sources": "Quellen",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sourceNameHint": "Optional, z. B. Arbeitskalender",
+  "readOnly": "Schreibgeschützt",
+  "readOnlySourceDescription": "Du kannst die Daten dieser Quelle ansehen, aber keine Einträge hinzufügen, bearbeiten oder löschen.",
+  "storedItems": "{count, plural, =0{Keine gespeicherten Einträge} =1{1 gespeicherter Eintrag} other{{count} gespeicherte Einträge}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,36 +17,36 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "Gezählt werden die Einträge auf diesem Gerät. Serientermine zählen jeweils nur einmal. Synchronisiere die verbundenen Quellen, um die Zahlen zu aktualisieren.",
+  "sourceCountsUnavailable": "Anzahl der Einträge nicht verfügbar",
+  "calendarEntries": "Kalendereinträge",
+  "syncNow": "Jetzt synchronisieren",
+  "sourcesDescription": "Lege fest, wo deine Daten gespeichert werden, und halte deine Kalender auf dem neuesten Stand.",
+  "connectedSources": "Verbundene Quellen",
+  "noConnectedSources": "Noch keine Quellen verbunden",
+  "noConnectedSourcesDescription": "Verbinde einen Kalender, um ihn mit einem anderen Gerät oder Dienst zu synchronisieren. Deine lokalen Daten sind hier immer verfügbar.",
+  "localSourceDescription": "Daten auf diesem Gerät. Öffne die Quelle, um deine Datenbank zu exportieren oder Speicherdetails anzusehen.",
+  "sourceDetails": "Details zur Quelle",
+  "sourceType": "Quellentyp",
+  "sourceBehavior": "So funktioniert diese Quelle",
+  "allDeviceCalendars": "Alle zugänglichen Kalender auf diesem Gerät",
+  "selectedCalendars": "IDs der ausgewählten Kalender",
   "settings": "Einstellungen",
-  "create": "Anlegen",
+  "create": "Erstellen",
   "information": "Informationen",
   "source": "Quelle",
   "license": "Lizenz",
-  "thirdPartyLicenses": "Drittlizenzen",
+  "thirdPartyLicenses": "Lizenzen von Drittanbietern",
   "documentation": "Dokumentation",
   "privacyPolicy": "Datenschutzerklärung",
   "imprint": "Impressum",
   "releaseNotes": "Versionshinweise",
-  "changelog": "Changelog",
-  "legal": "Rechtlich",
+  "changelog": "Änderungsverlauf",
+  "legal": "Rechtliches",
   "personalization": "Personalisierung",
-  "design": "Design",
+  "design": "Farbschema",
   "language": "Sprache",
-  "theme": "Thema",
+  "theme": "Erscheinungsbild",
   "classic": "Klassisch",
   "systemDefault": "Systemstandard",
   "light": "Hell",
@@ -56,7 +56,7 @@
   "name": "Name",
   "description": "Beschreibung",
   "start": "Start",
-  "next": "Nächste",
+  "next": "Weiter",
   "skip": "Überspringen",
   "back": "Zurück",
   "today": "Heute",
@@ -68,42 +68,46 @@
   "week": "Woche",
   "month": "Monat",
   "version": "Version",
-  "intro": "Einleitung",
-  "caldavDescription": "Die CalDAV-Schnittstelle ermöglicht den Zugriff auf Ihre Daten von jedem CalDAV-Server. Es hat nur eine begrenzte Unterstützung und es werden nur grundlegende Funktionen unterstützt. Sie können Ihre Daten mit anderen Geräten oder Diensten synchronisieren.",
-  "webdavDescription": "Die WebDAV-Schnittstelle ermöglicht den Zugriff auf Ihre Daten von jedem WebDAV-Server. Es sind Dateien und Verzeichnisse zum Speichern von Daten. Sie können sie verwenden, um Ihre Daten mit anderen Geräten oder Diensten zu synchronisieren.",
+  "intro": "Einführung",
+  "caldavDescription": "Synchronisiere deine Kalender über einen CalDAV-Server mit anderen Geräten und Diensten. Flow unterstützt die Grundfunktionen von CalDAV.",
+  "webdavDescription": "Synchronisiere deine Daten über Dateien und Ordner auf einem WebDAV-Server mit anderen Geräten und Diensten.",
   "server": "Server",
-  "serverDescription": "Synchronisieren Sie Ihre Daten mit einem nativen Linwood Flow Server. Dies wird empfohlen für Benutzer, die ihre Daten selbst hosten möchten.",
-  "googleDescription": "Synchronisieren Sie Ihre Daten mit Google. Dies wird Benutzern empfohlen, die ihr Google-Konto verwenden möchten, um auf ihre Daten zuzugreifen. Nicht alle Funktionen sind mit dieser Option verfügbar.",
-  "microsoftDescription": "Synchronisieren Sie Ihre Daten mit Microsoft. Dies wird Benutzern empfohlen, die ihr Microsoft-Konto verwenden möchten, um auf ihre Daten zuzugreifen. Nicht alle Funktionen sind mit dieser Option verfügbar.",
+  "serverDescription": "Synchronisiere deine Daten mit deinem eigenen Linwood-Flow-Server.",
+  "googleDescription": "Synchronisiere deine Daten mit deinem Google-Konto. Einige Funktionen sind dabei nicht verfügbar.",
+  "microsoftDescription": "Synchronisiere deine Daten mit deinem Microsoft-Konto. Einige Funktionen sind dabei nicht verfügbar.",
   "addSource": "Quelle hinzufügen",
   "local": "Lokal",
   "close": "Schließen",
   "unknown": "Unbekannt",
-  "loading": "Lädt",
+  "loading": "Wird geladen…",
   "export": "Exportieren",
   "createEvent": "Ereignis erstellen",
   "save": "Speichern",
   "allSources": "Alle Quellen",
   "editEvent": "Ereignis bearbeiten",
   "end": "Ende",
-  "location": "Standort",
+  "location": "Ort",
   "status": "Status",
+  "color": "Farbe",
+  "defaultColor": "Standardfarbe",
+  "colorHex": "Hex-Farbwert",
+  "invalidColorHex": "Gib einen sechsstelligen Hex-Farbwert ein, z. B. #4CAF50.",
   "confirmed": "Bestätigt",
   "draft": "Entwurf",
-  "cancelled": "Abgebrochen",
+  "cancelled": "Abgesagt",
   "general": "Allgemein",
   "notes": "Notizen",
   "createNote": "Notiz erstellen",
   "editNote": "Notiz bearbeiten",
-  "indicatorEmpty": "Keine Elemente gefunden",
+  "indicatorEmpty": "Keine Einträge gefunden",
   "indicatorEmptyDescription": "Die Liste ist derzeit leer.",
-  "indicatorLoading": "Lädt",
+  "indicatorLoading": "Wird geladen…",
   "indicatorError": "Ein Fehler ist aufgetreten",
   "indicatorErrorDescription": "Beim Laden der Daten ist ein Fehler aufgetreten.",
   "tryAgain": "Erneut versuchen",
   "refresh": "Aktualisieren",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "Noch nie synchronisiert",
+  "lastSuccessfulSync": "Letzte erfolgreiche Synchronisierung: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "Gib eine gültige HTTP- oder HTTPS-Adresse ein.",
+  "sourceAlreadyExists": "Diese Quelle ist bereits verbunden.",
+  "connectionFailed": "Verbindung fehlgeschlagen: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "Passwort anzeigen",
+  "hidePassword": "Passwort ausblenden",
+  "endBeforeStart": "Das Ende darf nicht vor dem Beginn liegen.",
+  "repeatUntilBeforeStart": "Die Serie darf nicht vor dem ersten Termin enden.",
+  "saveFailed": "Die Änderungen konnten nicht gespeichert werden. Versuche es erneut.",
+  "deleteFailed": "Der Eintrag konnte nicht gelöscht werden. Versuche es erneut.",
+  "futureAlarmRequired": "Wähle für den Alarm einen Zeitpunkt in der Zukunft.",
+  "deleteAlarm": "Alarm „{name}“ löschen",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "Möchtest du den Alarm „{name}“ löschen?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "Kalendereintrag „{name}“ löschen",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "Möchtest du den Kalendereintrag „{name}“ löschen?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} am {date} in {time} in {location} ({status})",
+  "eventInfo": "{event} am {date} um {time} Uhr, {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -186,12 +190,12 @@
     }
   },
   "filter": "Filtern",
-  "done": "Fertig",
+  "done": "Erledigt",
   "inProgress": "In Bearbeitung",
   "note": "Notiz",
   "delete": "Löschen",
   "edit": "Bearbeiten",
-  "deleteGroup": "Gruppe {name} löschen",
+  "deleteGroup": "Gruppe „{name}“ löschen",
   "@deleteGroup": {
     "placeholders": {
       "name": {
@@ -200,7 +204,7 @@
       }
     }
   },
-  "deleteGroupDescription": "Sind Sie sicher, dass Sie die Gruppe {name} löschen möchten?",
+  "deleteGroupDescription": "Möchtest du die Gruppe „{name}“ löschen?",
   "@deleteGroupDescription": {
     "placeholders": {
       "name": {
@@ -218,22 +222,22 @@
       }
     }
   },
-  "noData": "Es sind keine Daten vorhanden.",
-  "noEvents": "Es gibt keine Ereignisse zum Anzeigen.",
+  "noData": "Keine Daten vorhanden.",
+  "noEvents": "Keine Ereignisse vorhanden.",
   "group": "Gruppe",
   "search": "Suchen",
   "events": "Ereignisse",
-  "past": "Vorher",
-  "decentralized": "Dezentralisiert",
-  "decentralizedDescription": "Die dezentrale Schnittstelle ermöglicht den Zugriff auf Ihre Daten von jedem dezentralen Server. Sie können damit Ihre Daten mit anderen Geräten oder Diensten synchronisieren.",
+  "past": "Vergangene",
+  "decentralized": "Dezentral",
+  "decentralizedDescription": "Synchronisiere deine Daten über einen dezentralen Server mit anderen Geräten und Diensten.",
   "importFile": "Datei importieren",
-  "importFileDescription": "Importieren Sie eine Datei von Ihrem Gerät. Sie können eine Datenbankdatei aus einer anderen Linwood Flow Instanz oder einer regulären Kalenderdatei importieren.",
-  "icalDescription": "Die iCal Schnittstelle ermöglicht den Zugriff auf Ihre Daten von jedem iCal Server. Sie können damit Ihre Daten mit anderen Geräten oder Diensten synchronisieren, die CalDAV nicht unterstützen.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
+  "importFileDescription": "Importiere eine Flow-Datenbank oder eine Kalenderdatei von deinem Gerät.",
+  "icalDescription": "Abonniere einen schreibgeschützten iCal-Kalender von einem Dienst, der kein CalDAV unterstützt.",
+  "deviceCalendar": "Gerätekalender",
+  "deviceCalendarDescription": "Sieh dir Ereignisse in den Kalendern dieses Geräts an und verwalte sie.",
   "resource": "Ressource",
   "editResource": "Ressource bearbeiten",
-  "deleteResource": "Delete resource {name}",
+  "deleteResource": "Ressource „{name}“ löschen",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Are you sure you want to delete the resource {name}?",
+  "deleteResourceDescription": "Möchtest du die Ressource „{name}“ löschen?",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -254,8 +258,8 @@
   "priority": "Priorität",
   "assignEvent": "Ereignis zuweisen",
   "noEvent": "Kein Ereignis",
-  "parentGroup": "Elterngruppe",
-  "deleteUser": "Benutzer {name} löschen",
+  "parentGroup": "Übergeordnete Gruppe",
+  "deleteUser": "Benutzer „{name}“ löschen",
   "@deleteUser": {
     "placeholders": {
       "name": {
@@ -266,7 +270,7 @@
   },
   "createUser": "Benutzer erstellen",
   "editUser": "Benutzer bearbeiten",
-  "deleteUserDescription": "Sind Sie sicher, dass Sie den Benutzer {name} löschen möchten?",
+  "deleteUserDescription": "Möchtest du den Benutzer „{name}“ löschen?",
   "@deleteUserDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Ausstehend",
+  "pending": "Ohne Termin",
   "removeEvent": "Ereignis entfernen",
   "event": "Ereignis",
-  "nativeTitleBar": "Native Titelleiste",
+  "nativeTitleBar": "Titelleiste des Systems",
   "blocked": "Blockiert",
-  "countEvents": "{count, plural, =0 {Keine Ereignisse} one {1 Ereignis} other {{count} Ereignisse}}",
+  "countEvents": "{count, plural, =0{Keine Ereignisse} =1{1 Ereignis} other{{count} Ereignisse}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,25 +294,25 @@
     }
   },
   "import": "Importieren",
-  "confirmImport": "Bist du sicher, dass du es importieren möchtest?",
+  "confirmImport": "Möchtest du diese Datei importieren?",
   "welcome": "Willkommen",
   "url": "URL",
   "username": "Benutzername",
   "password": "Passwort",
   "connect": "Verbinden",
   "data": "Daten",
-  "syncing": "Synchronisieren",
+  "syncing": "Wird synchronisiert…",
   "synced": "Synchronisiert",
   "error": "Fehler",
   "always": "Immer",
-  "noMobile": "Kein Handy",
+  "noMobile": "Außer bei mobilen Daten",
   "manual": "Manuell",
-  "syncMode": "Sync-Modus",
-  "todo": "Todo",
+  "syncMode": "Synchronisierungsmodus",
+  "todo": "Aufgabe",
   "appointment": "Termin",
-  "moment": "Moment",
-  "time": "Zeit",
-  "deleteEvent": "Ereignis {name} löschen",
+  "moment": "Zeitpunkt",
+  "time": "Uhrzeit",
+  "deleteEvent": "Ereignis „{name}“ löschen",
   "@deleteEvent": {
     "placeholders": {
       "name": {
@@ -317,7 +321,7 @@
       }
     }
   },
-  "deleteEventDescription": "Sind Sie sicher, dass Sie das Ereignis {name} löschen möchten?",
+  "deleteEventDescription": "Möchtest du das Ereignis „{name}“ löschen?",
   "@deleteEventDescription": {
     "placeholders": {
       "name": {
@@ -328,26 +332,26 @@
   },
   "createAppointment": "Termin erstellen",
   "editAppointment": "Termin bearbeiten",
-  "createMoment": "Moment erstellen",
-  "editMoment": "Moment bearbeiten",
-  "convertToNote": "In Notiz konvertieren",
-  "convertToTodo": "Zu Todo konvertieren",
+  "createMoment": "Zeitpunkt erstellen",
+  "editMoment": "Zeitpunkt bearbeiten",
+  "convertToNote": "In Notiz umwandeln",
+  "convertToTodo": "In Aufgabe umwandeln",
   "open": "Öffnen",
   "limited": "Begrenzt",
-  "notSet": "Nicht gesetzt",
-  "createPending": "Erstellen ausstehend",
-  "editPending": "Bearbeitung ausstehend",
-  "convertTo": "Konvertiere in",
+  "notSet": "Nicht festgelegt",
+  "createPending": "Eintrag ohne Termin erstellen",
+  "editPending": "Eintrag ohne Termin bearbeiten",
+  "convertTo": "Umwandeln in",
   "comingSoon": "Demnächst",
   "notSupported": "Nicht unterstützt",
   "databaseVersion": "Datenbankversion",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
+  "minimize": "Minimieren",
+  "maximize": "Maximieren",
   "restore": "Wiederherstellen",
   "markdownIsSupported": "Markdown wird unterstützt",
-  "createLabel": "Label erstellen",
-  "editLabel": "Label bearbeiten",
-  "deleteLabel": "Label {name} löschen",
+  "createLabel": "Schlagwort erstellen",
+  "editLabel": "Schlagwort bearbeiten",
+  "deleteLabel": "Schlagwort „{name}“ löschen",
   "@deleteLabel": {
     "placeholders": {
       "name": {
@@ -356,9 +360,9 @@
       }
     }
   },
-  "deleteLabelDescription": "Sind Sie sicher, dass Sie die Bezeichnung {name} löschen möchten?",
-  "label": "Label",
-  "startOfWeek": "Beginn der Woche",
+  "deleteLabelDescription": "Möchtest du das Schlagwort „{name}“ löschen?",
+  "label": "Schlagwort",
+  "startOfWeek": "Wochenbeginn",
   "headlineNumber": "Überschrift {number}",
   "@headlineNumber": {
     "placeholders": {
@@ -368,20 +372,20 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
-  "strikethrough": "Durchstreichen",
+  "bold": "Fett",
+  "italic": "Kursiv",
+  "strikethrough": "Durchgestrichen",
   "code": "Code",
   "link": "Link",
-  "codeBlock": "Code-Block",
+  "codeBlock": "Codeblock",
   "quote": "Zitat",
   "numberedList": "Nummerierte Liste",
-  "density": "Dichte",
+  "density": "Anzeigedichte",
   "compact": "Kompakt",
-  "comfortable": "Bequemer",
+  "comfortable": "Großzügig",
   "standard": "Standard",
   "highContrast": "Hoher Kontrast",
-  "labels": "Etiketten",
+  "labels": "Schlagwörter",
   "systemLocale": "Systemsprache",
   "notebooks": "Notizbücher",
   "createNotebook": "Notizbuch erstellen",
@@ -389,14 +393,14 @@
   "update": "Aktualisieren",
   "currentVersion": "Aktuelle Version",
   "checkForUpdates": "Nach Updates suchen",
-  "checkForUpdatesWarning": "Wenn Sie eine Überprüfung auf Aktualisierungen durchführen, werden Sie sich mit der Flow Website verbinden, um die Informationen zu erhalten.",
-  "usingLatestStable": "Sie verwenden die neueste stabile Version",
-  "usingLatestNightly": "Sie verwenden die neueste Nightly Version",
+  "checkForUpdatesWarning": "Flow stellt zur Suche nach Updates eine Verbindung zur Flow-Website her.",
+  "usingLatestStable": "Du verwendest die neueste stabile Version.",
+  "usingLatestNightly": "Du verwendest die neueste Nightly-Version.",
   "updateNow": "Jetzt aktualisieren",
   "stable": "Stabil",
-  "nightly": "Nachts",
+  "nightly": "Nightly",
   "updateAvailable": "Update verfügbar",
-  "countItems": "{count, plural, =0 {Keine Items} one {1 Element} other {{count} Items}}",
+  "countItems": "{count, plural, =0{Keine Einträge} =1{1 Eintrag} other{{count} Einträge}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -405,15 +409,43 @@
       }
     }
   },
-  "systemTheme": "System-Theme",
+  "systemTheme": "Systemstandard",
   "desktop": "Desktop",
   "restoreSettingsFromFile": "Einstellungen aus Datei wiederherstellen",
   "exportSettingsToFile": "Einstellungen in Datei exportieren",
+  "reminders": "Erinnerungen",
+  "defaultReminders": "Standarderinnerungen für neue Kalendereinträge",
+  "atStart": "Zu Beginn",
+  "minutesBefore": "{count, plural, =1{1 Minute vorher} other{{count} Minuten vorher}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{1 Stunde vorher} other{{count} Stunden vorher}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{1 Tag vorher} other{{count} Tage vorher}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "Kalenderbenachrichtigungen konnten nicht aktualisiert werden. Prüfe die Berechtigungen für Benachrichtigungen und Alarme.",
   "alarm": "Alarm",
   "enabled": "Aktiviert",
   "countdown": "Countdown",
-  "unlink": "Link aufheben",
-  "removeSource": "Remove source {name}",
+  "unlink": "Verknüpfung aufheben",
+  "removeSource": "Quelle „{name}“ entfernen",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Möchtest du „{name}“ aus Flow entfernen? Dabei werden die zugehörigen Kontoeinstellungen und gespeicherten Zugangsdaten gelöscht.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "Es sind keine Erinnerungen vorhanden.",
+  "noAlarms": "Keine Alarme vorhanden.",
   "allDay": "Ganztägig",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeat": "Wiederholen",
+  "repeatFrequency": "Häufigkeit",
+  "repeatInterval": "Abstand",
+  "repeatIntervalHelper": "Gib an, wie viele Tage, Wochen, Monate oder Jahre zwischen den Terminen liegen.",
+  "repeatDaily": "Täglich",
+  "repeatWeekly": "Wöchentlich",
+  "repeatMonthly": "Monatlich",
+  "repeatYearly": "Jährlich",
+  "repeatWeekdays": "Wochentage",
+  "repeatMonthDays": "Tage im Monat",
+  "repeatOccurrences": "Anzahl der Termine (optional)",
+  "repeatOccurrencesHelper": "Leer lassen, um die Anzahl nicht zu begrenzen.",
+  "repeatUntil": "Bis (optional)"
 }

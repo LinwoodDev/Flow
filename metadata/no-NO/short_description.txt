@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Planlegg hendelser, hold orden på oppgaver og ta notater i én kalender

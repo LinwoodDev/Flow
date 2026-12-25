@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Plánujte události, spravujte úkoly a pište poznámky v jednom kalendáři

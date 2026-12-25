@@ -5,11 +5,11 @@
   "resources": "リソース",
   "users": "ユーザー",
   "user": "ユーザー",
-  "sources": "ソース",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sources": "データソース",
+  "sourceNameHint": "任意（例：仕事用カレンダー）",
+  "readOnly": "読み取り専用",
+  "readOnlySourceDescription": "このデータソースは読み取り専用です。データの閲覧はできますが、項目の追加、編集、削除はできません。",
+  "storedItems": "{count, plural, =0{保存済みの項目なし} =1{保存済みの項目：1 件} other{保存済みの項目：{count} 件}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,32 +17,32 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "この端末に保存されている項目の件数です。繰り返しの予定は 1 件として数えます。接続済みのデータソースを更新するには同期してください。",
+  "sourceCountsUnavailable": "項目数を取得できません",
+  "calendarEntries": "カレンダーの項目",
+  "syncNow": "今すぐ同期",
+  "sourcesDescription": "データの保存先を管理し、接続済みのカレンダーを最新の状態に保ちます。",
+  "connectedSources": "接続済みのデータソース",
+  "noConnectedSources": "接続済みのデータソースはありません",
+  "noConnectedSourcesDescription": "カレンダーを接続すると、他の端末やサービスと同期できます。この端末のデータはいつでもここから利用できます。",
+  "localSourceDescription": "この端末に保存されたデータです。開くとデータベースのエクスポートやストレージの詳細の確認ができます。",
+  "sourceDetails": "データソースの詳細",
+  "sourceType": "データソースの種類",
+  "sourceBehavior": "データソースの仕組み",
+  "allDeviceCalendars": "この端末でアクセスできるすべてのカレンダー",
+  "selectedCalendars": "選択したカレンダーの ID",
   "settings": "設定",
   "create": "作成",
   "information": "情報",
-  "source": "ソース",
+  "source": "データソース",
   "license": "ライセンス",
   "thirdPartyLicenses": "サードパーティライセンス",
   "documentation": "ドキュメント",
   "privacyPolicy": "プライバシーポリシー",
-  "imprint": "インプリント",
+  "imprint": "運営者情報",
   "releaseNotes": "リリースノート",
   "changelog": "更新履歴",
-  "legal": "Legal",
+  "legal": "法的情報",
   "personalization": "個人設定",
   "design": "デザイン",
   "language": "言語",
@@ -69,41 +69,45 @@
   "month": "月",
   "version": "バージョン",
   "intro": "はじめに",
-  "caldavDescription": "CalDAV インターフェイスを使用すると、任意の CalDAV サーバーからデータにアクセスできます。 サポートは限られており、基本的な機能のみがサポートされています。データを他のデバイスやサービスと同期させるために使用できます。",
-  "webdavDescription": "WebDAV インターフェイスを使用すると、任意の WebDAV サーバーからデータにアクセスできます。 データを保存するためのファイルとディレクトリです。データを他のデバイスやサービスと同期させるために使用できます。",
+  "caldavDescription": "CalDAV サーバーのデータにアクセスし、他の端末やサービスと同期できます。基本機能のみ対応しています。",
+  "webdavDescription": "WebDAV サーバーにファイルやフォルダーとしてデータを保存し、他の端末やサービスと同期できます。",
   "server": "サーバー",
-  "serverDescription": "データをネイティブの Linwood Flow サーバーと同期します。自身のデータを自己ホストしたい場合には推奨します。",
-  "googleDescription": "Googleとデータを同期します。Googleアカウントを使用してデータにアクセスする場合に推奨されます。 すべての機能がこのオプションで利用できるわけではありません。",
-  "microsoftDescription": "データをMicrosoftと同期させます。Microsoftアカウントを使用してデータにアクセスする場合に推奨されます。 すべての機能がこのオプションで利用できるわけではありません。",
-  "addSource": "ソースを追加",
+  "serverDescription": "Linwood Flow サーバーとデータを同期します。サーバーを自分で運用したい方におすすめです。",
+  "googleDescription": "Google アカウントでデータにアクセスし、Google と同期できます。一部の機能は利用できません。",
+  "microsoftDescription": "Microsoft アカウントでデータにアクセスし、Microsoft と同期できます。一部の機能は利用できません。",
+  "addSource": "データソースを追加",
   "local": "ローカル",
   "close": "閉じる",
   "unknown": "不明",
   "loading": "読み込み中",
   "export": "エクスポート",
-  "createEvent": "予定を作成",
+  "createEvent": "イベントを作成",
   "save": "保存",
-  "allSources": "すべてのソース",
-  "editEvent": "予定を編集",
+  "allSources": "すべてのデータソース",
+  "editEvent": "イベントを編集",
   "end": "終了",
   "location": "場所",
   "status": "ステータス",
-  "confirmed": "確認済み",
-  "draft": "ドラフト（下書き）",
-  "cancelled": "キャンセルしました",
+  "color": "色",
+  "defaultColor": "既定の色",
+  "colorHex": "カラーコード（16 進数）",
+  "invalidColorHex": "#4CAF50 のように 6 桁の 16 進数で色を指定してください。",
+  "confirmed": "確定",
+  "draft": "下書き",
+  "cancelled": "キャンセル済み",
   "general": "全般",
   "notes": "メモ",
-  "createNote": "ノートを作成",
-  "editNote": "ノートを編集",
+  "createNote": "メモを作成",
+  "editNote": "メモを編集",
   "indicatorEmpty": "アイテムが見つかりません",
   "indicatorEmptyDescription": "リストは現在空です。",
   "indicatorLoading": "読み込み中",
-  "indicatorError": "エラーが発生",
+  "indicatorError": "エラーが発生しました",
   "indicatorErrorDescription": "データの読み込み中にエラーが発生しました。",
-  "tryAgain": "もう一度やり直してください",
+  "tryAgain": "再試行",
   "refresh": "更新",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "まだ同期していません",
+  "lastSuccessfulSync": "前回の同期成功日時：{time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "有効な HTTP または HTTPS の URL を入力してください",
+  "sourceAlreadyExists": "このデータソースはすでに接続されています。",
+  "connectionFailed": "接続できませんでした：{error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "パスワードを表示",
+  "hidePassword": "パスワードを隠す",
+  "endBeforeStart": "終了日時を開始日時より前に設定することはできません。",
+  "repeatUntilBeforeStart": "繰り返しの終了日を初回の予定より前に設定することはできません。",
+  "saveFailed": "変更を保存できませんでした。もう一度お試しください。",
+  "deleteFailed": "項目を削除できませんでした。もう一度お試しください。",
+  "futureAlarmRequired": "アラームを有効にするには、現在より後の時刻を指定してください。",
+  "deleteAlarm": "アラーム「{name}」を削除",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "アラーム「{name}」を削除しますか？",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "カレンダーから「{name}」を削除",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "カレンダーから「{name}」を削除しますか？",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} の {date} に {time} で {location} ({status})",
+  "eventInfo": "{event}（{status}）{date} {time}、{location}",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -224,16 +228,16 @@
   "search": "検索",
   "events": "イベント",
   "past": "過去",
-  "decentralized": "地方分権化",
-  "decentralizedDescription": "分散型インターフェイスを使用すると、任意の分散型サーバーからデータにアクセスできます。 データを他のデバイスやサービスと同期させるために使用できます。",
+  "decentralized": "分散型",
+  "decentralizedDescription": "分散型サーバーのデータにアクセスし、他の端末やサービスと同期できます。",
   "importFile": "ファイルをインポート",
-  "importFileDescription": "お使いのデバイスからファイルをインポートします。別のLinwood Flowインスタンスまたは通常のカレンダーファイルからデータベースファイルをインポートできます。",
-  "icalDescription": "iCalインターフェイスを使用すると、任意のiCalサーバーからデータにアクセスできます。データの読み取りのみが可能で、書き込みはサポートされません。 CalDAV をサポートしていない他のデバイスやサービスとデータを同期するために使用できます。",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
+  "importFileDescription": "この端末から、別の Linwood Flow のデータベースファイルや一般的なカレンダーファイルを読み込めます。",
+  "icalDescription": "iCal サーバーのデータを読み取り、CalDAV に対応していない端末やサービスと同期できます。書き込みはできません。",
+  "deviceCalendar": "端末のカレンダー",
+  "deviceCalendarDescription": "この端末のカレンダーで予定を確認、管理できます。",
   "resource": "リソース",
   "editResource": "リソースを編集",
-  "deleteResource": "リソース {name}を削除",
+  "deleteResource": "リソース「{name}」を削除",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "リソース {name}を削除してもよろしいですか？",
+  "deleteResourceDescription": "リソース「{name}」を削除しますか？",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "保留中",
-  "removeEvent": "イベントを削除",
+  "pending": "日時未定",
+  "removeEvent": "イベントの関連付けを解除",
   "event": "イベント",
   "nativeTitleBar": "ネイティブのタイトルバー",
-  "blocked": "ブロック",
-  "countEvents": "{count, plural, =0 {イベント} one {1 イベント} other {{count} イベント}}",
+  "blocked": "予定ありとして表示",
+  "countEvents": "{count, plural, =0{イベントなし} one{イベント 1 件} other{イベント {count} 件}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -300,13 +304,13 @@
   "syncing": "同期中",
   "synced": "同期済み",
   "error": "エラー",
-  "always": "常に表示",
-  "noMobile": "携帯電話がありません",
-  "manual": "マニュアル",
+  "always": "常に同期",
+  "noMobile": "モバイルデータ通信時は同期しない",
+  "manual": "手動",
   "syncMode": "同期モード",
-  "todo": "Todo",
-  "appointment": "予約",
-  "moment": "Moment",
+  "todo": "タスク",
+  "appointment": "時間帯のある予定",
+  "moment": "時刻のみの予定",
   "time": "時刻",
   "deleteEvent": "イベント {name} を削除",
   "@deleteEvent": {
@@ -326,25 +330,25 @@
       }
     }
   },
-  "createAppointment": "予約を作成",
-  "editAppointment": "予定を編集",
-  "createMoment": "モーメントを作成",
-  "editMoment": "瞬間を編集",
+  "createAppointment": "時間帯のある予定を作成",
+  "editAppointment": "時間帯のある予定を編集",
+  "createMoment": "時刻のみの予定を作成",
+  "editMoment": "時刻のみの予定を編集",
   "convertToNote": "メモに変換",
-  "convertToTodo": "Todoに変換",
+  "convertToTodo": "タスクに変換",
   "open": "開く",
-  "limited": "制限",
+  "limited": "一部対応",
   "notSet": "未設定",
-  "createPending": "保留中の作成",
-  "editPending": "保留中の編集",
+  "createPending": "日時未定の予定を作成",
+  "editPending": "日時未定の予定を編集",
   "convertTo": "変換先",
   "comingSoon": "近日公開",
   "notSupported": "対応していません",
   "databaseVersion": "データベースのバージョン",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
-  "restore": "復元",
-  "markdownIsSupported": "Markdown はサポートされています",
+  "minimize": "最小化",
+  "maximize": "最大化",
+  "restore": "元のサイズに戻す",
+  "markdownIsSupported": "Markdown を使用できます",
   "createLabel": "ラベルを作成",
   "editLabel": "ラベルを編集",
   "deleteLabel": "ラベル {name} を削除",
@@ -368,35 +372,35 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
+  "bold": "太字",
+  "italic": "斜体",
   "strikethrough": "取り消し線",
   "code": "コード",
   "link": "リンク",
   "codeBlock": "コードブロック",
   "quote": "引用",
   "numberedList": "番号付きリスト",
-  "density": "解像度:",
-  "compact": "コンパクト化",
-  "comfortable": "快適さ",
+  "density": "表示密度",
+  "compact": "コンパクト",
+  "comfortable": "ゆったり",
   "standard": "標準",
-  "highContrast": "高コントラストformat@@0",
+  "highContrast": "高コントラスト",
   "labels": "ラベル",
-  "systemLocale": "システムロケール：",
-  "notebooks": "ノート",
+  "systemLocale": "システムの言語",
+  "notebooks": "ノートブック",
   "createNotebook": "ノートブックを作成",
   "editNotebook": "ノートブックを編集",
   "update": "更新",
   "currentVersion": "現在のバージョン",
   "checkForUpdates": "アップデートを確認",
-  "checkForUpdatesWarning": "アップデートの確認を行うと、Flow ウェブサイトに接続して情報を取得します。",
+  "checkForUpdatesWarning": "更新を確認するため、Flow のウェブサイトに接続します。",
   "usingLatestStable": "最新の安定版を使用しています",
-  "usingLatestNightly": "最新のナイトリーバージョンを使用しています",
+  "usingLatestNightly": "最新のナイトリー版を使用しています",
   "updateNow": "今すぐ更新",
   "stable": "安定版",
-  "nightly": "ナイトリー",
+  "nightly": "ナイトリー版",
   "updateAvailable": "アップデートがあります",
-  "countItems": "{count, plural, =0 {No items} one {1 item} other {{count} items}}",
+  "countItems": "{count, plural, =0{項目なし} one{1 件} other{{count} 件}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -409,11 +413,39 @@
   "desktop": "デスクトップ",
   "restoreSettingsFromFile": "設定をファイルから復元",
   "exportSettingsToFile": "設定をファイルにエクスポート",
-  "alarm": "Alarm",
+  "reminders": "リマインダー",
+  "defaultReminders": "新しい予定の既定のリマインダー",
+  "atStart": "開始時",
+  "minutesBefore": "{count, plural, =1{1 分前} other{{count} 分前}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{1 時間前} other{{count} 時間前}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{1 日前} other{{count} 日前}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "カレンダーの通知を更新できませんでした。通知とアラームの権限を確認してください。",
+  "alarm": "アラーム",
   "enabled": "有効",
-  "countdown": "Countdown",
+  "countdown": "カウントダウン",
   "unlink": "リンクを解除",
-  "removeSource": "Remove source {name}",
+  "removeSource": "データソース「{name}」を削除",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Flow から「{name}」を削除しますか？アカウント設定と保存済みの認証情報が削除されます。",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -431,17 +463,17 @@
   },
   "noAlarms": "表示するアラームがありません。",
   "allDay": "終日",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeat": "繰り返し",
+  "repeatFrequency": "頻度",
+  "repeatInterval": "間隔",
+  "repeatIntervalHelper": "指定した周期ごとに繰り返します",
+  "repeatDaily": "毎日",
+  "repeatWeekly": "毎週",
+  "repeatMonthly": "毎月",
+  "repeatYearly": "毎年",
+  "repeatWeekdays": "曜日",
+  "repeatMonthDays": "毎月の日付",
+  "repeatOccurrences": "繰り返し回数（任意）",
+  "repeatOccurrencesHelper": "空欄にすると回数の制限はありません",
+  "repeatUntil": "終了日（任意）"
 }

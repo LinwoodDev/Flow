@@ -1,13 +1,15 @@
 {
-  "downloads": "Downloads",
-  "community": "Community",
+  "guides": "Vodiči",
+  "introduction": "Uvod",
+  "downloads": "Preuzimanja",
+  "community": "Zajednica",
   "home": "Početna",
-  "branding": "Branding",
+  "branding": "Vizuelni identitet",
   "changelog": "Dnevnik izmena",
-  "contributing": "Contributing",
-  "code_of_conduct": "Code of conduct",
-  "faq": "FAQ",
-  "versions": "Versions",
-  "nightly": "Noćno",
-  "privacy_policy": "Politika privatnosti"
+  "contributing": "Kako doprineti",
+  "code_of_conduct": "Kodeks ponašanja",
+  "faq": "Česta pitanja",
+  "versions": "Verzije",
+  "privacy_policy": "Politika privatnosti",
+  "nightly_builds": "Noćna izdanja"
 }

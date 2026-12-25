@@ -2,21 +2,21 @@
 title: Comunitate
 ---
 
-Bine ați venit la secțiunea comunitate.
+Bun venit în secțiunea comunității.
 
-## Mulţumiri
+## Mulțumiri
 
-Mulțumiri speciale se referă la:
+Mulțumim în mod special următoarelor proiecte
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) pentru cadrul de dezvoltare a interfeței pe mai multe platforme
+* [window_manager](https://github.com/leanflutter/window_manager) pentru gestionarea ferestrelor pe calculator
+* [Starlight](https://github.com/withastro/starlight) pentru instrumentele de documentare
+* [Phosphor Icons](https://phosphoricons.com/) pentru pictograme
 
-Toate celelalte licențe pot fi găsite în setări.
+Găsești celelalte licențe în Setări.
 
-## Link-uri utile
+## Linkuri utile
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

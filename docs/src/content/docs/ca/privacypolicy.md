@@ -1,71 +1,62 @@
 ---
-title: Privacy Policy
+title: Política de privacitat
 tableOfContents: false
 ---
 
-This is the privacy policy of the app. Please read it carefully.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Aquesta és la política de privacitat de l’aplicació. Llegeix-la atentament.
+[Llegeix la política de privacitat del lloc web](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor built the Flow app as an Open Source app. This SERVICE is provided by CodeDoctor at no cost and is intended for use as is.
+CodeDoctor va desenvolupar el Flow com a aplicació de codi obert. CodeDoctor ofereix aquest SERVEI de manera gratuïta per utilitzar-lo tal com és.
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Aquesta pàgina informa els visitants sobre les meves pràctiques de recollida, ús i divulgació de les dades personals de qui decideixi utilitzar el meu Servei.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the
-Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+Si decideixes fer servir el meu Servei, acceptes la recollida i l’ús d’informació d’acord amb aquesta política. Les dades personals que recullo es fan servir per prestar i millorar el Servei. Només utilitzaré o compartiré les teves dades amb tercers en els casos descrits en aquesta Política de privacitat.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Flow unless otherwise defined in this Privacy Policy.
+Tret que aquesta Política de privacitat indiqui el contrari, els termes que s’hi fan servir tenen el mateix significat que a les nostres Condicions d’ús, disponibles al Flow.
 
-**Information Collection and Use**
+**Recollida i ús d’informació**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and
-is not collected by me in any way.
+Per millorar la teva experiència amb el nostre Servei, pot ser que et demani que ens facilitis certes dades que permetin identificar-te. Les dades sol·licitades romandran al teu dispositiu i jo no les recolliré de cap manera.
 
-The app does use third party services that may collect information used to identify you.
+L’aplicació utilitza serveis de tercers que poden recollir informació que permeti identificar-te.
 
-Link to privacy policy of third party service providers used by the app
+Enllaç a la política de privacitat dels proveïdors de serveis externs que utilitza l’aplicació
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**Galetes**
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's
-internal memory.
+Les galetes són fitxers amb una petita quantitat de dades que se solen fer servir com a identificadors únics i anònims. Els llocs web que visites envien aquests fitxers al navegador i es desen a la memòria interna del dispositiu.
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option
-to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+Aquest Servei no utilitza explícitament aquestes galetes. Tanmateix, l’aplicació pot utilitzar codi i biblioteques de tercers que fan servir galetes per recollir informació i millorar els seus serveis. Pots acceptar o rebutjar aquestes galetes i saber quan se n’envia una al teu dispositiu. Si rebutges les nostres galetes, pot ser que no puguis utilitzar algunes parts del Servei.
 
-**Service Providers**
+**Proveïdors de serveis**
 
-I may employ third-party companies and individuals due to the following reasons:
+Puc contractar empreses i professionals externs pels motius següents:
 
-- To facilitate our Service;
-- To provide the Service on our behalf;
-- To perform Service-related services; or
-- To assist us in analyzing how our Service is used.
+* Facilitar el funcionament del nostre Servei
+* Prestar el Servei en nom nostre
+* Dur a terme tasques relacionades amb el Servei
+* Ajudar-nos a analitzar com s’utilitza el nostre Servei
 
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated
-not to disclose or use the information for any other purpose.
+Vull informar els usuaris d’aquest Servei que aquests tercers tenen accés a les seves dades personals. Aquest accés els permet dur a terme les tasques que se’ls assignen en nom nostre. No obstant això, tenen l’obligació de no divulgar ni utilitzar les dades per a cap altra finalitat.
 
-**Security**
+**Seguretat**
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet,
-or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+Agraeixo la confiança que diposites en nosaltres en facilitar-nos les teves dades personals. Ens esforcem per protegir-les amb mitjans comercialment acceptables. Ara bé, cap mètode de transmissió per Internet o d’emmagatzematge electrònic no és del tot segur i fiable. Per tant, no en puc garantir la seguretat absoluta.
 
-**Links to Other Sites**
+**Enllaços a altres llocs web**
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly
-advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+Aquest Servei pot contenir enllaços a altres llocs web. Si fas clic en un enllaç de tercers, se’t redirigirà al lloc corresponent. No gestiono aquests llocs externs. Per això, et recomano fermament que consultis les seves polítiques de privacitat. No tinc cap control sobre els continguts, les polítiques de privacitat ni les pràctiques dels llocs o serveis de tercers i no n’assumeixo cap responsabilitat.
 
-**Changes to This Privacy Policy**
+**Canvis en aquesta Política de privacitat**
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this
-page.
+Puc actualitzar la nostra Política de privacitat de tant en tant. Per tant, et recomano que consultis aquesta pàgina periòdicament per comprovar si hi ha hagut canvis. T’informaré de qualsevol canvi publicant la nova Política de privacitat en aquesta pàgina.
 
-This policy is effective as of 2021-02-07
+Aquesta política entra en vigor el 7 de febrer de 2021.
 
-**Contact Us**
+**Contacte**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at contact@linwood.dev.
+Si tens cap pregunta o suggeriment sobre la meva Política de privacitat, escriu-me a contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Aquesta política es va crear a [privacypolicytemplate.net](https://privacypolicytemplate.net) i es va adaptar amb [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

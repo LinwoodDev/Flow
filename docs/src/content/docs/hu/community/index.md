@@ -1,22 +1,22 @@
 ---
-title: Community
+title: Közösség
 ---
 
-Welcome to the community section.
+Üdvözöljük a közösségi oldalon.
 
-## Acknowledgements
+## Köszönetnyilvánítás
 
-A special thanks goes to:
+Külön köszönet illeti az alábbi projekteket
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) a többplatformos felhasználói felület keretrendszeréért
+* [window_manager](https://github.com/leanflutter/window_manager) az asztali ablakkezelésért
+* [Starlight](https://github.com/withastro/starlight) a dokumentációs keretrendszerért
+* [Phosphor Icons](https://phosphoricons.com/) az ikonokért
 
-All other licenses can you found in the settings.
+A többi licencet a Beállítások között találja.
 
-## Useful links
+## Hasznos hivatkozások
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

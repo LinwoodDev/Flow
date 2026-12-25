@@ -1,13 +1,15 @@
 {
+  "guides": "Vejledninger",
+  "introduction": "Introduktion",
   "downloads": "Downloads",
   "community": "Fællesskab",
-  "home": "Hjem",
-  "branding": "Branding",
+  "home": "Forside",
+  "branding": "Visuel identitet",
   "changelog": "Ændringslog",
-  "contributing": "Bidrag",
+  "contributing": "Bidrag til projektet",
   "code_of_conduct": "Adfærdskodeks",
   "faq": "OSS",
   "versions": "Versioner",
-  "nightly": "Natligt",
-  "privacy_policy": "Privatliv politik"
+  "privacy_policy": "Privatlivspolitik",
+  "nightly_builds": "Nightly-versioner"
 }

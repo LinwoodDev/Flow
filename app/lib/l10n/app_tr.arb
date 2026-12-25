@@ -1,15 +1,15 @@
 {
-  "dashboard": "Kontrol Paneli",
+  "dashboard": "Genel bakış",
   "translate": "Çevir",
   "calendar": "Takvim",
-  "resources": "Resources",
+  "resources": "Kaynaklar",
   "users": "Kullanıcılar",
-  "user": "User",
-  "sources": "Kaynaklar",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "user": "Kullanıcı",
+  "sources": "Veri kaynakları",
+  "sourceNameHint": "İsteğe bağlı, ör. İş takvimi",
+  "readOnly": "Salt okunur",
+  "readOnlySourceDescription": "Bu kaynaktaki verileri görüntüleyebilirsiniz ancak öğe ekleyemez, düzenleyemez veya silemezsiniz.",
+  "storedItems": "{count, plural, =0{Kayıtlı öğe yok} =1{1 kayıtlı öğe} other{{count} kayıtlı öğe}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,47 +17,47 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "Sayılar bu cihazda saklanan verilere dayanır. Yinelenen takvim kayıtları bir kez sayılır. Bağlı kaynakları güncellemek için eşitlemeyi başlatın.",
+  "sourceCountsUnavailable": "Öğe sayısı alınamadı",
+  "calendarEntries": "Takvim kayıtları",
+  "syncNow": "Şimdi eşitle",
+  "sourcesDescription": "Verilerinizin nerede saklanacağını seçin ve bağlı takvimlerinizi güncel tutun.",
+  "connectedSources": "Bağlı veri kaynakları",
+  "noConnectedSources": "Henüz bağlı veri kaynağı yok",
+  "noConnectedSourcesDescription": "Başka bir cihaz veya hizmetle eşitlemek için bir takvim bağlayın. Yerel verilerinize her zaman buradan erişebilirsiniz.",
+  "localSourceDescription": "Bu cihazda saklanan veriler. Veritabanını dışa aktarmak veya depolama ayrıntılarını görmek için kaynağı açın.",
+  "sourceDetails": "Veri kaynağı ayrıntıları",
+  "sourceType": "Veri kaynağı türü",
+  "sourceBehavior": "Bu kaynak nasıl çalışır?",
+  "allDeviceCalendars": "Bu cihazdaki erişilebilir tüm takvimler",
+  "selectedCalendars": "Seçili takvimlerin kimlikleri",
   "settings": "Ayarlar",
   "create": "Oluştur",
   "information": "Bilgi",
-  "source": "Kaynak",
+  "source": "Veri kaynağı",
   "license": "Lisans",
-  "thirdPartyLicenses": "Üçüncü Parti Lisansları",
-  "documentation": "Dökümantasyon",
-  "privacyPolicy": "Gizlilik Politikası",
+  "thirdPartyLicenses": "Üçüncü taraf lisansları",
+  "documentation": "Belgeler",
+  "privacyPolicy": "Gizlilik politikası",
   "imprint": "Künye",
-  "releaseNotes": "Sürüm Notları",
-  "changelog": "Değişim kaydı",
-  "legal": "Yasal",
+  "releaseNotes": "Sürüm notları",
+  "changelog": "Değişiklik günlüğü",
+  "legal": "Yasal bilgiler",
   "personalization": "Kişiselleştirme",
   "design": "Tasarım",
   "language": "Dil",
   "theme": "Tema",
   "classic": "Klasik",
-  "systemDefault": "Sistem Varsayılanı",
+  "systemDefault": "Sistem varsayılanı",
   "light": "Açık",
   "dark": "Koyu",
-  "createResource": "Create resource",
+  "createResource": "Kaynak oluştur",
   "cancel": "İptal",
   "name": "Ad",
   "description": "Açıklama",
   "start": "Başla",
-  "next": "Sıradaki",
-  "skip": "Geç",
+  "next": "İleri",
+  "skip": "Atla",
   "back": "Geri",
   "today": "Bugün",
   "groups": "Gruplar",
@@ -69,26 +69,30 @@
   "month": "Ay",
   "version": "Sürüm",
   "intro": "Tanıtım",
-  "caldavDescription": "CalDAV arayüzü, verilerinize herhangi bir CalDAV sunucusundan erişmenizi sağlar. Desteği sınırlıdır ve yalnızca temel işlevler desteklenir. Verilerinizi diğer cihazlarla veya hizmetlerle senkronize etmek için kullanabilirsiniz.",
-  "webdavDescription": "WebDAV arayüzü, verilerinize herhangi bir WebDAV sunucusundan erişmenizi sağlar. Verileri depolamak için dosyalar ve dizinler. Verilerinizi diğer cihazlarla veya hizmetlerle senkronize etmek için kullanabilirsiniz.",
+  "caldavDescription": "Diğer cihaz veya hizmetlerle eşitlemek için herhangi bir CalDAV sunucusuna bağlanın. Yalnızca temel işlevler desteklenir.",
+  "webdavDescription": "Verilerinizi herhangi bir WebDAV sunucusu üzerinden diğer cihaz veya hizmetlerle eşitleyin. Veriler dosya ve klasörlerde saklanır.",
   "server": "Sunucu",
-  "serverDescription": "Verilerinizi yerel bir Linwood Flow sunucusu ile senkronize edin. Bu, verilerini kendi kendine barındırmak isteyen kullanıcılar için önerilir.",
-  "googleDescription": "Verilerinizi Google ile senkronize edin. Bu, verilerine erişmek için Google hesaplarını kullanmak isteyen kullanıcılar için önerilir. Bu seçenekle tüm özellikler kullanılamaz.",
-  "microsoftDescription": "Verilerinizi Microsoft ile senkronize edin. Bu, verilerine erişmek için Microsoft hesaplarını kullanmak isteyen kullanıcılar için önerilir. Bu seçenekle tüm özellikler kullanılamaz.",
-  "addSource": "Kaynak ekle",
+  "serverDescription": "Verilerinizi bir Linwood Flow sunucusuyla eşitleyin. Verilerini kendi sunucusunda saklamak isteyenlere bu seçeneği öneririz.",
+  "googleDescription": "Verilerinize erişmek ve eşitlemek için Google hesabınızı kullanın. Bazı özellikler kullanılamaz.",
+  "microsoftDescription": "Verilerinize erişmek ve eşitlemek için Microsoft hesabınızı kullanın. Bazı özellikler kullanılamaz.",
+  "addSource": "Veri kaynağı ekle",
   "local": "Yerel",
   "close": "Kapat",
   "unknown": "Bilinmiyor",
   "loading": "Yükleniyor",
-  "export": "Dışa Aktar",
+  "export": "Dışa aktar",
   "createEvent": "Etkinlik oluştur",
   "save": "Kaydet",
-  "allSources": "Tüm kaynaklar",
+  "allSources": "Tüm veri kaynakları",
   "editEvent": "Etkinliği düzenle",
   "end": "Bitiş",
   "location": "Konum",
   "status": "Durum",
-  "confirmed": "Doğrulanmış",
+  "color": "Renk",
+  "defaultColor": "Varsayılan renk",
+  "colorHex": "HEX renk kodu",
+  "invalidColorHex": "Altı basamaklı bir HEX renk kodu girin, örneğin #4CAF50.",
+  "confirmed": "Onaylandı",
   "draft": "Taslak",
   "cancelled": "İptal edildi",
   "general": "Genel",
@@ -102,8 +106,8 @@
   "indicatorErrorDescription": "Veriler yüklenirken bir hata oluştu.",
   "tryAgain": "Tekrar deneyin",
   "refresh": "Yenile",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "Henüz eşitlenmedi",
+  "lastSuccessfulSync": "Son başarılı eşitleme: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "Geçerli bir HTTP veya HTTPS adresi girin",
+  "sourceAlreadyExists": "Bu veri kaynağı zaten bağlı.",
+  "connectionFailed": "Bağlantı kurulamadı: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "Şifreyi göster",
+  "hidePassword": "Şifreyi gizle",
+  "endBeforeStart": "Bitiş zamanı başlangıçtan önce olamaz.",
+  "repeatUntilBeforeStart": "Yineleme bitiş tarihi ilk etkinlikten önce olamaz.",
+  "saveFailed": "Değişiklikler kaydedilemedi. Tekrar deneyin.",
+  "deleteFailed": "Öğe silinemedi. Tekrar deneyin.",
+  "futureAlarmRequired": "Etkin bir alarm için gelecekte bir saat seçin.",
+  "deleteAlarm": "“{name}” alarmını sil",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "“{name}” alarmını silmek istediğinizden emin misiniz?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "“{name}” takvim kaydını sil",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "“{name}” takvim kaydını silmek istediğinizden emin misiniz?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} etkinliği için tarih {date}, saat {time}, konum {location} ({status})",
+  "eventInfo": "{event}, {date}, {time}, {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -225,15 +229,15 @@
   "events": "Etkinlikler",
   "past": "Geçmiş",
   "decentralized": "Merkeziyetsiz",
-  "decentralizedDescription": "Merkezi olmayan arayüz, verilerinize herhangi bir merkezi olmayan sunucudan erişmenizi sağlar. Verilerinizi diğer cihazlarla veya hizmetlerle senkronize etmek için kullanabilirsiniz.",
-  "importFile": "Dosyayı içeri aktar",
-  "importFileDescription": "Cihazınızdan bir dosya içe aktarın. Başka bir Linwood Flow örneğinden bir veritabanı dosyasını veya normal bir takvim dosyasını içe aktarabilirsiniz.",
-  "icalDescription": "iCal arayüzü, verilerinize herhangi bir iCal sunucusundan erişmenizi sağlar. Yalnızca veri okuyabilir ve yazmayı desteklemez. Verilerinizi CalDAV'ı desteklemeyen diğer cihazlarla veya hizmetlerle senkronize etmek için kullanabilirsiniz.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
-  "resource": "Resource",
-  "editResource": "Edit resource",
-  "deleteResource": "Delete resource {name}",
+  "decentralizedDescription": "Verilerinizi merkezi olmayan herhangi bir sunucu üzerinden diğer cihaz veya hizmetlerle eşitleyin.",
+  "importFile": "Dosya içe aktar",
+  "importFileDescription": "Cihazınızdan başka bir Linwood Flow kurulumuna ait bir veritabanı dosyası veya standart bir takvim dosyası seçin.",
+  "icalDescription": "Herhangi bir iCal sunucusundan salt okunur bir takvim bağlayın. Böylece CalDAV desteği olmayan cihaz ve hizmetlerle de eşitleme yapabilirsiniz.",
+  "deviceCalendar": "Cihaz takvimi",
+  "deviceCalendarDescription": "Bu cihazdaki takvimlerin etkinliklerini görüntüleyin ve yönetin.",
+  "resource": "Kaynak",
+  "editResource": "Kaynağı düzenle",
+  "deleteResource": "“{name}” kaynağını sil",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Are you sure you want to delete the resource {name}?",
+  "deleteResourceDescription": "“{name}” kaynağını silmek istediğinizden emin misiniz?",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -251,10 +255,10 @@
       }
     }
   },
-  "priority": "Periyot",
+  "priority": "Öncelik",
   "assignEvent": "Etkinlik ata",
   "noEvent": "Etkinlik yok",
-  "parentGroup": "Ebeveyn grubu",
+  "parentGroup": "Üst grup",
   "deleteUser": "{name} kullanıcısını sil",
   "@deleteUser": {
     "placeholders": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Bekliyor",
+  "pending": "Tarihsiz",
   "removeEvent": "Etkinliği kaldır",
   "event": "Etkinlik",
-  "nativeTitleBar": "Yerel başlık çubuğu",
+  "nativeTitleBar": "Sistem başlık çubuğu",
   "blocked": "Engellendi",
-  "countEvents": "{count, plural,=0 {Etkinlik yok} one {1 etkinlik} other {{count} etkinlik}}",
+  "countEvents": "{count, plural, =0{Etkinlik yok} other{{count} etkinlik}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -291,7 +295,7 @@
   },
   "import": "İçe aktar",
   "confirmImport": "İçe aktarmak istediğinize emin misiniz?",
-  "welcome": "Hoş geldiniz ",
+  "welcome": "Hoş geldiniz",
   "url": "URL",
   "username": "Kullanıcı adı",
   "password": "Şifre",
@@ -301,10 +305,10 @@
   "synced": "Eşitlendi",
   "error": "Hata",
   "always": "Her zaman",
-  "noMobile": "Mobil yok",
+  "noMobile": "Mobil veri kullanmadan",
   "manual": "Elle",
   "syncMode": "Eşitleme modu",
-  "todo": "Yapılacak",
+  "todo": "Görev",
   "appointment": "Randevu",
   "moment": "An",
   "time": "Saat",
@@ -328,22 +332,22 @@
   },
   "createAppointment": "Randevu oluştur",
   "editAppointment": "Randevuyu düzenle",
-  "createMoment": "Etkinlik oluştur",
+  "createMoment": "An oluştur",
   "editMoment": "Anı düzenle",
   "convertToNote": "Nota dönüştür",
-  "convertToTodo": "Yapılacaklara dönüştür",
+  "convertToTodo": "Göreve dönüştür",
   "open": "Aç",
   "limited": "Sınırlanmış",
   "notSet": "Belirlenmemiş",
-  "createPending": "Beklemede oluştur",
-  "editPending": "Düzenleme beklemede",
+  "createPending": "Tarihsiz kayıt oluştur",
+  "editPending": "Tarihsiz kaydı düzenle",
   "convertTo": "Şuna dönüştür",
   "comingSoon": "Yakında",
   "notSupported": "Desteklenmiyor",
   "databaseVersion": "Veritabanı sürümü",
-  "minimize": "Küçült",
-  "maximize": "Büyüt",
-  "restore": "Geri Yükle",
+  "minimize": "Simge durumuna küçült",
+  "maximize": "Ekranı kapla",
+  "restore": "Önceki boyuta döndür",
   "markdownIsSupported": "Markdown desteklenir",
   "createLabel": "Etiket oluştur",
   "editLabel": "Etiketi düzenle",
@@ -359,7 +363,7 @@
   "deleteLabelDescription": "{name} etiketini silmek istediğinize emin misiniz?",
   "label": "Etiket",
   "startOfWeek": "Haftanın başlangıcı",
-  "headlineNumber": "{number} başlığı",
+  "headlineNumber": "Başlık {number}",
   "@headlineNumber": {
     "placeholders": {
       "number": {
@@ -376,27 +380,27 @@
   "codeBlock": "Kod bloğu",
   "quote": "Alıntı",
   "numberedList": "Numaralı liste",
-  "density": "Genişlik",
-  "compact": "Sıkıştır",
-  "comfortable": "Geniş",
+  "density": "Görünüm yoğunluğu",
+  "compact": "Sıkı",
+  "comfortable": "Rahat",
   "standard": "Standart",
   "highContrast": "Yüksek kontrast",
   "labels": "Etiketler",
-  "systemLocale": "Sistem varsayılanı",
-  "notebooks": "Not Defterleri",
+  "systemLocale": "Sistem dili",
+  "notebooks": "Not defterleri",
   "createNotebook": "Not defteri oluştur",
   "editNotebook": "Not defterini düzenle",
   "update": "Güncelleme",
   "currentVersion": "Şu anki sürüm",
   "checkForUpdates": "Güncellemeleri denetle",
-  "checkForUpdatesWarning": "Performing a check for updates will connect to the Flow website to get the information.",
-  "usingLatestStable": "En son sürümü kullanıyorsunuz",
-  "usingLatestNightly": "En son nightly (kod tabanından gelen) sürümü kullanıyorsunuz",
+  "checkForUpdatesWarning": "Uygulama, güncellemeleri denetlemek için Flow web sitesine bağlanacak.",
+  "usingLatestStable": "En son kararlı sürümü kullanıyorsunuz",
+  "usingLatestNightly": "En son gecelik sürümü kullanıyorsunuz",
   "updateNow": "Şimdi güncelle",
   "stable": "Kararlı",
-  "nightly": "Nightly",
+  "nightly": "Gecelik",
   "updateAvailable": "Güncelleme mevcut",
-  "countItems": "{count, plural, =0 {No items} one {1 item} other {{count} items}}",
+  "countItems": "{count, plural, =0{Öğe yok} other{{count} öğe}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -405,15 +409,43 @@
       }
     }
   },
-  "systemTheme": "System theme",
+  "systemTheme": "Sistem teması",
   "desktop": "Masaüstü",
   "restoreSettingsFromFile": "Ayarları dosyadan geri yükle",
   "exportSettingsToFile": "Ayarları dosyaya dışa aktar",
+  "reminders": "Hatırlatıcılar",
+  "defaultReminders": "Yeni takvim kayıtları için varsayılan hatırlatıcılar",
+  "atStart": "Başlangıçta",
+  "minutesBefore": "{count, plural, =1{1 dakika önce} other{{count} dakika önce}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{1 saat önce} other{{count} saat önce}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{1 gün önce} other{{count} gün önce}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "Takvim bildirimleri güncellenemedi. Bildirim ve alarm izinlerini kontrol edin.",
   "alarm": "Alarm",
-  "enabled": "Enabled",
-  "countdown": "Countdown",
-  "unlink": "Unlink",
-  "removeSource": "Remove source {name}",
+  "enabled": "Etkin",
+  "countdown": "Geri sayım",
+  "unlink": "Bağlantıyı kes",
+  "removeSource": "“{name}” veri kaynağını kaldır",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "“{name}” kaynağı Flow uygulamasından kaldırılsın mı? Hesap ayarları ve kayıtlı oturum açma bilgileri silinecek.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "There are no alarms to display.",
-  "allDay": "All day",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "noAlarms": "Alarm yok.",
+  "allDay": "Tüm gün",
+  "repeat": "Yinele",
+  "repeatFrequency": "Sıklık",
+  "repeatInterval": "Aralık",
+  "repeatIntervalHelper": "Kaç dönemde bir yineleneceğini girin",
+  "repeatDaily": "Her gün",
+  "repeatWeekly": "Her hafta",
+  "repeatMonthly": "Her ay",
+  "repeatYearly": "Her yıl",
+  "repeatWeekdays": "Haftanın günleri",
+  "repeatMonthDays": "Ayın günleri",
+  "repeatOccurrences": "Yineleme sayısı (isteğe bağlı)",
+  "repeatOccurrencesHelper": "Sınırsız yineleme için boş bırakın",
+  "repeatUntil": "Bitiş tarihi (isteğe bağlı)"
 }

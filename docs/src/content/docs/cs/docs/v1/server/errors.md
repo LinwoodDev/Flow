@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Chyby
 ---
 
-| Kód chyby | Stavový kód HTTP | L 343, 22.12.2009, s. 1). |
-| --------- | ---------------- | ----------------------------------------------------------------------------------------- |
-| `0`       | `404`            | Stránka nenalezena                                                                        |
-| `1`       | `404`            | Neplatná verze api                                                                        |
-| `2`       | `403`            | Zakázáno                                                                                  |
-| `3`       | `400`            | Chybný požadavek                                                                          |
+| Kód chyby | Stavový kód HTTP | Popis         |
+| ---------- | ---------------- | ------------------- |
+| `0`        | `404`            | Stránka nenalezena      |
+| `1`        | `404`            | Neplatná verze API |
+| `2`        | `403`            | Přístup odepřen           |
+| `3`        | `400`            | Chybný požadavek         |

@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Hibák
 ---
 
-| Error code | HTTP status code | Leírás              |
+| Hibakód | HTTP-állapotkód | Leírás         |
 | ---------- | ---------------- | ------------------- |
-| `0`        | `404`            | Page not found      |
-| `1`        | `404`            | Invalid api version |
-| `2`        | `403`            | Forbidden           |
-| `3`        | `400`            | Bad request         |
+| `0`        | `404`            | Az oldal nem található      |
+| `1`        | `404`            | Érvénytelen API-verzió |
+| `2`        | `403`            | Hozzáférés megtagadva           |
+| `3`        | `400`            | Hibás kérés         |

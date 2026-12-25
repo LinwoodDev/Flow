@@ -1,6 +1,6 @@
 ---
-title: Introduction
+title: מבוא
 sidebar_position: 1
 ---
 
-Coming soon
+בקרוב

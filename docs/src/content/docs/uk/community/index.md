@@ -2,21 +2,21 @@
 title: Спільнота
 ---
 
-Ласкаво просимо до розділу спільноти.
+Вітаємо в розділі спільноти.
 
 ## Подяки
 
-Особлива подяка:
+Особлива подяка
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) за кросплатформні засоби створення інтерфейсу
+* [window_manager](https://github.com/leanflutter/window_manager) за керування вікнами на комп’ютері
+* [Starlight](https://github.com/withastro/starlight) за платформу для документації
+* [Phosphor Icons](https://phosphoricons.com/) за значки
 
-Усі інші ліцензії ви можете знайти в налаштуваннях.
+Інші ліцензії можна знайти в налаштуваннях.
 
 ## Корисні посилання
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

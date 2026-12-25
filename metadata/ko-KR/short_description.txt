@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+하나의 캘린더에서 일정을 계획하고 할 일을 관리하며 노트를 작성하세요

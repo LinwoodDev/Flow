@@ -1,15 +1,15 @@
 {
-  "dashboard": "Ταμπλό",
+  "dashboard": "Επισκόπηση",
   "translate": "Μετάφραση",
   "calendar": "Ημερολόγιο",
   "resources": "Πόροι",
   "users": "Χρήστες",
   "user": "Χρήστης",
   "sources": "Πηγές",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sourceNameHint": "Προαιρετικά, π.χ. Ημερολόγιο εργασίας",
+  "readOnly": "Μόνο για ανάγνωση",
+  "readOnlySourceDescription": "Μπορείτε να δείτε τα δεδομένα αυτής της πηγής, αλλά δεν μπορείτε να προσθέσετε, να επεξεργαστείτε ή να διαγράψετε στοιχεία.",
+  "storedItems": "{count, plural, =0{Δεν υπάρχουν αποθηκευμένα στοιχεία} =1{{count} αποθηκευμένο στοιχείο} other{{count} αποθηκευμένα στοιχεία}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,38 +17,38 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "Οι αριθμοί αφορούν τα δεδομένα αυτής της συσκευής. Οι επαναλαμβανόμενες καταχωρίσεις υπολογίζονται μία φορά. Κάντε συγχρονισμό για να ενημερώσετε τις συνδεδεμένες πηγές.",
+  "sourceCountsUnavailable": "Ο αριθμός των στοιχείων δεν είναι διαθέσιμος",
+  "calendarEntries": "Καταχωρίσεις ημερολογίου",
+  "syncNow": "Συγχρονισμός τώρα",
+  "sourcesDescription": "Επιλέξτε πού θα αποθηκεύονται τα δεδομένα σας και διατηρήστε τα συνδεδεμένα ημερολόγιά σας ενημερωμένα.",
+  "connectedSources": "Συνδεδεμένες πηγές",
+  "noConnectedSources": "Δεν υπάρχουν ακόμη συνδεδεμένες πηγές",
+  "noConnectedSourcesDescription": "Συνδέστε ένα ημερολόγιο για συγχρονισμό με άλλη συσκευή ή υπηρεσία. Τα τοπικά δεδομένα σας είναι πάντα διαθέσιμα εδώ.",
+  "localSourceDescription": "Δεδομένα σε αυτή τη συσκευή. Ανοίξτε την πηγή για εξαγωγή της βάσης δεδομένων ή προβολή λεπτομερειών αποθήκευσης.",
+  "sourceDetails": "Λεπτομέρειες πηγής",
+  "sourceType": "Τύπος πηγής",
+  "sourceBehavior": "Πώς λειτουργεί η πηγή",
+  "allDeviceCalendars": "Όλα τα προσβάσιμα ημερολόγια αυτής της συσκευής",
+  "selectedCalendars": "Αναγνωριστικά επιλεγμένων ημερολογίων",
   "settings": "Ρυθμίσεις",
   "create": "Δημιουργία",
   "information": "Πληροφορίες",
   "source": "Πηγή",
   "license": "Άδεια",
-  "thirdPartyLicenses": "Άδειες Τρίτων Μερών",
+  "thirdPartyLicenses": "Άδειες τρίτων",
   "documentation": "Τεκμηρίωση",
-  "privacyPolicy": "Πολιτική Απορρήτου",
-  "imprint": "Αποτύπωμα",
-  "releaseNotes": "Σημειώσεις Έκδοσης",
-  "changelog": "Αρχείο Αλλαγών",
-  "legal": "Νομικά",
-  "personalization": "Εξατομικοποίηση",
-  "design": "Σχεδιασμός",
+  "privacyPolicy": "Πολιτική απορρήτου",
+  "imprint": "Στοιχεία εκδότη",
+  "releaseNotes": "Σημειώσεις έκδοσης",
+  "changelog": "Ιστορικό αλλαγών",
+  "legal": "Νομικές πληροφορίες",
+  "personalization": "Εξατομίκευση",
+  "design": "Εμφάνιση",
   "language": "Γλώσσα",
   "theme": "Θέμα",
   "classic": "Κλασικό",
-  "systemDefault": "Προεπιλογή Συστήματος",
+  "systemDefault": "Προεπιλογή συστήματος",
   "light": "Φωτεινό",
   "dark": "Σκοτεινό",
   "createResource": "Δημιουργία πόρου",
@@ -69,12 +69,12 @@
   "month": "Μήνας",
   "version": "Έκδοση",
   "intro": "Εισαγωγή",
-  "caldavDescription": "Η διεπαφή CalDAV σας επιτρέπει να έχετε πρόσβαση στα δεδομένα σας από οποιονδήποτε διακομιστή CalDAV. Έχει περιορισμένη υποστήριξη και υποστηρίζονται μόνο βασικές λειτουργίες. Μπορείτε να τη χρησιμοποιήσετε για να συγχρονίσετε τα δεδομένα σας με άλλες συσκευές ή υπηρεσίες.",
-  "webdavDescription": "Η διεπαφή WebDAV σας επιτρέπει να έχετε πρόσβαση στα δεδομένα σας από οποιονδήποτε διακομιστή WebDAV. Είναι αρχεία και καταλόγους για την αποθήκευση δεδομένων. Μπορείτε να το χρησιμοποιήσετε για να συγχρονίσετε τα δεδομένα σας με άλλες συσκευές ή υπηρεσίες.",
+  "caldavDescription": "Συνδεθείτε σε οποιονδήποτε διακομιστή CalDAV για συγχρονισμό με άλλες συσκευές ή υπηρεσίες. Υποστηρίζονται μόνο οι βασικές λειτουργίες.",
+  "webdavDescription": "Συγχρονίστε τα δεδομένα σας με άλλες συσκευές ή υπηρεσίες μέσω οποιουδήποτε διακομιστή WebDAV. Τα δεδομένα αποθηκεύονται σε αρχεία και φακέλους.",
   "server": "Διακομιστής",
-  "serverDescription": "Συγχρονίστε τα δεδομένα σας με έναν native διακομιστή Linwood Flow. Αυτό συνιστάται για χρήστες που θέλουν να φιλοξενήσουν τα δεδομένα τους.",
-  "googleDescription": "Συγχρονίστε τα δεδομένα σας με την Google. Αυτό συνιστάται για χρήστες που θέλουν να χρησιμοποιήσουν τον λογαριασμό Google τους για να έχουν πρόσβαση στα δεδομένα τους. Δεν είναι διαθέσιμες όλες οι δυνατότητες με αυτήν την επιλογή.",
-  "microsoftDescription": "Συγχρονίστε τα δεδομένα σας με τη Microsoft. Αυτό συνιστάται για χρήστες που θέλουν να χρησιμοποιήσουν τον λογαριασμό Microsoft για να έχουν πρόσβαση στα δεδομένα τους. Δεν είναι διαθέσιμες όλες οι δυνατότητες με αυτήν την επιλογή.",
+  "serverDescription": "Συγχρονίστε τα δεδομένα σας με έναν διακομιστή Linwood Flow. Προτείνουμε αυτή την επιλογή αν θέλετε να τα φιλοξενείτε στον δικό σας διακομιστή.",
+  "googleDescription": "Χρησιμοποιήστε τον λογαριασμό σας Google για πρόσβαση στα δεδομένα σας και συγχρονισμό. Ορισμένες λειτουργίες δεν είναι διαθέσιμες.",
+  "microsoftDescription": "Χρησιμοποιήστε τον λογαριασμό σας Microsoft για πρόσβαση στα δεδομένα σας και συγχρονισμό. Ορισμένες λειτουργίες δεν είναι διαθέσιμες.",
   "addSource": "Προσθήκη πηγής",
   "local": "Τοπικό",
   "close": "Κλείσιμο",
@@ -88,6 +88,10 @@
   "end": "Τέλος",
   "location": "Τοποθεσία",
   "status": "Κατάσταση",
+  "color": "Χρώμα",
+  "defaultColor": "Προεπιλεγμένο χρώμα",
+  "colorHex": "Κωδικός χρώματος HEX",
+  "invalidColorHex": "Εισαγάγετε έναν εξαψήφιο κωδικό χρώματος HEX, π.χ. #4CAF50.",
   "confirmed": "Επιβεβαιωμένο",
   "draft": "Πρόχειρο",
   "cancelled": "Ακυρώθηκε",
@@ -102,8 +106,8 @@
   "indicatorErrorDescription": "Παρουσιάστηκε σφάλμα κατά τη φόρτωση των δεδομένων.",
   "tryAgain": "Προσπαθήστε ξανά",
   "refresh": "Ανανέωση",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "Δεν έχει γίνει συγχρονισμός ακόμη",
+  "lastSuccessfulSync": "Τελευταίος επιτυχής συγχρονισμός: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "Εισαγάγετε μια έγκυρη διεύθυνση HTTP ή HTTPS",
+  "sourceAlreadyExists": "Αυτή η πηγή είναι ήδη συνδεδεμένη.",
+  "connectionFailed": "Η σύνδεση απέτυχε: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "Εμφάνιση κωδικού πρόσβασης",
+  "hidePassword": "Απόκρυψη κωδικού πρόσβασης",
+  "endBeforeStart": "Η λήξη δεν μπορεί να προηγείται της έναρξης.",
+  "repeatUntilBeforeStart": "Η λήξη των επαναλήψεων δεν μπορεί να προηγείται της πρώτης εμφάνισης.",
+  "saveFailed": "Δεν ήταν δυνατή η αποθήκευση των αλλαγών. Δοκιμάστε ξανά.",
+  "deleteFailed": "Δεν ήταν δυνατή η διαγραφή του στοιχείου. Δοκιμάστε ξανά.",
+  "futureAlarmRequired": "Επιλέξτε μελλοντική ώρα για το ενεργό ξυπνητήρι.",
+  "deleteAlarm": "Διαγραφή ξυπνητηριού «{name}»",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "Θέλετε σίγουρα να διαγράψετε το ξυπνητήρι «{name}»;",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "Διαγραφή καταχώρισης «{name}» από το ημερολόγιο",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "Θέλετε σίγουρα να διαγράψετε την καταχώριση «{name}» από το ημερολόγιο;",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} στο {date} στο {time} στο {location} ({status})",
+  "eventInfo": "{event}, {date} στις {time}, {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -219,18 +223,18 @@
     }
   },
   "noData": "Δεν υπάρχουν δεδομένα για εμφάνιση.",
-  "noEvents": "Δεν υπάρχουν γεγονότα για εμφάνιση.",
+  "noEvents": "Δεν υπάρχουν συμβάντα για εμφάνιση.",
   "group": "Ομάδα",
   "search": "Αναζήτηση",
   "events": "Συμβάντα",
   "past": "Παρελθόν",
   "decentralized": "Αποκεντρωμένη",
-  "decentralizedDescription": "Η αποκεντρωμένη διεπαφή σας επιτρέπει να έχετε πρόσβαση στα δεδομένα σας από οποιονδήποτε αποκεντρωμένο διακομιστή. Μπορείτε να το χρησιμοποιήσετε για να συγχρονίσετε τα δεδομένα σας με άλλες συσκευές ή υπηρεσίες.",
+  "decentralizedDescription": "Συγχρονίστε τα δεδομένα σας με άλλες συσκευές ή υπηρεσίες μέσω οποιουδήποτε αποκεντρωμένου διακομιστή.",
   "importFile": "Εισαγωγή αρχείου",
-  "importFileDescription": "Εισαγωγή ενός αρχείου από τη συσκευή σας. Μπορείτε να εισαγάγετε ένα αρχείο βάσης δεδομένων από άλλο παράδειγμα Linwood Flow ή ένα κανονικό αρχείο ημερολογίου.",
-  "icalDescription": "Η διεπαφή iCal σας επιτρέπει να έχετε πρόσβαση στα δεδομένα σας από οποιονδήποτε διακομιστή iCal. Μπορεί να διαβάσει μόνο δεδομένα και δεν υποστηρίζει εγγραφή. Μπορείτε να το χρησιμοποιήσετε για να συγχρονίσετε τα δεδομένα σας με άλλες συσκευές ή υπηρεσίες που δεν υποστηρίζουν CalDAV.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
+  "importFileDescription": "Επιλέξτε από τη συσκευή σας ένα αρχείο βάσης δεδομένων από άλλη εγκατάσταση του Linwood Flow ή ένα συνηθισμένο αρχείο ημερολογίου.",
+  "icalDescription": "Συνδέστε ένα ημερολόγιο από οποιονδήποτε διακομιστή iCal μόνο για ανάγνωση. Έτσι μπορείτε να συγχρονίζετε δεδομένα με συσκευές και υπηρεσίες που δεν υποστηρίζουν CalDAV.",
+  "deviceCalendar": "Ημερολόγιο συσκευής",
+  "deviceCalendarDescription": "Δείτε και διαχειριστείτε συμβάντα στα ημερολόγια αυτής της συσκευής.",
   "resource": "Πόρος",
   "editResource": "Επεξεργασία πόρου",
   "deleteResource": "Διαγραφή πόρου {name}",
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Are you sure you want to delete the resource {name} ? (Automatic Copy)",
+  "deleteResourceDescription": "Θέλετε σίγουρα να διαγράψετε τον πόρο «{name}»;",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Εκκρεμεί",
+  "pending": "Χωρίς ημερομηνία",
   "removeEvent": "Αφαίρεση συμβάντος",
-  "event": "Γεγονός",
-  "nativeTitleBar": "Εγγενής γραμμή τίτλου",
-  "blocked": "Αποκλεισμένος",
-  "countEvents": "{count, plural, =0 {Δεν υπάρχουν γεγονότα} one {1 εκδήλωση} other {{count} γεγονότα}}",
+  "event": "Συμβάν",
+  "nativeTitleBar": "Γραμμή τίτλου συστήματος",
+  "blocked": "Αποκλεισμένο",
+  "countEvents": "{count, plural, =0{Δεν υπάρχουν συμβάντα} one{{count} συμβάν} other{{count} συμβάντα}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -291,24 +295,24 @@
   },
   "import": "Εισαγωγή",
   "confirmImport": "Είστε σίγουροι ότι θέλετε να το εισαγάγετε?",
-  "welcome": "Καλωσόρισμα",
+  "welcome": "Καλώς ήρθατε",
   "url": "URL",
-  "username": "Όνομα Χρήστη",
-  "password": "Κωδικός",
+  "username": "Όνομα χρήστη",
+  "password": "Κωδικός πρόσβασης",
   "connect": "Σύνδεση",
   "data": "Δεδομένα",
   "syncing": "Συγχρονισμός",
   "synced": "Συγχρονισμένα",
   "error": "Σφάλμα",
   "always": "Πάντα",
-  "noMobile": "Χωρίς κινητό",
+  "noMobile": "Χωρίς δεδομένα κινητής τηλεφωνίας",
   "manual": "Χειροκίνητα",
   "syncMode": "Λειτουργία συγχρονισμού",
-  "todo": "Todo",
-  "appointment": "Διορισμός",
+  "todo": "Εργασία",
+  "appointment": "Ραντεβού",
   "moment": "Στιγμή",
   "time": "Ώρα",
-  "deleteEvent": "Διαγραφή εκδήλωσης {name}",
+  "deleteEvent": "Διαγραφή συμβάντος «{name}»",
   "@deleteEvent": {
     "placeholders": {
       "name": {
@@ -317,7 +321,7 @@
       }
     }
   },
-  "deleteEventDescription": "Είστε βέβαιοι ότι θέλετε να διαγράψετε την εκδήλωση {name}?",
+  "deleteEventDescription": "Θέλετε σίγουρα να διαγράψετε το συμβάν «{name}»;",
   "@deleteEventDescription": {
     "placeholders": {
       "name": {
@@ -331,18 +335,18 @@
   "createMoment": "Δημιουργία στιγμής",
   "editMoment": "Επεξεργασία στιγμής",
   "convertToNote": "Μετατροπή σε σημείωση",
-  "convertToTodo": "Μετατροπή σε todo",
+  "convertToTodo": "Μετατροπή σε εργασία",
   "open": "Άνοιγμα",
   "limited": "Περιορισμένη",
   "notSet": "Δεν έχει οριστεί",
-  "createPending": "Δημιουργία σε αναμονή",
-  "editPending": "Επεξεργασία σε αναμονή",
+  "createPending": "Δημιουργία καταχώρισης χωρίς ημερομηνία",
+  "editPending": "Επεξεργασία καταχώρισης χωρίς ημερομηνία",
   "convertTo": "Μετατροπή σε",
   "comingSoon": "Έρχεται σύντομα",
   "notSupported": "Δεν υποστηρίζεται",
   "databaseVersion": "Έκδοση βάσης δεδομένων",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
+  "minimize": "Ελαχιστοποίηση",
+  "maximize": "Μεγιστοποίηση",
   "restore": "Επαναφορά",
   "markdownIsSupported": "Το Markdown υποστηρίζεται",
   "createLabel": "Δημιουργία ετικέτας",
@@ -368,35 +372,35 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
-  "strikethrough": "Επιγράμμιση",
-  "code": "Κωδικός",
+  "bold": "Έντονα",
+  "italic": "Πλάγια",
+  "strikethrough": "Διακριτή διαγραφή",
+  "code": "Κώδικας",
   "link": "Σύνδεσμος",
-  "codeBlock": "Ταμπλό κώδικα",
+  "codeBlock": "Μπλοκ κώδικα",
   "quote": "Παράθεση",
   "numberedList": "Αριθμημένη λίστα",
   "density": "Πυκνότητα",
   "compact": "Συμπαγής",
-  "comfortable": "Άνετο",
-  "standard": "Τυπικό",
+  "comfortable": "Άνετη",
+  "standard": "Τυπική",
   "highContrast": "Υψηλή αντίθεση",
   "labels": "Ετικέτες",
-  "systemLocale": "Τοπική ρύθμιση συστήματος",
-  "notebooks": "Σημειωματάριο",
-  "createNotebook": "Δημιουργία σημειωματάριο",
-  "editNotebook": "Επεξεργασία σημειωματικού",
+  "systemLocale": "Γλώσσα συστήματος",
+  "notebooks": "Σημειωματάρια",
+  "createNotebook": "Δημιουργία σημειωματάριου",
+  "editNotebook": "Επεξεργασία σημειωματάριου",
   "update": "Ενημέρωση",
   "currentVersion": "Τρέχουσα έκδοση",
   "checkForUpdates": "Έλεγχος ενημερώσεων",
-  "checkForUpdatesWarning": "Η εκτέλεση ελέγχου για ενημερώσεις θα συνδεθεί με την ιστοσελίδα Flow για να πάρει τις πληροφορίες.",
+  "checkForUpdatesWarning": "Για τον έλεγχο ενημερώσεων, η εφαρμογή θα συνδεθεί στον ιστότοπο του Flow.",
   "usingLatestStable": "Χρησιμοποιείτε την τελευταία σταθερή έκδοση",
   "usingLatestNightly": "Χρησιμοποιείτε την τελευταία νυχτερινή έκδοση",
   "updateNow": "Ενημέρωση τώρα",
-  "stable": "Σταθερό",
+  "stable": "Σταθερή",
   "nightly": "Νυχτερινή",
   "updateAvailable": "Διαθέσιμη ενημέρωση",
-  "countItems": "{count, plural, =0 {Δεν υπάρχουν αντικείμενα} one {1 στοιχείο} other {{count} αντικείμενα}}",
+  "countItems": "{count, plural, =0{Δεν υπάρχουν στοιχεία} one{{count} στοιχείο} other{{count} στοιχεία}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -406,14 +410,42 @@
     }
   },
   "systemTheme": "Θέμα συστήματος",
-  "desktop": "Επιφάνεια Εργασίας",
+  "desktop": "Επιφάνεια εργασίας",
   "restoreSettingsFromFile": "Επαναφορά ρυθμίσεων από αρχείο",
   "exportSettingsToFile": "Εξαγωγή ρυθμίσεων σε αρχείο",
-  "alarm": "Alarm",
+  "reminders": "Υπενθυμίσεις",
+  "defaultReminders": "Προεπιλεγμένες υπενθυμίσεις για νέες καταχωρίσεις ημερολογίου",
+  "atStart": "Στην έναρξη",
+  "minutesBefore": "{count, plural, =1{{count} λεπτό πριν} other{{count} λεπτά πριν}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{{count} ώρα πριν} other{{count} ώρες πριν}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{{count} ημέρα πριν} other{{count} ημέρες πριν}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "Δεν ήταν δυνατή η ενημέρωση των ειδοποιήσεων ημερολογίου. Ελέγξτε τις άδειες για ειδοποιήσεις και ξυπνητήρια.",
+  "alarm": "Ξυπνητήρι",
   "enabled": "Ενεργοποιημένο",
   "countdown": "Αντίστροφη μέτρηση",
   "unlink": "Αποσύνδεση",
-  "removeSource": "Remove source {name}",
+  "removeSource": "Αφαίρεση πηγής «{name}»",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Να αφαιρεθεί η πηγή «{name}» από το Flow; Θα διαγραφούν οι ρυθμίσεις λογαριασμού και τα αποθηκευμένα στοιχεία σύνδεσης.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "Δεν υπάρχουν ειδοποιήσεις για εμφάνιση. @ info: whatsthis",
+  "noAlarms": "Δεν υπάρχουν ξυπνητήρια.",
   "allDay": "Όλη την ημέρα",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeat": "Επανάληψη",
+  "repeatFrequency": "Συχνότητα",
+  "repeatInterval": "Διάστημα",
+  "repeatIntervalHelper": "Κάθε πόσες περιόδους θα γίνεται επανάληψη",
+  "repeatDaily": "Καθημερινά",
+  "repeatWeekly": "Κάθε εβδομάδα",
+  "repeatMonthly": "Κάθε μήνα",
+  "repeatYearly": "Κάθε χρόνο",
+  "repeatWeekdays": "Ημέρες της εβδομάδας",
+  "repeatMonthDays": "Ημέρες του μήνα",
+  "repeatOccurrences": "Αριθμός εμφανίσεων (προαιρετικά)",
+  "repeatOccurrencesHelper": "Αφήστε το πεδίο κενό για απεριόριστες εμφανίσεις",
+  "repeatUntil": "Έως (προαιρετικά)"
 }

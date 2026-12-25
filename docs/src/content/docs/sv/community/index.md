@@ -2,21 +2,21 @@
 title: Gemenskap
 ---
 
-Välkommen till sektionen gemenskap.
+Välkommen till vår gemenskap.
 
-## Erkännanden
+## Tack
 
-Ett särskilt tack går till:
+Ett särskilt tack till:
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) för ramverket för plattformsoberoende användargränssnitt
+* [window_manager](https://github.com/leanflutter/window_manager) för fönsterhanteringen på datorer
+* [Starlight](https://github.com/withastro/starlight) för dokumentationsramverket
+* [Phosphor Icons](https://phosphoricons.com/) för ikonerna
 
-Alla andra licenser hittar du i inställningarna.
+Alla övriga licenser finns under Inställningar.
 
 ## Användbara länkar
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

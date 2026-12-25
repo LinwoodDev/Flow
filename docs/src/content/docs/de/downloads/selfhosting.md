@@ -1,14 +1,14 @@
 ---
-title: Selfhosting
+title: Flow selbst hosten
 ---
 
-![Nightly release version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+![Aktuelle Nightly-Version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
 
-It is very easy to host your own Flow web server.
+Du kannst Flow auf deinem eigenen Webserver bereitstellen.
 
-## Einfacher Server
+## Einfacher Webserver
 
-Installieren Sie Flutter und bauen Sie die App aus:
+Installiere Flutter und kompiliere die App mit diesen Befehlen.
 
 ```bash
 cd app
@@ -16,9 +16,9 @@ flutter pub get
 flutter build web
 ```
 
-All the files are in the `app/build/web` directory.
+Alle Dateien liegen im Verzeichnis `app/build/web`.
 
 ## Docker
 
-Clone the repository and build the `Dockerfile` using: `docker build -t linwood-flow`.
-Start the server using: `docker run -p 8080:8080 -d linwood-flow`.
+Klone das Repository und erstelle mit `docker build -t linwood-flow` das Docker-Image aus dem `Dockerfile`.
+Starte den Server mit `docker run -p 8080:8080 -d linwood-flow`.

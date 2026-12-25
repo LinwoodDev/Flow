@@ -1,71 +1,62 @@
 ---
-title: Yksityisyyden Suoja
+title: Tietosuojaseloste
 tableOfContents: false
 ---
 
-Tämä on sovelluksen yksityisyyden suojaa koskeva käytäntö. Lue se huolellisesti.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Tämä on sovelluksen tietosuojaseloste. Lue se huolellisesti.
+[Lue verkkosivuston tietosuojaseloste](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor rakensi Flow sovelluksen avoimen lähdekoodin sovellukseksi. Tämä SERVICE on CodeDoctor ilman kustannuksia, ja se on tarkoitettu käytettäviksi sellaisenaan.
+CodeDoctor on kehittänyt Flow’n avoimen lähdekoodin sovellukseksi. CodeDoctor tarjoaa palvelun maksutta käytettäväksi sellaisenaan.
 
-Tätä sivua käytetään tiedottamaan kävijöille koskien minun käytäntöjäni kokoelmassa, Henkilötietojen käyttö ja luovuttaminen, jos joku on päättänyt käyttää palveluani.
+Tällä sivulla kerron kävijöille, miten kerään, käytän ja luovutan henkilötietoja, jos he päättävät käyttää palveluani.
 
-Jos päätät käyttää palveluani, niin suostut keräämään ja käyttämään tähän käytäntöön liittyviä tietoja. Henkilökohtaisia tietoja, joita kerään, käytetään
--palvelun tarjoamiseen ja parantamiseen. En käytä tai jaa tietojasi kenenkään kanssa paitsi tässä tietosuojakäytännössä kuvatulla tavalla.
+Käyttämällä palveluani hyväksyt tietojen keräämisen ja käytön tämän selosteen mukaisesti. Käytän keräämiäni henkilötietoja palvelun tarjoamiseen ja parantamiseen. En käytä tietojasi enkä luovuta niitä muille muuten kuin tässä tietosuojaselosteessa kuvatulla tavalla.
 
-Tässä tietosuojakäytännössä käytettävillä termeillä on samat merkitykset kuin käyttöehdoillamme, joka on käytettävissä virtalähteellä, ellei tässä tietosuojakäytännössä toisin määrätä.
+Tämän tietosuojaselosteen käsitteillä on sama merkitys kuin Flow’ssa saatavilla olevissa käyttöehdoissa, ellei tässä selosteessa toisin määritellä.
 
 **Tietojen kerääminen ja käyttö**
 
-Saadakseni paremman kokemuksen, kun käytät palveluamme, saatan vaatia sinua antamaan meille tiettyjä henkilökohtaisia tietoja. Tiedot, jotka pyydän, säilyvät laitteellesi ja
-ei ole kerätty minun millään tavalla.
+Käyttökokemuksen parantamiseksi saatan pyytää sinulta palvelun käytön aikana tiettyjä tietoja, joista sinut voi tunnistaa. Pyytämäni tiedot säilyvät laitteessasi, enkä kerää niitä millään tavalla.
 
-Sovellus käyttää kolmannen osapuolen palveluja, jotka voivat kerätä tietoja, joita käytetään tunnistamiseen.
+Sovellus käyttää ulkopuolisia palveluja, jotka saattavat kerätä tietoja, joiden avulla sinut voi tunnistaa.
 
-Linkki kolmannen osapuolen palveluntarjoajien tietosuojakäytäntöön, jota sovellus käyttää
+Linkki sovelluksen käyttämien ulkopuolisten palveluntarjoajien tietosuojaselosteisiin
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**Evästeet**
 
-Evästeet ovat tiedostoja, joissa on pieni määrä tietoja, joita käytetään yleisesti nimettöminä yksilöllisinä tunnisteina. Nämä lähetetään selaimeesi sivustoilta, joilla käyt ja jotka tallennetaan laitteesi
-sisäiseen muistiin.
+Evästeet ovat pieniä tietomääriä sisältäviä tiedostoja, joita käytetään yleisesti anonyymeinä yksilöllisinä tunnisteina. Vierailemasi sivustot lähettävät ne selaimeesi, ja ne tallennetaan laitteesi sisäiseen muistiin.
 
-Tämä palvelu ei käytä näitä evästeitä nimenomaisesti. Sovellus voi kuitenkin käyttää kolmannen osapuolen koodia ja kirjastoja, jotka käyttävät evästeitä tietojen keräämiseen ja palveluiden parantamiseen. Sinulla on mahdollisuus
-joko hyväksyä tai hylätä nämä evästeet ja tietää, milloin eväste lähetetään laitteellesi. Jos päätät kieltäytyä evästeistämme, et ehkä voi käyttää joitakin osia tästä palvelusta.
+Tämä palvelu ei käytä evästeitä suoraan. Sovellus saattaa kuitenkin käyttää kolmansien osapuolten koodia ja kirjastoja, jotka hyödyntävät evästeitä tietojen keräämiseen ja palvelujensa parantamiseen. Voit hyväksyä tai hylätä evästeet ja saada tiedon siitä, kun laitteeseesi lähetetään eväste. Jos hylkäät evästeemme, et ehkä voi käyttää palvelun kaikkia osia.
 
 **Palveluntarjoajat**
 
-Voin palkata kolmannen osapuolen yrityksiä ja yksityishenkilöitä seuraavista syistä:
+Saatan käyttää ulkopuolisia yrityksiä ja yksityishenkilöitä seuraaviin tarkoituksiin.
 
-- Palvelun helpottaminen
-- Palvelun tarjoaminen meidän puolestamme.
-- Palveluihin liittyvien palvelujen suorittamiseen; tai
-- Auttaaksesi meitä analysoimaan sitä, miten palveluamme käytetään.
+* Palvelun toiminnan helpottaminen
+* Palvelun tarjoaminen puolestamme
+* Palveluun liittyvien tehtävien hoitaminen
+* Avustaminen palvelun käytön analysoinnissa
 
-Haluan ilmoittaa tämän palvelun käyttäjille, että näillä kolmansilla osapuolilla on pääsy henkilökohtaisiin tietoihisi. Syynä tähän on se, että he hoitavat heille osoitetut tehtävät meidän puolestamme. Ne ovat kuitenkin velvollisia
-olemaan paljastamatta tai käyttämättä tietoja mihinkään muuhun tarkoitukseen.
+Haluan kertoa palvelun käyttäjille, että näillä ulkopuolisilla tahoilla on pääsy heidän henkilötietoihinsa. He tarvitsevat pääsyn hoitaakseen heille osoitetut tehtävät puolestamme. Heillä on kuitenkin velvollisuus olla luovuttamatta tai käyttämättä tietoja muihin tarkoituksiin.
 
-**Security**
+**Tietoturva**
 
-Arvostan luottamustasi tarjota meille henkilökohtaisia tietojasi, joten pyrimme käyttämään kaupallisesti hyväksyttäviä keinoja niiden suojaamiseksi. Mutta muista, että ei ole menetelmää lähetyksen internetissä,
-tai menetelmä elektronisen tallennustilan on 100% turvallinen ja luotettava, enkä voi taata sen ehdotonta turvallisuutta.
+Arvostan luottamustasi, kun annat meille henkilötietojasi, ja pyrimme suojaamaan niitä kaupallisesti hyväksyttävin keinoin. Mikään tiedonsiirtotapa internetissä tai sähköinen tallennustapa ei kuitenkaan ole täysin turvallinen ja luotettava, joten en voi taata ehdotonta tietoturvaa.
 
-**Linkit muihin sivustoihin**
+**Linkit muille sivustoille**
 
-Tämä palvelu voi sisältää linkkejä muille sivustoille. Jos klikkaat kolmannen osapuolen linkkiä, sinut ohjataan kyseiselle sivustolle. Huomaa, että nämä ulkoiset sivustot eivät toimi minä. Siksi olen vahvasti
-neuvoo tarkistamaan Tietosuojakäytäntö näiden verkkosivujen. Minulla ei ole mitään valtaa eikä ota vastuuta minkään kolmannen osapuolen sivustojen tai palvelujen sisällöstä, tietosuojakäytännöistä tai käytännöistä.
+Palvelu voi sisältää linkkejä muille sivustoille. Kun napsautat ulkopuolisen tahon linkkiä, siirryt sen sivustolle. En ylläpidä näitä ulkopuolisia sivustoja. Siksi suosittelen lämpimästi tutustumaan niiden tietosuojaselosteisiin. En hallitse kolmansien osapuolten sivustojen tai palvelujen sisältöä, tietosuojaselosteita tai käytäntöjä enkä vastaa niistä.
 
-**Muutokset tähän tietosuojakäytäntöön**
+**Tietosuojaselosteen muutokset**
 
-Voin päivittää tietosuojakäytäntöämme aika ajoin. Näin ollen sinua kehotetaan tarkastelemaan tätä sivua säännöllisin väliajoin. Ilmoitan sinulle kaikista muutoksista lähettämällä uuden Privacy Policy tällä
-sivulla.
+Saatan päivittää tietosuojaselostetta ajoittain. Suosittelen tarkistamaan tämän sivun säännöllisesti muutosten varalta. Ilmoitan muutoksista julkaisemalla uuden tietosuojaselosteen tällä sivulla.
 
-Tämä politiikka on tehokas kuin 2021-02-07
+Tämä seloste on voimassa 7.2.2021 alkaen.
 
-**Contact Us**
+**Ota yhteyttä**
 
-Jos sinulla on kysyttävää tai ehdotuksia tietosuojakäytännöstäni, älä epäröi ottaa minuun yhteyttä osoitteeseen contact@linwood.dev.
+Jos sinulla on kysymyksiä tai ehdotuksia tietosuojaselosteestani, ota yhteyttä osoitteeseen contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Tämä seloste on laadittu sivustolla [privacypolicytemplate.net](https://privacypolicytemplate.net) ja muokattu työkalulla [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

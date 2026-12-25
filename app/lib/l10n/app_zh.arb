@@ -1,15 +1,15 @@
 {
-  "dashboard": "仪表板",
+  "dashboard": "概览",
   "translate": "翻译",
-  "calendar": "日程表",
+  "calendar": "日历",
   "resources": "资源",
   "users": "用户",
   "user": "用户",
-  "sources": "来源",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sources": "数据源",
+  "sourceNameHint": "选填，例如工作日历",
+  "readOnly": "只读",
+  "readOnlySourceDescription": "此数据源为只读。您可以查看数据，但无法添加、编辑或删除条目。",
+  "storedItems": "{count, plural, =0{没有已保存的条目} =1{已保存 1 个条目} other{已保存 {count} 个条目}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,93 +17,97 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "仅统计保存在此设备上的数据。重复日程只计一次。同步即可更新已连接的数据源。",
+  "sourceCountsUnavailable": "无法获取条目数量",
+  "calendarEntries": "日历条目",
+  "syncNow": "立即同步",
+  "sourcesDescription": "管理数据的存储位置，让已连接的日历保持最新。",
+  "connectedSources": "已连接的数据源",
+  "noConnectedSources": "尚未连接数据源",
+  "noConnectedSourcesDescription": "连接日历即可与其他设备或服务同步。您随时可以在这里访问本地数据。",
+  "localSourceDescription": "存储在此设备上的数据。打开即可导出数据库或查看存储详情。",
+  "sourceDetails": "数据源详情",
+  "sourceType": "数据源类型",
+  "sourceBehavior": "数据源的工作方式",
+  "allDeviceCalendars": "此设备上所有可访问的日历",
+  "selectedCalendars": "所选日历的 ID",
   "settings": "设置",
   "create": "创建",
   "information": "信息",
-  "source": "来源",
-  "license": "许可协议",
+  "source": "数据源",
+  "license": "许可证",
   "thirdPartyLicenses": "第三方许可证",
-  "documentation": "文件",
+  "documentation": "文档",
   "privacyPolicy": "隐私政策",
-  "imprint": "图形",
-  "releaseNotes": "发布说明",
+  "imprint": "网站运营者信息",
+  "releaseNotes": "发行说明",
   "changelog": "更新日志",
-  "legal": "法律",
+  "legal": "法律信息",
   "personalization": "个性化",
   "design": "设计",
   "language": "语言",
   "theme": "主题",
   "classic": "经典",
   "systemDefault": "系统默认",
-  "light": "亮色的",
+  "light": "浅色",
   "dark": "深色",
   "createResource": "创建资源",
   "cancel": "取消",
   "name": "名称",
   "description": "描述",
   "start": "开始",
-  "next": "下一个",
+  "next": "下一步",
   "skip": "跳过",
-  "back": "后退",
-  "today": "今日：",
-  "groups": "群組",
-  "createGroup": "创建组",
-  "editGroup": "编辑组",
+  "back": "返回",
+  "today": "今天",
+  "groups": "分组",
+  "createGroup": "创建分组",
+  "editGroup": "编辑分组",
   "list": "列表",
   "day": "日",
   "week": "周",
   "month": "月",
   "version": "版本",
   "intro": "简介",
-  "caldavDescription": "CalDAV 接口允许您从任意CalDAV服务器访问您的数据。 它的支持有限，只支持基本功能。您可以使用它来将您的数据与其他设备或服务同步。",
-  "webdavDescription": "WebDAV 接口允许您从任何 WebDAV 服务器访问您的数据。 它存储数据的文件和目录。您可以使用它来同步您的数据和其他设备或服务。",
+  "caldavDescription": "访问 CalDAV 服务器上的数据，并与其他设备或服务同步。仅支持基本功能。",
+  "webdavDescription": "使用文件和文件夹在 WebDAV 服务器上存储数据，并与其他设备或服务同步。",
   "server": "服务器",
-  "serverDescription": "将您的数据与原生的Linwood Flow 服务器同步。这是推荐给想要自我主机数据的用户。",
-  "googleDescription": "与Google同步您的数据。建议用户使用他们的Google账户访问他们的数据。 此选项并非所有功能都可用。",
-  "microsoftDescription": "与Microsoft同步您的数据。建议想要使用Microsoft账户访问他们的数据。 此选项并非所有功能都可用。",
-  "addSource": "添加源",
-  "local": "本地的",
+  "serverDescription": "与 Linwood Flow 服务器同步数据。适合希望自行托管数据的用户。",
+  "googleDescription": "通过 Google 账号访问数据并与 Google 同步。部分功能不可用。",
+  "microsoftDescription": "通过 Microsoft 账号访问数据并与 Microsoft 同步。部分功能不可用。",
+  "addSource": "新增数据源",
+  "local": "本地",
   "close": "关闭",
-  "unknown": "未知的",
+  "unknown": "未知",
   "loading": "正在加载",
   "export": "导出",
-  "createEvent": "创建事件",
+  "createEvent": "创建活动",
   "save": "保存",
-  "allSources": "所有来源",
-  "editEvent": "编辑事件",
+  "allSources": "所有数据源",
+  "editEvent": "编辑活动",
   "end": "结束",
   "location": "地点",
   "status": "状态",
+  "color": "颜色",
+  "defaultColor": "默认颜色",
+  "colorHex": "十六进制颜色值",
+  "invalidColorHex": "请输入六位十六进制颜色值，例如 #4CAF50。",
   "confirmed": "已确认",
   "draft": "草稿",
   "cancelled": "已取消",
-  "general": "A. 概况",
-  "notes": "注",
+  "general": "常规",
+  "notes": "笔记",
   "createNote": "创建笔记",
   "editNote": "编辑笔记",
-  "indicatorEmpty": "未找到项目",
-  "indicatorEmptyDescription": "列表目前是空的。",
+  "indicatorEmpty": "未找到条目",
+  "indicatorEmptyDescription": "列表为空。",
   "indicatorLoading": "正在加载",
   "indicatorError": "发生错误",
   "indicatorErrorDescription": "加载数据时出错。",
-  "tryAgain": "再试一次",
+  "tryAgain": "重试",
   "refresh": "刷新",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "尚未同步",
+  "lastSuccessfulSync": "上次成功同步：{time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "请输入有效的 HTTP 或 HTTPS 网址",
+  "sourceAlreadyExists": "此数据源已连接。",
+  "connectionFailed": "连接失败：{error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "显示密码",
+  "hidePassword": "隐藏密码",
+  "endBeforeStart": "结束时间不能早于开始时间。",
+  "repeatUntilBeforeStart": "重复结束时间不能早于首次日程的开始时间。",
+  "saveFailed": "无法保存更改，请重试。",
+  "deleteFailed": "无法删除此条目，请重试。",
+  "futureAlarmRequired": "要启用闹钟，请选择晚于当前时间的响铃时间。",
+  "deleteAlarm": "删除闹钟“{name}”",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "确定要删除闹钟“{name}”吗？",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "删除日历条目“{name}”",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "确定要删除日历条目“{name}”吗？",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} 在 {date} 上 {time} 于 {location} ({status})",
+  "eventInfo": "{event}（{status}），{date} {time}，{location}",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -185,13 +189,13 @@
       }
     }
   },
-  "filter": "筛选器",
-  "done": "完成",
+  "filter": "筛选",
+  "done": "已完成",
   "inProgress": "进行中",
-  "note": "说明",
+  "note": "笔记",
   "delete": "删除",
   "edit": "编辑",
-  "deleteGroup": "删除组 {name}",
+  "deleteGroup": "删除分组“{name}”",
   "@deleteGroup": {
     "placeholders": {
       "name": {
@@ -200,7 +204,7 @@
       }
     }
   },
-  "deleteGroupDescription": "您确定要删除组 {name} 吗？",
+  "deleteGroupDescription": "确定要删除分组“{name}”吗？",
   "@deleteGroupDescription": {
     "placeholders": {
       "name": {
@@ -209,7 +213,7 @@
       }
     }
   },
-  "groupName": "组 {name}",
+  "groupName": "分组“{name}”",
   "@groupName": {
     "placeholders": {
       "name": {
@@ -218,22 +222,22 @@
       }
     }
   },
-  "noData": "没有要显示的数据。",
-  "noEvents": "没有要显示的事件。",
-  "group": "组别",
+  "noData": "暂无数据。",
+  "noEvents": "暂无活动。",
+  "group": "分组",
   "search": "搜索",
-  "events": "事件",
-  "past": "过去的",
-  "decentralized": "放权化",
-  "decentralizedDescription": "分散化接口允许您从任何分散的服务器访问您的数据。 您可以使用它来同步您的数据和其他设备或服务。",
+  "events": "活动",
+  "past": "过去",
+  "decentralized": "去中心化",
+  "decentralizedDescription": "访问去中心化服务器上的数据，并与其他设备或服务同步。",
   "importFile": "导入文件",
-  "importFileDescription": "从您的设备导入文件。您可以从另一个 Linwood 流实例或常规日历文件导入数据库文件。",
-  "icalDescription": "iCal 接口允许您从任何 iCal 服务器访问您的数据。它只能读取数据，不支持写入。 您可以使用它来同步您的数据和不支持CalDAV的其他设备或服务。",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
+  "importFileDescription": "从此设备导入其他 Linwood Flow 实例的数据库文件或普通日历文件。",
+  "icalDescription": "读取 iCal 服务器上的数据，与不支持 CalDAV 的设备或服务同步。此方式不支持写入。",
+  "deviceCalendar": "设备日历",
+  "deviceCalendarDescription": "查看和管理此设备日历中的活动。",
   "resource": "资源",
   "editResource": "编辑资源",
-  "deleteResource": "Delete resource {name}",
+  "deleteResource": "删除资源“{name}”",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Are you sure you want to delete the resource {name}?",
+  "deleteResourceDescription": "确定要删除资源“{name}”吗？",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -251,11 +255,11 @@
       }
     }
   },
-  "priority": "优先权",
-  "assignEvent": "分配事件",
-  "noEvent": "无事件",
-  "parentGroup": "父组",
-  "deleteUser": "删除用户 {name}",
+  "priority": "优先级",
+  "assignEvent": "关联活动",
+  "noEvent": "无活动",
+  "parentGroup": "上级分组",
+  "deleteUser": "删除用户“{name}”",
   "@deleteUser": {
     "placeholders": {
       "name": {
@@ -266,7 +270,7 @@
   },
   "createUser": "创建用户",
   "editUser": "编辑用户",
-  "deleteUserDescription": "您确定要删除用户 {name} 吗？",
+  "deleteUserDescription": "确定要删除用户“{name}”吗？",
   "@deleteUserDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "待定",
-  "removeEvent": "删除事件",
-  "event": "事件",
-  "nativeTitleBar": "原生标题栏",
-  "blocked": "已阻止",
-  "countEvents": "{count, plural, =0 {没有事件} one {1个事件} other {事件{count} 事件}}",
+  "pending": "时间待定",
+  "removeEvent": "取消关联活动",
+  "event": "活动",
+  "nativeTitleBar": "系统标题栏",
+  "blocked": "显示为忙碌",
+  "countEvents": "{count, plural, =0{暂无活动} one{1 个活动} other{{count} 个活动}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,7 +294,7 @@
     }
   },
   "import": "导入",
-  "confirmImport": "您确定要导入它吗？",
+  "confirmImport": "确定要导入吗？",
   "welcome": "欢迎使用",
   "url": "网址",
   "username": "用户名",
@@ -300,15 +304,15 @@
   "syncing": "正在同步",
   "synced": "已同步",
   "error": "错误",
-  "always": "总是显示",
-  "noMobile": "无手机",
-  "manual": "手动模式",
+  "always": "始终同步",
+  "noMobile": "使用移动数据时不同步",
+  "manual": "手动",
   "syncMode": "同步模式",
-  "todo": "Todo",
-  "appointment": "约会",
-  "moment": "瞬时",
+  "todo": "待办事项",
+  "appointment": "时段日程",
+  "moment": "定点日程",
   "time": "时间",
-  "deleteEvent": "删除事件 {name}",
+  "deleteEvent": "删除活动“{name}”",
   "@deleteEvent": {
     "placeholders": {
       "name": {
@@ -317,7 +321,7 @@
       }
     }
   },
-  "deleteEventDescription": "您确定要删除事件 {name} 吗？",
+  "deleteEventDescription": "确定要删除活动“{name}”吗？",
   "@deleteEventDescription": {
     "placeholders": {
       "name": {
@@ -326,28 +330,28 @@
       }
     }
   },
-  "createAppointment": "创建约会",
-  "editAppointment": "编辑约会",
-  "createMoment": "创建时间",
-  "editMoment": "编辑时间",
+  "createAppointment": "创建时段日程",
+  "editAppointment": "编辑时段日程",
+  "createMoment": "创建定点日程",
+  "editMoment": "编辑定点日程",
   "convertToNote": "转换为笔记",
-  "convertToTodo": "转换为土豆",
+  "convertToTodo": "转换为待办事项",
   "open": "打开",
-  "limited": "限量的",
+  "limited": "部分支持",
   "notSet": "未设置",
-  "createPending": "创建待定",
-  "editPending": "编辑待定",
+  "createPending": "创建时间待定的日程",
+  "editPending": "编辑时间待定的日程",
   "convertTo": "转换为",
-  "comingSoon": "即将开始",
+  "comingSoon": "即将推出",
   "notSupported": "不支持",
   "databaseVersion": "数据库版本",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
-  "restore": "恢复",
-  "markdownIsSupported": "支持Markdown",
+  "minimize": "最小化",
+  "maximize": "最大化",
+  "restore": "还原",
+  "markdownIsSupported": "支持 Markdown",
   "createLabel": "创建标签",
   "editLabel": "编辑标签",
-  "deleteLabel": "删除标签 {name}",
+  "deleteLabel": "删除标签“{name}”",
   "@deleteLabel": {
     "placeholders": {
       "name": {
@@ -356,9 +360,9 @@
       }
     }
   },
-  "deleteLabelDescription": "您确定要删除标签 {name} 吗？",
+  "deleteLabelDescription": "确定要删除标签“{name}”吗？",
   "label": "标签",
-  "startOfWeek": "一周开始",
+  "startOfWeek": "每周的第一天",
   "headlineNumber": "标题 {number}",
   "@headlineNumber": {
     "placeholders": {
@@ -368,35 +372,35 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
+  "bold": "粗体",
+  "italic": "斜体",
   "strikethrough": "删除线",
   "code": "代码",
   "link": "链接",
   "codeBlock": "代码块",
   "quote": "引用",
   "numberedList": "编号列表",
-  "density": "密度",
-  "compact": "紧凑的",
-  "comfortable": "舒适的",
-  "standard": "标准的",
+  "density": "显示密度",
+  "compact": "紧凑",
+  "comfortable": "宽松",
+  "standard": "标准",
   "highContrast": "高对比度",
   "labels": "标签",
-  "systemLocale": "系统区域设置",
+  "systemLocale": "系统语言",
   "notebooks": "笔记本",
   "createNotebook": "创建笔记本",
   "editNotebook": "编辑笔记本",
   "update": "更新",
   "currentVersion": "当前版本",
   "checkForUpdates": "检查更新",
-  "checkForUpdatesWarning": "检查更新将连接到 Flow 网站获取信息。",
-  "usingLatestStable": "您正在使用最新的稳定版本",
-  "usingLatestNightly": "您正在使用最新的夜间版本",
+  "checkForUpdatesWarning": "检查更新时会连接到 Flow 网站以获取版本信息。",
+  "usingLatestStable": "您使用的是最新稳定版",
+  "usingLatestNightly": "您使用的是最新每夜构建版",
   "updateNow": "立即更新",
-  "stable": "稳定的",
-  "nightly": "每晚一次",
-  "updateAvailable": "可用更新",
-  "countItems": "{count, plural, =0 {没有项目} one {1个项目} other {项目{count} 项目}}",
+  "stable": "稳定版",
+  "nightly": "每夜构建版",
+  "updateAvailable": "有可用更新",
+  "countItems": "{count, plural, =0{暂无条目} one{1 个条目} other{{count} 个条目}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -408,12 +412,40 @@
   "systemTheme": "系统主题",
   "desktop": "桌面",
   "restoreSettingsFromFile": "从文件恢复设置",
-  "exportSettingsToFile": "导出设置到文件",
-  "alarm": "Alarm",
+  "exportSettingsToFile": "将设置导出到文件",
+  "reminders": "提醒",
+  "defaultReminders": "新建日程的默认提醒",
+  "atStart": "开始时",
+  "minutesBefore": "{count, plural, =1{提前 1 分钟} other{提前 {count} 分钟}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{提前 1 小时} other{提前 {count} 小时}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{提前 1 天} other{提前 {count} 天}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "无法更新日历通知，请检查通知和闹钟权限。",
+  "alarm": "闹钟",
   "enabled": "已启用",
   "countdown": "倒计时",
-  "unlink": "取消链接",
-  "removeSource": "Remove source {name}",
+  "unlink": "取消关联",
+  "removeSource": "移除数据源“{name}”",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "要从 Flow 中移除“{name}”吗？相应的账号设置和已保存的登录凭据也将被删除。",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "没有提醒可显示。",
+  "noAlarms": "暂无闹钟。",
   "allDay": "全天",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeat": "重复",
+  "repeatFrequency": "频率",
+  "repeatInterval": "间隔",
+  "repeatIntervalHelper": "按指定的周期间隔重复",
+  "repeatDaily": "每天",
+  "repeatWeekly": "每周",
+  "repeatMonthly": "每月",
+  "repeatYearly": "每年",
+  "repeatWeekdays": "星期几",
+  "repeatMonthDays": "每月几号",
+  "repeatOccurrences": "重复次数（选填）",
+  "repeatOccurrencesHelper": "留空则不限次数",
+  "repeatUntil": "截止日期（选填）"
 }

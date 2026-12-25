@@ -1,13 +1,15 @@
 {
-  "downloads": "Pobrania",
+  "guides": "Poradniki",
+  "introduction": "Wprowadzenie",
+  "downloads": "Do pobrania",
   "community": "Społeczność",
   "home": "Strona główna",
   "branding": "Marka",
   "changelog": "Lista zmian",
-  "contributing": "Przyczynianie się",
+  "contributing": "Jak pomóc",
   "code_of_conduct": "Kodeks postępowania",
   "faq": "Często zadawane pytania",
   "versions": "Wersje",
-  "nightly": "Nocny",
-  "privacy_policy": "Polityka prywatności"
+  "privacy_policy": "Polityka prywatności",
+  "nightly_builds": "Wersje nocne"
 }

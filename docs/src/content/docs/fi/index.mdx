@@ -1,23 +1,23 @@
 ---
 title: Linwood Flow
-description: ⌚ A feature rich event and time management system ⌚
+description: ⌚ Kalenteri tapahtumille ja tehtäville ⌚
 template: splash
 hero:
-  tagline: ⌚ A feature rich event and time management system ⌚
+  tagline: ⌚ Kalenteri tapahtumille ja tehtäville ⌚
   image:
     file: /public/img/logo.svg
   actions:
-    - text: Download
-      link: /lataukset/
+    - text: Lataa
+      link: /downloads/
       icon: download
       variant: primary
-    - text: Aloittaminen
+    - text: Aloitusopas
       link: /docs/v1/intro/
       icon: document
-    - text: Web App
+    - text: Verkkosovellus
       link: https://web.flow.linwood.dev
       icon: rocket
-    - text: Blogi
+    - text: Blog
       link: https://linwood.dev/flow
       icon: external
       variant: secondary
@@ -25,19 +25,19 @@ hero:
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## Next steps
+## Seuraavat vaiheet
 
 <CardGrid stagger>
-	<Card title="Cross platform" icon="laptop">
-		You can use the app on your phone, tablet, laptop, or desktop. The app is available on Linux, Android, and Windows. You can also use the app on the web.
+	<Card title="Useita alustoja" icon="laptop">
+		Käytä sovellusta puhelimella, tabletilla, kannettavalla tai pöytäkoneella. Sovellus on saatavilla Linuxille, Androidille ja Windowsille. Voit käyttää sovellusta myös selaimessa.
 	</Card>
-	<Card title="Choose where your data is stored" icon="open-book">
-		You can choose to store your data locally or in your favorite cloud (webdav). You can also export your data to a file and import it again.
+	<Card title="Valitse tietojen tallennuspaikka" icon="open-book">
+		Tallenna tiedot omalle laitteellesi tai haluamaasi pilvipalveluun WebDAVin avulla. Voit myös viedä tiedot tiedostoon ja tuoda ne myöhemmin takaisin.
 	</Card>
-	<Card title="Manage tasks and events" icon="puzzle">
-    Combine your tasks and events to keep track of your progress. You can also group your events to know which events are related to each other and add users to it.
+	<Card title="Hallitse tehtäviä ja tapahtumia" icon="puzzle">
+		Yhdistä tehtäväsi ja tapahtumasi, niin voit seurata edistymistäsi. Voit myös ryhmitellä toisiinsa liittyviä tapahtumia ja lisätä niihin käyttäjiä.
 	</Card>
-	<Card title="Simple and intuitive" icon="puzzle">
-		Every tool is in the right place. Open the app and start managing your time.
+	<Card title="Helppo käyttää" icon="puzzle">
+		Jokainen työkalu on siellä, missä sitä tarvitset. Avaa sovellus ja aloita ajankäytön suunnittelu.
 	</Card>
 </CardGrid>

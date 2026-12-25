@@ -1,6 +1,6 @@
 ---
-title: Introduction
+title: Inleiding
 sidebar_position: 1
 ---
 
-Coming soon
+Binnekort beskikbaar

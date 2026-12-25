@@ -1,6 +1,6 @@
 ---
-title: Introduction
+title: Uvod
 sidebar_position: 1
 ---
 
-Coming soon
+Uskoro

@@ -1,13 +1,15 @@
 {
+  "guides": "Veiledninger",
+  "introduction": "Innledning",
   "downloads": "Nedlastinger",
   "community": "Fellesskap",
-  "home": "Hjem",
-  "branding": "Merkevare",
+  "home": "Forside",
+  "branding": "Visuell profil",
   "changelog": "Endringslogg",
   "contributing": "Bidra",
   "code_of_conduct": "Etiske retningslinjer",
   "faq": "OSS",
   "versions": "Versjoner",
-  "nightly": "Nattlig",
-  "privacy_policy": "Retningslinjer for personvern"
+  "privacy_policy": "Personvernerklæring",
+  "nightly_builds": "Nattlige bygg"
 }

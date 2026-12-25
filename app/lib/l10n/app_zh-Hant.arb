@@ -1,15 +1,15 @@
 {
-  "dashboard": "Dashboard",
+  "dashboard": "總覽",
   "translate": "翻譯",
-  "calendar": "Calendar",
-  "resources": "Resources",
+  "calendar": "行事曆",
+  "resources": "資源",
   "users": "使用者",
-  "user": "User",
-  "sources": "Sources",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "user": "使用者",
+  "sources": "資料來源",
+  "sourceNameHint": "選填，例如工作行事曆",
+  "readOnly": "唯讀",
+  "readOnlySourceDescription": "此資料來源為唯讀。您可以查看資料，但無法新增、編輯或刪除項目。",
+  "storedItems": "{count, plural, =0{沒有已儲存的項目} =1{已儲存 1 個項目} other{已儲存 {count} 個項目}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,93 +17,97 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "僅計算儲存在此裝置上的資料。重複行程只計算一次。同步即可更新已連線的資料來源。",
+  "sourceCountsUnavailable": "無法取得項目數量",
+  "calendarEntries": "行事曆項目",
+  "syncNow": "立即同步",
+  "sourcesDescription": "管理資料的儲存位置，讓已連線的行事曆保持最新狀態。",
+  "connectedSources": "已連線的資料來源",
+  "noConnectedSources": "尚未連線至任何資料來源",
+  "noConnectedSourcesDescription": "連結行事曆即可與其他裝置或服務同步。您隨時都能在這裡存取本機資料。",
+  "localSourceDescription": "儲存在此裝置上的資料。開啟後可匯出資料庫或查看儲存空間詳細資訊。",
+  "sourceDetails": "資料來源詳細資訊",
+  "sourceType": "資料來源類型",
+  "sourceBehavior": "資料來源的運作方式",
+  "allDeviceCalendars": "此裝置上可存取的所有行事曆",
+  "selectedCalendars": "所選行事曆的 ID",
   "settings": "設定",
   "create": "建立",
   "information": "資訊",
-  "source": "來源",
-  "license": "授權",
-  "thirdPartyLicenses": "Third Party Licenses",
-  "documentation": "文件",
-  "privacyPolicy": "Privacy Policy",
-  "imprint": "發行頁面",
-  "releaseNotes": "Release Notes",
+  "source": "資料來源",
+  "license": "授權條款",
+  "thirdPartyLicenses": "第三方授權條款",
+  "documentation": "說明文件",
+  "privacyPolicy": "隱私權政策",
+  "imprint": "網站營運者資訊",
+  "releaseNotes": "版本說明",
   "changelog": "更新紀錄",
   "legal": "法律資訊",
   "personalization": "個人化",
-  "design": "配色",
-  "language": "Language",
+  "design": "設計",
+  "language": "語言",
   "theme": "主題",
-  "classic": "Classic",
-  "systemDefault": "System Default",
-  "light": "亮",
-  "dark": "暗",
-  "createResource": "Create resource",
+  "classic": "經典",
+  "systemDefault": "系統預設",
+  "light": "淺色",
+  "dark": "深色",
+  "createResource": "建立資源",
   "cancel": "取消",
   "name": "名稱",
   "description": "說明",
   "start": "開始",
-  "next": "Next",
-  "skip": "Skip",
+  "next": "下一步",
+  "skip": "略過",
   "back": "返回",
-  "today": "Today",
-  "groups": "Groups",
-  "createGroup": "Create group",
-  "editGroup": "Edit group",
-  "list": "List",
-  "day": "Day",
-  "week": "Week",
-  "month": "Month",
+  "today": "今天",
+  "groups": "群組",
+  "createGroup": "建立群組",
+  "editGroup": "編輯群組",
+  "list": "清單",
+  "day": "日",
+  "week": "週",
+  "month": "月",
   "version": "版本",
-  "intro": "Intro",
-  "caldavDescription": "The CalDAV interface allows you to access your data from any CalDAV server. It has limited support and only basic functions are supported. You can use it to synchronize your data with other devices or services.",
-  "webdavDescription": "The WebDAV interface allows you to access your data from any WebDAV server. It files and directories to store data. You can use it to synchronize your data with other devices or services.",
+  "intro": "簡介",
+  "caldavDescription": "存取 CalDAV 伺服器上的資料，並與其他裝置或服務同步。僅支援基本功能。",
+  "webdavDescription": "使用檔案和資料夾在 WebDAV 伺服器上儲存資料，並與其他裝置或服務同步。",
   "server": "伺服器",
-  "serverDescription": "Sync your data with a native Linwood Flow server. This is recommended for users that want to self-host their data.",
-  "googleDescription": "Sync your data with Google. This is recommended for users that want to use their Google account to access their data. Not all features are available with this option.",
-  "microsoftDescription": "Sync your data with Microsoft. This is recommended for users that want to use their Microsoft account to access their data. Not all features are available with this option.",
-  "addSource": "Add source",
+  "serverDescription": "與 Linwood Flow 伺服器同步資料。適合希望自行架設伺服器的使用者。",
+  "googleDescription": "透過 Google 帳戶存取資料並與 Google 同步。部分功能無法使用。",
+  "microsoftDescription": "透過 Microsoft 帳戶存取資料並與 Microsoft 同步。部分功能無法使用。",
+  "addSource": "新增資料來源",
   "local": "本機",
   "close": "關閉",
-  "unknown": "Unknown",
-  "loading": "Loading",
+  "unknown": "未知",
+  "loading": "載入中",
   "export": "匯出",
-  "createEvent": "Create event",
+  "createEvent": "建立活動",
   "save": "儲存",
-  "allSources": "All sources",
-  "editEvent": "Edit event",
-  "end": "End",
-  "location": "位置",
-  "status": "Status",
-  "confirmed": "Confirmed",
-  "draft": "Draft",
-  "cancelled": "Cancelled",
+  "allSources": "所有資料來源",
+  "editEvent": "編輯活動",
+  "end": "結束",
+  "location": "地點",
+  "status": "狀態",
+  "color": "顏色",
+  "defaultColor": "預設顏色",
+  "colorHex": "十六進位色碼",
+  "invalidColorHex": "請輸入六位數的十六進位色碼，例如 #4CAF50。",
+  "confirmed": "已確認",
+  "draft": "草稿",
+  "cancelled": "已取消",
   "general": "一般",
-  "notes": "Notes",
-  "createNote": "Create note",
-  "editNote": "Edit note",
-  "indicatorEmpty": "No items found",
-  "indicatorEmptyDescription": "The list is currently empty.",
-  "indicatorLoading": "Loading",
-  "indicatorError": "An error occurred",
-  "indicatorErrorDescription": "An error occurred while loading the data.",
-  "tryAgain": "Try again",
+  "notes": "筆記",
+  "createNote": "建立筆記",
+  "editNote": "編輯筆記",
+  "indicatorEmpty": "找不到項目",
+  "indicatorEmptyDescription": "清單目前是空的。",
+  "indicatorLoading": "載入中",
+  "indicatorError": "發生錯誤",
+  "indicatorErrorDescription": "載入資料時發生錯誤。",
+  "tryAgain": "重試",
   "refresh": "重新整理",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "尚未同步",
+  "lastSuccessfulSync": "上次成功同步：{time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "請輸入有效的 HTTP 或 HTTPS 網址",
+  "sourceAlreadyExists": "此資料來源已連線。",
+  "connectionFailed": "連線失敗：{error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "顯示密碼",
+  "hidePassword": "隱藏密碼",
+  "endBeforeStart": "結束時間不能早於開始時間。",
+  "repeatUntilBeforeStart": "重複結束時間不能早於第一次行程的開始時間。",
+  "saveFailed": "無法儲存變更，請再試一次。",
+  "deleteFailed": "無法刪除此項目，請再試一次。",
+  "futureAlarmRequired": "若要啟用鬧鐘，請設定晚於目前的時間。",
+  "deleteAlarm": "刪除鬧鐘「{name}」",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "確定要刪除鬧鐘「{name}」嗎？",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "刪除行事曆項目「{name}」",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "確定要刪除行事曆項目「{name}」嗎？",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} on {date} at {time} in {location} ({status})",
+  "eventInfo": "{event}（{status}），{date} {time}，{location}",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -185,13 +189,13 @@
       }
     }
   },
-  "filter": "Filter",
-  "done": "Done",
-  "inProgress": "In progress",
+  "filter": "篩選",
+  "done": "已完成",
+  "inProgress": "進行中",
   "note": "筆記",
   "delete": "刪除",
   "edit": "編輯",
-  "deleteGroup": "Delete group {name}",
+  "deleteGroup": "刪除群組「{name}」",
   "@deleteGroup": {
     "placeholders": {
       "name": {
@@ -200,7 +204,7 @@
       }
     }
   },
-  "deleteGroupDescription": "Are you sure you want to delete the group {name}?",
+  "deleteGroupDescription": "確定要刪除群組「{name}」嗎？",
   "@deleteGroupDescription": {
     "placeholders": {
       "name": {
@@ -209,7 +213,7 @@
       }
     }
   },
-  "groupName": "Group {name}",
+  "groupName": "群組「{name}」",
   "@groupName": {
     "placeholders": {
       "name": {
@@ -218,22 +222,22 @@
       }
     }
   },
-  "noData": "There is no data to display.",
-  "noEvents": "There are no events to display.",
-  "group": "Group",
+  "noData": "沒有可顯示的資料。",
+  "noEvents": "沒有可顯示的活動。",
+  "group": "群組",
   "search": "搜尋",
-  "events": "Events",
-  "past": "Past",
-  "decentralized": "Decentralized",
-  "decentralizedDescription": "The decentralized interface allows you to access your data from any decentralized server. You can use it to synchronize your data with other devices or services.",
-  "importFile": "Import file",
-  "importFileDescription": "Import a file from your device. You can import a database file from another Linwood Flow instance or a regular calendar file.",
-  "icalDescription": "The iCal interface allows you to access your data from any iCal server. It can only read data and does not support writing. You can use it to synchronize your data with other devices or services that do not support CalDAV.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
-  "resource": "Resource",
-  "editResource": "Edit resource",
-  "deleteResource": "Delete resource {name}",
+  "events": "活動",
+  "past": "過去",
+  "decentralized": "去中心化",
+  "decentralizedDescription": "存取去中心化伺服器上的資料，並與其他裝置或服務同步。",
+  "importFile": "匯入檔案",
+  "importFileDescription": "從此裝置匯入其他 Linwood Flow 執行個體的資料庫檔案或一般行事曆檔案。",
+  "icalDescription": "讀取 iCal 伺服器上的資料，與不支援 CalDAV 的裝置或服務同步。此方式不支援寫入。",
+  "deviceCalendar": "裝置行事曆",
+  "deviceCalendarDescription": "查看及管理此裝置行事曆中的活動。",
+  "resource": "資源",
+  "editResource": "編輯資源",
+  "deleteResource": "刪除資源「{name}」",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Are you sure you want to delete the resource {name}?",
+  "deleteResourceDescription": "確定要刪除資源「{name}」嗎？",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -251,11 +255,11 @@
       }
     }
   },
-  "priority": "Priority",
-  "assignEvent": "Assign event",
-  "noEvent": "No event",
-  "parentGroup": "Parent group",
-  "deleteUser": "Delete user {name}",
+  "priority": "優先順序",
+  "assignEvent": "連結活動",
+  "noEvent": "無活動",
+  "parentGroup": "上層群組",
+  "deleteUser": "刪除使用者「{name}」",
   "@deleteUser": {
     "placeholders": {
       "name": {
@@ -264,9 +268,9 @@
       }
     }
   },
-  "createUser": "Create user",
-  "editUser": "Edit user",
-  "deleteUserDescription": "Are you sure you want to delete the user {name}?",
+  "createUser": "建立使用者",
+  "editUser": "編輯使用者",
+  "deleteUserDescription": "確定要刪除使用者「{name}」嗎？",
   "@deleteUserDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Pending",
-  "removeEvent": "Remove event",
-  "event": "Event",
-  "nativeTitleBar": "原生標題列",
-  "blocked": "Blocked",
-  "countEvents": "{count, plural, =0 {No events} one {1 event} other {{count} events}}",
+  "pending": "時間未定",
+  "removeEvent": "取消連結活動",
+  "event": "活動",
+  "nativeTitleBar": "系統標題列",
+  "blocked": "顯示為忙碌",
+  "countEvents": "{count, plural, =0{沒有活動} one{1 個活動} other{{count} 個活動}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,25 +294,25 @@
     }
   },
   "import": "匯入",
-  "confirmImport": "Are you sure you want to import it?",
-  "welcome": "Welcome",
+  "confirmImport": "確定要匯入嗎？",
+  "welcome": "歡迎使用",
   "url": "網址",
   "username": "使用者名稱",
   "password": "密碼",
   "connect": "連線",
   "data": "資料",
-  "syncing": "Syncing",
+  "syncing": "同步中",
   "synced": "已同步",
   "error": "錯誤",
-  "always": "一律",
-  "noMobile": "沒有行動裝置",
+  "always": "一律同步",
+  "noMobile": "使用行動數據時不同步",
   "manual": "手動",
   "syncMode": "同步模式",
-  "todo": "Todo",
-  "appointment": "Appointment",
-  "moment": "Moment",
-  "time": "Time",
-  "deleteEvent": "Delete event {name}",
+  "todo": "待辦事項",
+  "appointment": "時段行程",
+  "moment": "定點行程",
+  "time": "時間",
+  "deleteEvent": "刪除活動「{name}」",
   "@deleteEvent": {
     "placeholders": {
       "name": {
@@ -317,7 +321,7 @@
       }
     }
   },
-  "deleteEventDescription": "Are you sure you want to delete the event {name}?",
+  "deleteEventDescription": "確定要刪除活動「{name}」嗎？",
   "@deleteEventDescription": {
     "placeholders": {
       "name": {
@@ -326,28 +330,28 @@
       }
     }
   },
-  "createAppointment": "Create appointment",
-  "editAppointment": "Edit appointment",
-  "createMoment": "Create moment",
-  "editMoment": "Edit moment",
-  "convertToNote": "Convert to note",
-  "convertToTodo": "Convert to todo",
+  "createAppointment": "建立時段行程",
+  "editAppointment": "編輯時段行程",
+  "createMoment": "建立定點行程",
+  "editMoment": "編輯定點行程",
+  "convertToNote": "轉換為筆記",
+  "convertToTodo": "轉換為待辦事項",
   "open": "開啟",
-  "limited": "Limited",
-  "notSet": "未設",
-  "createPending": "Create pending",
-  "editPending": "Edit pending",
-  "convertTo": "Convert to",
-  "comingSoon": "Coming soon",
-  "notSupported": "Not supported",
-  "databaseVersion": "Database version",
+  "limited": "部分支援",
+  "notSet": "未設定",
+  "createPending": "建立時間未定的行程",
+  "editPending": "編輯時間未定的行程",
+  "convertTo": "轉換為",
+  "comingSoon": "即將推出",
+  "notSupported": "不支援",
+  "databaseVersion": "資料庫版本",
   "minimize": "最小化",
   "maximize": "最大化",
-  "restore": "恢復",
-  "markdownIsSupported": "Markdown is supported",
-  "createLabel": "Create label",
-  "editLabel": "Edit label",
-  "deleteLabel": "Delete label {name}",
+  "restore": "還原",
+  "markdownIsSupported": "支援 Markdown",
+  "createLabel": "建立標籤",
+  "editLabel": "編輯標籤",
+  "deleteLabel": "刪除標籤「{name}」",
   "@deleteLabel": {
     "placeholders": {
       "name": {
@@ -356,9 +360,9 @@
       }
     }
   },
-  "deleteLabelDescription": "Are you sure you want to delete the label {name}?",
-  "label": "標記",
-  "startOfWeek": "Start of week",
+  "deleteLabelDescription": "確定要刪除標籤「{name}」嗎？",
+  "label": "標籤",
+  "startOfWeek": "每週的第一天",
   "headlineNumber": "標題 {number}",
   "@headlineNumber": {
     "placeholders": {
@@ -372,31 +376,31 @@
   "italic": "斜體",
   "strikethrough": "刪除線",
   "code": "程式碼",
-  "link": "鏈結",
-  "codeBlock": "Code block",
-  "quote": "引述",
-  "numberedList": "Numbered list",
-  "density": "密度",
+  "link": "連結",
+  "codeBlock": "程式碼區塊",
+  "quote": "引用",
+  "numberedList": "編號清單",
+  "density": "顯示密度",
   "compact": "緊湊",
-  "comfortable": "舒適",
+  "comfortable": "寬鬆",
   "standard": "標準",
   "highContrast": "高對比",
-  "labels": "Labels",
+  "labels": "標籤",
   "systemLocale": "系統語言",
-  "notebooks": "Notebooks",
-  "createNotebook": "Create notebook",
-  "editNotebook": "Edit notebook",
+  "notebooks": "筆記本",
+  "createNotebook": "建立筆記本",
+  "editNotebook": "編輯筆記本",
   "update": "更新",
   "currentVersion": "目前版本",
   "checkForUpdates": "檢查更新",
-  "checkForUpdatesWarning": "Performing a check for updates will connect to the Flow website to get the information.",
-  "usingLatestStable": "現在的是最新穩定版",
-  "usingLatestNightly": "現在的是最新夜間版",
+  "checkForUpdatesWarning": "檢查更新時會連線至 Flow 網站以取得版本資訊。",
+  "usingLatestStable": "您使用的是最新穩定版",
+  "usingLatestNightly": "您使用的是最新每夜建置版",
   "updateNow": "立即更新",
   "stable": "穩定版",
-  "nightly": "預覽版",
-  "updateAvailable": "有更新",
-  "countItems": "{count, plural, =0 {No items} one {1 item} other {{count} items}}",
+  "nightly": "每夜建置版",
+  "updateAvailable": "有可用的更新",
+  "countItems": "{count, plural, =0{沒有項目} one{1 個項目} other{{count} 個項目}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -405,15 +409,43 @@
       }
     }
   },
-  "systemTheme": "System theme",
-  "desktop": "電腦",
+  "systemTheme": "系統主題",
+  "desktop": "桌面",
   "restoreSettingsFromFile": "從檔案還原設定",
-  "exportSettingsToFile": "匯出設定到檔案",
-  "alarm": "Alarm",
-  "enabled": "Enabled",
-  "countdown": "Countdown",
-  "unlink": "Unlink",
-  "removeSource": "Remove source {name}",
+  "exportSettingsToFile": "將設定匯出至檔案",
+  "reminders": "提醒",
+  "defaultReminders": "新增行程的預設提醒",
+  "atStart": "開始時",
+  "minutesBefore": "{count, plural, =1{提前 1 分鐘} other{提前 {count} 分鐘}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{提前 1 小時} other{提前 {count} 小時}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{提前 1 天} other{提前 {count} 天}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "無法更新行事曆通知，請檢查通知和鬧鐘權限。",
+  "alarm": "鬧鐘",
+  "enabled": "已啟用",
+  "countdown": "倒數計時",
+  "unlink": "取消連結",
+  "removeSource": "移除資料來源「{name}」",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "要從 Flow 中移除「{name}」嗎？相關帳戶設定和已儲存的登入憑證也會一併刪除。",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "There are no alarms to display.",
-  "allDay": "All day",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "noAlarms": "沒有可顯示的鬧鐘。",
+  "allDay": "全天",
+  "repeat": "重複",
+  "repeatFrequency": "頻率",
+  "repeatInterval": "間隔",
+  "repeatIntervalHelper": "依指定的週期間隔重複",
+  "repeatDaily": "每天",
+  "repeatWeekly": "每週",
+  "repeatMonthly": "每月",
+  "repeatYearly": "每年",
+  "repeatWeekdays": "星期幾",
+  "repeatMonthDays": "每月幾號",
+  "repeatOccurrences": "重複次數（選填）",
+  "repeatOccurrencesHelper": "留空則不限次數",
+  "repeatUntil": "截止日期（選填）"
 }

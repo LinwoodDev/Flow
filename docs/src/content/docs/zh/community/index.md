@@ -2,21 +2,21 @@
 title: 社区
 ---
 
-欢迎来到社区部分。
+欢迎来到社区专区。
 
-## 鸣谢
+## 致谢
 
-特别感谢：
+特别感谢以下项目提供的支持
 
-- [Flutter](https://github.com/flutter/flutter)提供了好用的跨平台UI框架
-- [window_manager](https://github.com/leanflutter/window_manager)提供了桌面应用的窗口管理功能
-- [Starlight](https://github.com/withastro/starlight)提供了易用的静态React帮助文档框架
-- [Phosphor Icons](https://phosphoricons.com/)提供了精美的图标
+* [Flutter](https://github.com/flutter/flutter) 提供跨平台界面框架
+* [window_manager](https://github.com/leanflutter/window_manager) 提供桌面窗口管理功能
+* [Starlight](https://github.com/withastro/starlight) 提供文档框架
+* [Phosphor Icons](https://phosphoricons.com/) 提供图标
 
-所有其他许可都可以在设置中找到。
+您可以在设置中查看其他所有许可证。
 
-## 有用的链接
+## 实用链接
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

@@ -1,6 +1,6 @@
 ---
-title: Introduction
+title: 簡介
 sidebar_position: 1
 ---
 
-Coming soon
+即將推出

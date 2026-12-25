@@ -1,22 +1,22 @@
 ---
-title: Community
+title: Comunitat
 ---
 
-Welcome to the community section.
+Et donem la benvinguda a la secció de la comunitat.
 
-## Acknowledgements
+## Agraïments
 
-A special thanks goes to:
+Volem donar les gràcies especialment a:
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) per l’entorn de desenvolupament d’interfícies multiplataforma
+* [window_manager](https://github.com/leanflutter/window_manager) per la gestió de les finestres de l’escriptori
+* [Starlight](https://github.com/withastro/starlight) per les eines de creació de la documentació
+* [Phosphor Icons](https://phosphoricons.com/) per les icones
 
-All other licenses can you found in the settings.
+Trobaràs la resta de llicències a Configuració.
 
-## Useful links
+## Enllaços útils
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

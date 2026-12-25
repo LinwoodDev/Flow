@@ -1,6 +1,6 @@
 ---
-title: Introduction
+title: 소개
 sidebar_position: 1
 ---
 
-Coming soon
+출시 예정

@@ -1,23 +1,22 @@
 ---
-title: Construire nocturnă
+title: Versiuni nocturne
 ---
 
 :::warning
 
-Nu utilizaţi versiunea nocturnă a fluxului pentru producţie.
+Nu folosi versiunea nocturnă Flow în producție.
 
 :::
 
-Construcțiile nocturne sunt concepute pentru a vă oferi opțiunea de a testa cea mai recentă versiune și de a obține cele mai noi funcționalități
-și de a da feedback.
+Versiunile nocturne îți permit să testezi cele mai recente modificări și funcții și să ne spui ce părere ai.
 
-## Obțineți versiunile
+## De unde le descarci
 
-Mergeți la paginile de descărcare ale platformei dvs.
-Toate construcțiile nocturne sunt publicate și ca versiune pre-lansată pe github.
+Accesează pagina de descărcare pentru platforma ta.
+Toate versiunile nocturne sunt publicate și pe GitHub ca versiuni preliminare.
 
-## Experiments
+## Experimente
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Funcțiile experimentale nu sunt încă pregătite pentru producție.
+Sunt dezactivate implicit. Activează-le în secțiunea Experimente din Setări.
+Această filă apare doar în versiunea nocturnă.

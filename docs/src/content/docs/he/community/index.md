@@ -1,22 +1,22 @@
 ---
-title: Community
+title: קהילה
 ---
 
-Welcome to the community section.
+ברוכים הבאים לאזור הקהילה.
 
-## Acknowledgements
+## תודות
 
-A special thanks goes to:
+תודה מיוחדת למיזמים הבאים
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) על התשתית לממשק משתמש במגוון פלטפורמות
+* [window_manager](https://github.com/leanflutter/window_manager) על ניהול החלונות בשולחן העבודה
+* [Starlight](https://github.com/withastro/starlight) על תשתית התיעוד
+* [Phosphor Icons](https://phosphoricons.com/) על הסמלים
 
-All other licenses can you found in the settings.
+את שאר הרישיונות אפשר למצוא בהגדרות.
 
-## Useful links
+## קישורים שימושיים
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

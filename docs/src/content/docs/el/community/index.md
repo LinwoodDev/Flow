@@ -2,21 +2,21 @@
 title: Κοινότητα
 ---
 
-Καλώς ήλθατε στο τμήμα της κοινότητας.
+Καλώς ήρθατε στην ενότητα της κοινότητας.
 
 ## Ευχαριστίες
 
-Ιδιαίτερες ευχαριστίες απευθύνεται:
+Ευχαριστούμε ιδιαίτερα τα εξής έργα
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) για το πλαίσιο ανάπτυξης διεπαφών σε πολλές πλατφόρμες
+* [window_manager](https://github.com/leanflutter/window_manager) για τη διαχείριση παραθύρων στον υπολογιστή
+* [Starlight](https://github.com/withastro/starlight) για το πλαίσιο τεκμηρίωσης
+* [Phosphor Icons](https://phosphoricons.com/) για τα εικονίδια
 
-Όλες οι άλλες άδειες χρήσης μπορείτε να βρείτε στις ρυθμίσεις.
+Θα βρείτε τις υπόλοιπες άδειες στις Ρυθμίσεις.
 
 ## Χρήσιμοι σύνδεσμοι
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

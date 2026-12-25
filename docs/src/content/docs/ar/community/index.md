@@ -2,21 +2,21 @@
 title: المجتمع
 ---
 
-مرحبا بكم في قسم المجتمع.
+مرحبًا بك في قسم المجتمع.
 
-## الإشادة
+## شكر وتقدير
 
-ويوجه الشكر الخاص إلى:
+نتوجه بشكر خاص إلى المشاريع التالية
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) لتوفير إطار عمل واجهة المستخدم متعدد المنصات
+* [window_manager](https://github.com/leanflutter/window_manager) لإدارة النوافذ على سطح المكتب
+* [Starlight](https://github.com/withastro/starlight) لتوفير إطار عمل الوثائق
+* [Phosphor Icons](https://phosphoricons.com/) لتوفير الأيقونات
 
-يمكن العثور على جميع التراخيص الأخرى في الإعدادات.
+يمكنك الاطلاع على جميع التراخيص الأخرى في الإعدادات.
 
 ## روابط مفيدة
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

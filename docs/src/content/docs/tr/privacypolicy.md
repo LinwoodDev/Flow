@@ -1,63 +1,62 @@
 ---
-title: Gizlilik Politikası
+title: Gizlilik politikası
 tableOfContents: false
 ---
 
-Bu, uygulamanın gizlilik politikasıdır. Lütfen dikkatlice okuyunuz.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Bu, uygulamanın gizlilik politikasıdır. Lütfen dikkatle okuyun.
+[Web sitesinin gizlilik politikasını okuyun](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor built the Flow app as an Open Source app. Bu HİZMET, CodeDoctor tarafından ücretsiz olarak sağlanmakta ve olduğu gibi kullanılması amaçlanmaktadır.
+CodeDoctor, Flow’u açık kaynaklı bir uygulama olarak geliştirdi. CodeDoctor bu HİZMETİ ücretsiz olarak, olduğu gibi kullanıma sunar.
 
-Bu sayfa, herhangi birisi Hizmetimi kullanmaya karar verirse, Kişisel Bilgilerin toplanması, kullanılması ve ifşa edilmesiyle ilgili politikalarım hakkında ziyaretçileri bilgilendirmek için kullanılmaktadır.
+Bu sayfada ziyaretçilere Hizmetimi kullanan kişilerin kişisel bilgilerini nasıl topladığımı, kullandığımı ve paylaştığımı açıklıyorum.
 
-Hizmetimi kullanmayı seçerseniz, bu politikayla ilgili bilgilerin toplanmasını ve kullanılmasını kabul etmiş olursunuz. Topladığım Kişisel Bilgiler, Hizmet sağlamak ve bu hizmeti geliştirmek için kullanılır. Bilgilerinizi bu Gizlilik Politikasında açıklananlar dışında kullanmayacağım veya kimseyle paylaşmayacağım.
+Hizmetimi kullanmayı seçerseniz bilgilerin bu politika doğrultusunda toplanmasını ve kullanılmasını kabul edersiniz. Topladığım kişisel bilgileri Hizmeti sunmak ve iyileştirmek için kullanırım. Bilgilerinizi bu politikada açıklanan durumlar dışında kullanmam veya kimseyle paylaşmam.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Flow unless otherwise defined in this Privacy Policy.
+Bu Gizlilik Politikası’nda aksi belirtilmedikçe terimler, Flow’da erişilebilen Hüküm ve Koşullarımızdaki anlamları taşır.
 
-**Bilgi Toplama ve Kullanma**
+**Bilgilerin toplanması ve kullanılması**
 
-Daha iyi bir deneyim için Hizmetimizi kullanırken, bize kişisel olarak tanımlanabilir bazı bilgiler vermenizi isteyebilirim. İstediğim bilgiler cihazınızda tutulacak ve hiçbir şekilde tarafımdan toplanmayacaktır.
+Hizmeti daha rahat kullanabilmeniz için kimliğinizi belirleyebilecek bazı bilgiler vermenizi isteyebilirim. İstediğim bilgiler cihazınızda kalır ve tarafımdan hiçbir şekilde toplanmaz.
 
-Uygulama, sizi tanımlamak için kullanılan bilgileri toplayabilen üçüncü taraf hizmetleri kullanır.
+Uygulama, kimliğinizi belirlemek için bilgi toplayabilen üçüncü taraf hizmetlerini kullanır.
 
-Uygulama tarafından kullanılan üçüncü taraf hizmet sağlayıcılarının gizlilik politikası bağlantısı
+Uygulamanın kullandığı üçüncü taraf hizmet sağlayıcıların gizlilik politikalarına bağlantılar
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**Çerezler**
 
-Çerezler, genellikle anonim benzersiz tanımlayıcılar olarak kullanılan az miktarda veri içeren dosyalardır. Bunlar, ziyaret ettiğiniz web sitelerinden tarayıcınıza gönderilir ve cihazınızın dahili hafızasında saklanır.
+Çerezler az miktarda veri içeren ve genellikle anonim, benzersiz tanımlayıcılar olarak kullanılan dosyalardır. Ziyaret ettiğiniz siteler bunları tarayıcınıza gönderir ve dosyalar cihazınızın dahili belleğinde saklanır.
 
-Bu Hizmet, bu "çerezleri" açıkça kullanmaz. Ancak uygulama, bilgi toplamak ve hizmetlerini iyileştirmek için "çerezleri" kullanan üçüncü taraf kodu ve kitaplıklar kullanabilir. Bu tanımlama bilgilerini kabul etme ya da reddetme ve cihazınıza bir tanımlama bilgisinin ne zaman gönderildiğini bilme seçeneğine sahipsiniz. Çerezlerimizi reddetmeyi seçerseniz, bu hizmetin bazı kısımlarını kullanamayabilirsiniz.
+Bu Hizmet çerezleri doğrudan kullanmaz. Ancak uygulama, bilgi toplamak ve hizmetlerini geliştirmek için çerez kullanan üçüncü taraf kod ve kitaplıklarından yararlanabilir. Bu çerezleri kabul veya reddedebilir, cihazınıza ne zaman çerez gönderildiğini öğrenebilirsiniz. Çerezlerimizi reddederseniz Hizmetin bazı bölümlerini kullanamayabilirsiniz.
 
-**Servis Sağlayıcılar**
+**Hizmet sağlayıcılar**
 
-Aşağıdaki nedenlerden dolayı üçüncü taraf şirketleri ve bireyleri görevlendirebilirim:
+Şu amaçlarla üçüncü taraf şirket ve kişilerle çalışabilirim.
 
-- Hizmetimizi kolaylaştırmak için;
-- Hizmeti bizim adımıza sağlaması için;
-- Hizmetle ilgili hizmetleri gerçekleştirmek için; ya da
-- Hizmetimizin nasıl kullanıldığını analiz etmemize yardımcı olmak için.
+* Hizmetin işleyişini kolaylaştırmak,
+* Hizmeti adımıza sunmak,
+* Hizmetle ilgili işler yapmak veya
+* Hizmetin nasıl kullanıldığını incelememize yardımcı olmak.
 
-Bu Hizmetin kullanıcılarını, bahsi geçen üçüncü tarafların Kişisel Bilgilerinize erişimi olduğu konusunda bilgilendirmek istiyorum. Bunun amacı ise kendilerine verilen görevleri bizim adımıza yerine getirmektir. Ancak, bu bilgileri başka bir amaçla açıklamamak veya kullanmamakla yükümlüdürler.
+Bu üçüncü tarafların kişisel bilgilerinize erişebildiğini Hizmet kullanıcılarına bildirmek isterim. Bu erişim, kendilerine verilen görevleri adımıza yerine getirmeleri için gereklidir. Bilgileri başka bir amaçla açıklamamak veya kullanmamakla yükümlüdürler.
 
-**Security**
+**Güvenlik**
 
-Bize Kişisel Bilgilerinizi sağlama konusundaki güveninize değer veriyorum, bu nedenle ticari olarak kabul edilebilir koruma yöntemlerini kullanmaya çalışıyoruz. Ancak, internet üzerinden hiçbir aktarım yönteminin veya elektronik depolama yönteminin %100 güvenli ve güvenilir olmadığını ve mutlak güvenliğini garanti edemediğimi unutmayın.
+Kişisel bilgilerinizi paylaşırken bize duyduğunuz güvene değer veriyorum. Bu nedenle bilgilerinizi ticari olarak kabul gören yöntemlerle korumaya çalışıyoruz. Ancak internet üzerinden veri aktarımı veya elektronik depolama yöntemlerinin hiçbiri tamamen güvenli ve güvenilir değildir. Mutlak güvenlik garantisi veremem.
 
-**Diğer Sitelere Bağlantılar**
+**Diğer sitelere bağlantılar**
 
-Bu Hizmet, diğer sitelere bağlantılar içerebilir. Üçüncü taraf bir bağlantıya tıklarsanız, o siteye yönlendirileceksiniz. Bu harici sitelerin benim tarafımdan işletilmediğini unutmayın. Bu nedenle, bu web sitelerinin Gizlilik Politikasını incelemenizi şiddetle tavsiye ederim. Herhangi bir üçüncü taraf site veya hizmetin içeriği, gizlilik politikaları veya uygulamaları üzerinde hiçbir kontrolüm ve sorumluluğum yoktur.
+Bu Hizmet başka sitelere bağlantılar içerebilir. Üçüncü taraf bağlantısına tıklarsanız ilgili siteye yönlendirilirsiniz. Bu harici siteleri ben işletmiyorum. Bu nedenle sitelerin gizlilik politikalarını incelemenizi önemle öneririm. Üçüncü taraf sitelerin veya hizmetlerin içerikleri, gizlilik politikaları ya da uygulamaları üzerinde denetimim yoktur ve bunlarla ilgili sorumluluk kabul etmem.
 
-**Bu Gizlilik Politikasındaki Değişiklikler**
+**Gizlilik politikasındaki değişiklikler**
 
-Gizlilik Politikamızı zaman zaman güncelleyebilirim. Bu nedenle, herhangi bir değişiklik için bu sayfayı periyodik olarak gözden geçirmeniz önerilir. Bu sayfada yeni Gizlilik Politikasını yayınlayarak değişiklikler hakkında sizi bilgilendireceğim.
+Gizlilik politikamızı zaman zaman güncelleyebilirim. Bu nedenle değişiklikler için bu sayfayı düzenli olarak kontrol etmenizi öneririm. Değişiklikleri yeni gizlilik politikasını bu sayfada yayımlayarak bildireceğim.
 
-Bu politika 2021-02-07 tarihinden itibaren geçerlidir
+Bu politika 7 Şubat 2021 tarihinden itibaren geçerlidir.
 
-**Contact Us**
+**Bize ulaşın**
 
-Gizlilik Politikam hakkında herhangi bir sorunuz veya öneriniz varsa, contact@linwood.dev adresinden benimle iletişime geçmekten çekinmeyin.
+Gizlilik politikamla ilgili soru ve önerileriniz için contact@linwood.dev adresinden bana ulaşabilirsiniz.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Bu politika [privacypolicytemplate.net](https://privacypolicytemplate.net) sitesinde oluşturulmuş ve [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/) ile uyarlanmıştır.

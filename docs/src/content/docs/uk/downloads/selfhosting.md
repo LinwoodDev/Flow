@@ -1,14 +1,14 @@
 ---
-title: Selfhosting
+title: Власний сервер
 ---
 
-![Nightly release version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+![Версія нічної збірки](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
 
-It is very easy to host your own Flow web server.
+Запустити власний вебсервер Flow дуже просто.
 
 ## Простий сервер
 
-Встановити flutter і побудувати програму за допомогою:
+Установіть Flutter і зберіть застосунок такою командою
 
 ```bash
 cd app
@@ -16,9 +16,9 @@ flutter pub get
 flutter build web
 ```
 
-All the files are in the `app/build/web` directory.
+Усі файли містяться в `app/build/web`.
 
-## Докер
+## Docker
 
-Clone the repository and build the `Dockerfile` using: `docker build -t linwood-flow`.
-Start the server using: `docker run -p 8080:8080 -d linwood-flow`.
+Клонуйте репозиторій і зберіть `Dockerfile` за допомогою `docker build -t linwood-flow`.
+Запустіть сервер командою `docker run -p 8080:8080 -d linwood-flow`.

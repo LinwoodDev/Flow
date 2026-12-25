@@ -1,26 +1,26 @@
 ---
-title: Verkko
+title: Verkkoversio
 ---
 
-![Nightly release version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+![Yöversio](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
 
 import { CardGrid } from '@astrojs/starlight/components';
 import DownloadButton from '/src/components/DownloadButton.astro';
 
 :::note
 
-Tämä on progressiivinen web-sovellus. Voit asentaa sen selaimellesi ja käyttää sitä offline-tilassa.
-Kaikki tiedot on tallennettu selaimeesi.
+Tämä on progressiivinen verkkosovellus. Voit asentaa sen selaimella ja käyttää sitä ilman verkkoyhteyttä.
+Kaikki tiedot tallennetaan selaimeesi.
 
 :::
 
 ## Linkit
 
 <CardGrid>
-  <DownloadButton href="https://preview.flow.linwood.dev" title="Preview" />
+  <DownloadButton href="https://preview.flow.linwood.dev" title="Esikatselu" />
 </CardGrid>
 
 ## Versiot
 
-Tärkeimmät ja esikatselu (kehittää) versiot Flow eivät ole samat kuin vakaat ja yölliset versiot.
-Ne eivät liity suoraan vapautukseen. Niitä päivitetään heti, kun uusi toimitus on työnnetty arkistoon.
+Flow’n päähaaran versio (main) ja esikatseluversio (develop) eroavat vakaasta versiosta ja yöversiosta.
+Ne eivät vastaa suoraan mitään tiettyä julkaisua. Ne päivittyvät heti, kun lähdekoodivarastoon lähetetään uusi muutos.

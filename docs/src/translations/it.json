@@ -1,13 +1,15 @@
 {
+  "guides": "Guide",
+  "introduction": "Introduzione",
   "downloads": "Download",
-  "community": "Community",
-  "home": "Home",
-  "branding": "Marchio",
-  "changelog": "Changelog",
-  "contributing": "Contribuire",
+  "community": "Comunità",
+  "home": "Pagina iniziale",
+  "branding": "Identità visiva",
+  "changelog": "Cronologia delle modifiche",
+  "contributing": "Come contribuire",
   "code_of_conduct": "Codice di condotta",
-  "faq": "FAQ",
+  "faq": "Domande frequenti",
   "versions": "Versioni",
-  "nightly": "Notte",
-  "privacy_policy": "Informativa privacy"
+  "privacy_policy": "Informativa sulla privacy",
+  "nightly_builds": "Versioni di sviluppo"
 }

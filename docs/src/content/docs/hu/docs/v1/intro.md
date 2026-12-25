@@ -1,6 +1,6 @@
 ---
-title: Introduction
+title: Bevezetés
 sidebar_position: 1
 ---
 
-Coming soon
+Hamarosan

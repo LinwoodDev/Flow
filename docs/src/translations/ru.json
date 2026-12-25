@@ -1,13 +1,15 @@
 {
+  "guides": "Руководства",
+  "introduction": "Введение",
   "downloads": "Загрузки",
   "community": "Сообщество",
-  "home": "Домашний",
-  "branding": "Branding",
+  "home": "Главная",
+  "branding": "Фирменный стиль",
   "changelog": "Список изменений",
-  "contributing": "Вклад",
+  "contributing": "Как помочь проекту",
   "code_of_conduct": "Кодекс поведения",
-  "faq": "ЧАВО",
+  "faq": "Частые вопросы",
   "versions": "Версии",
-  "nightly": "Ночной",
-  "privacy_policy": "Политика конфиденциальности"
+  "privacy_policy": "Политика конфиденциальности",
+  "nightly_builds": "Ночные сборки"
 }

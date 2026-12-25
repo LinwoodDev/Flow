@@ -1,15 +1,15 @@
 {
-  "dashboard": "Kontrollpanel",
+  "dashboard": "Oversikt",
   "translate": "Oversett",
   "calendar": "Kalender",
   "resources": "Ressurser",
   "users": "Brukere",
   "user": "Bruker",
   "sources": "Kilder",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sourceNameHint": "Valgfritt, f.eks. Jobbkalender",
+  "readOnly": "Skrivebeskyttet",
+  "readOnlySourceDescription": "Du kan se data fra denne kilden, men du kan ikke legge til, redigere eller slette elementer.",
+  "storedItems": "{count, plural, =0{Ingen lagrede elementer} =1{1 lagret element} other{{count} lagrede elementer}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,49 +17,49 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "Bare data på denne enheten telles. Gjentakende kalenderoppføringer telles én gang. Synkroniser tilkoblede kilder for å oppdatere tallene.",
+  "sourceCountsUnavailable": "Antall elementer er ikke tilgjengelig",
+  "calendarEntries": "Kalenderoppføringer",
+  "syncNow": "Synkroniser nå",
+  "sourcesDescription": "Velg hvor dataene dine lagres, og hold tilkoblede kalendere oppdatert.",
+  "connectedSources": "Tilkoblede kilder",
+  "noConnectedSources": "Ingen kilder er tilkoblet ennå",
+  "noConnectedSourcesDescription": "Koble til en kalender for å synkronisere med en annen enhet eller tjeneste. Lokale data er alltid tilgjengelige her.",
+  "localSourceDescription": "Data på denne enheten. Åpne kilden for å eksportere databasen eller se lagringsdetaljer.",
+  "sourceDetails": "Kildedetaljer",
+  "sourceType": "Kildetype",
+  "sourceBehavior": "Slik fungerer kilden",
+  "allDeviceCalendars": "Alle tilgjengelige kalendere på denne enheten",
+  "selectedCalendars": "ID-er for valgte kalendere",
   "settings": "Innstillinger",
   "create": "Opprett",
   "information": "Informasjon",
   "source": "Kilde",
   "license": "Lisens",
-  "thirdPartyLicenses": "Tredje part lisens",
+  "thirdPartyLicenses": "Tredjepartslisenser",
   "documentation": "Dokumentasjon",
-  "privacyPolicy": "Retningslinjer for personvern",
-  "imprint": "Avtrykk",
-  "releaseNotes": "Utgivelsesnotater",
+  "privacyPolicy": "Personvernerklæring",
+  "imprint": "Utgiverinformasjon",
+  "releaseNotes": "Versjonsmerknader",
   "changelog": "Endringslogg",
-  "legal": "Juridisk",
+  "legal": "Juridisk informasjon",
   "personalization": "Personalisering",
-  "design": "Utforming",
+  "design": "Fargevalg",
   "language": "Språk",
   "theme": "Tema",
   "classic": "Klassisk",
-  "systemDefault": "Standard system",
+  "systemDefault": "Systemstandard",
   "light": "Lys",
   "dark": "Mørk",
   "createResource": "Opprett ressurs",
   "cancel": "Avbryt",
   "name": "Navn",
   "description": "Beskrivelse",
-  "start": "Begynn",
+  "start": "Start",
   "next": "Neste",
-  "skip": "Hopp",
+  "skip": "Hopp over",
   "back": "Tilbake",
-  "today": "Idag",
+  "today": "I dag",
   "groups": "Grupper",
   "createGroup": "Opprett gruppe",
   "editGroup": "Rediger gruppe",
@@ -69,12 +69,12 @@
   "month": "Måned",
   "version": "Versjon",
   "intro": "Introduksjon",
-  "caldavDescription": "CalDAV-grensesnittet gir deg tilgang til dine data fra hvilken som helst CalDAV-server. Det har begrenset støtte og bare grunnleggende funksjoner støttes. Du kan bruke den for å synkronisere dataene med andre enheter og tjenester.",
-  "webdavDescription": "WebDAV-grensesnittet gir deg tilgang til data fra en hvilken som helst WebDAV-server. Den filer og kataloger for å lagre data. Du kan bruke den for å synkronisere dataene med andre enheter eller tjenester.",
-  "server": "Tjener",
-  "serverDescription": "Synkroniser dataene dine med en naturlig Linewood Flow server. Dette er anbefalt for brukere som vil selv-arrangere dataene.",
-  "googleDescription": "Synkroniser dataene dine med Google. Dette anbefales for brukere som vil bruke Google-kontoen sin for å få tilgang til dataene. Ikke alle funksjoner er tilgjengelige med dette alternativet.",
-  "microsoftDescription": "Synkroniser data med Microsoft. Dette anbefales for brukere som vil bruke Microsoft-kontoen for å få tilgang til dataene sine. Ikke alle funksjoner er tilgjengelige med dette alternativet.",
+  "caldavDescription": "Synkroniser kalenderne dine med andre enheter og tjenester via en CalDAV-server. Flow støtter de grunnleggende CalDAV-funksjonene.",
+  "webdavDescription": "Synkroniser dataene dine med andre enheter og tjenester via filer og mapper på en WebDAV-server.",
+  "server": "Server",
+  "serverDescription": "Synkroniser dataene dine med din egen Linwood Flow-server.",
+  "googleDescription": "Synkroniser dataene dine med Google-kontoen din. Enkelte funksjoner er ikke tilgjengelige.",
+  "microsoftDescription": "Synkroniser dataene dine med Microsoft-kontoen din. Enkelte funksjoner er ikke tilgjengelige.",
   "addSource": "Legg til kilde",
   "local": "Lokal",
   "close": "Lukk",
@@ -87,23 +87,27 @@
   "editEvent": "Rediger hendelse",
   "end": "Slutt",
   "location": "Sted",
-  "status": "Status:",
+  "status": "Status",
+  "color": "Farge",
+  "defaultColor": "Standardfarge",
+  "colorHex": "Heksadesimal fargekode",
+  "invalidColorHex": "Skriv inn en sekssifret heksadesimal fargekode, f.eks. #4CAF50.",
   "confirmed": "Bekreftet",
   "draft": "Utkast",
-  "cancelled": "Avbrutt",
+  "cancelled": "Avlyst",
   "general": "Generelt",
   "notes": "Notater",
   "createNote": "Opprett notat",
   "editNote": "Rediger notat",
-  "indicatorEmpty": "Ingen produkter funnet",
+  "indicatorEmpty": "Ingen elementer funnet",
   "indicatorEmptyDescription": "Listen er for øyeblikket tom.",
   "indicatorLoading": "Laster",
   "indicatorError": "En feil oppstod",
   "indicatorErrorDescription": "Det oppstod en feil under lasting av data.",
   "tryAgain": "Prøv igjen",
   "refresh": "Oppdater",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "Ikke synkronisert ennå",
+  "lastSuccessfulSync": "Siste vellykkede synkronisering: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "Skriv inn en gyldig HTTP- eller HTTPS-adresse.",
+  "sourceAlreadyExists": "Kilden er allerede tilkoblet.",
+  "connectionFailed": "Tilkoblingen mislyktes: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "Vis passord",
+  "hidePassword": "Skjul passord",
+  "endBeforeStart": "Sluttidspunktet kan ikke være før starttidspunktet.",
+  "repeatUntilBeforeStart": "Serien kan ikke slutte før den første forekomsten.",
+  "saveFailed": "Kunne ikke lagre endringene. Prøv igjen.",
+  "deleteFailed": "Kunne ikke slette elementet. Prøv igjen.",
+  "futureAlarmRequired": "Velg et tidspunkt i fremtiden for alarmen.",
+  "deleteAlarm": "Slett alarmen {name}",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "Vil du slette alarmen {name}?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "Slett kalenderoppføringen {name}",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "Vil du slette kalenderoppføringen {name}?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} på {date} klokken {time} i {location} ({status})",
+  "eventInfo": "{event} {date} kl. {time}, {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -219,18 +223,18 @@
     }
   },
   "noData": "Det er ingen data å vise.",
-  "noEvents": "Det er ingen hendelser å vise.",
+  "noEvents": "Ingen hendelser å vise.",
   "group": "Gruppe",
   "search": "Søk",
   "events": "Hendelser",
   "past": "Tidligere",
   "decentralized": "Desentralisert",
-  "decentralizedDescription": "Det desentraliserte grensesnittet gir deg tilgang til dine data fra en desentralisert server. Du kan bruke den for å synkronisere dataene med andre enheter eller tjenester.",
+  "decentralizedDescription": "Synkroniser data mellom enheter og tjenester via en desentralisert server.",
   "importFile": "Importer fil",
-  "importFileDescription": "Importer en fil fra enheten. Du kan importere en databasefil fra en annen Linwood Flow forekomst eller en vanlig kalenderfil.",
-  "icalDescription": "iCal grensesnittet gir deg tilgang til dine data fra hvilken som helst iCal server. Den kan bare lese data og støtter ikke skriving. Du kan bruke dem til å synkronisere dataene med andre enheter eller tjenester som ikke støtter CalDAV.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
+  "importFileDescription": "Importer en Flow-database eller kalenderfil fra enheten.",
+  "icalDescription": "Abonner på en skrivebeskyttet iCal-kalender fra en tjeneste uten CalDAV-støtte.",
+  "deviceCalendar": "Enhetskalender",
+  "deviceCalendarDescription": "Vis og administrer hendelser i kalenderne på denne enheten.",
   "resource": "Ressurs",
   "editResource": "Rediger ressurs",
   "deleteResource": "Slett ressurs {name}",
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Ventende",
+  "pending": "Uten tidspunkt",
   "removeEvent": "Fjern hendelse",
   "event": "Hendelse",
-  "nativeTitleBar": "Native tittellinjen",
+  "nativeTitleBar": "Systemets tittellinje",
   "blocked": "Blokkert",
-  "countEvents": "{count, plural, =0 {Ingen hendelser} one {1 hendelse} other {{count} eventer}}",
+  "countEvents": "{count, plural, =0{Ingen hendelser} =1{1 hendelse} other{{count} hendelser}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,23 +294,23 @@
     }
   },
   "import": "Importer",
-  "confirmImport": "Er du sikker på at du vil importere den?",
+  "confirmImport": "Vil du importere filen?",
   "welcome": "Velkommen",
   "url": "Nettadresse",
   "username": "Brukernavn",
   "password": "Passord",
-  "connect": "Nettverk",
+  "connect": "Koble til",
   "data": "Data",
   "syncing": "Synkroniserer",
   "synced": "Synkronisert",
   "error": "Feil",
   "always": "Alltid",
-  "noMobile": "Ingen mobil",
+  "noMobile": "Unntatt på mobildata",
   "manual": "Manuell",
-  "syncMode": "Synk modus",
-  "todo": "Todo",
+  "syncMode": "Synkroniseringsmodus",
+  "todo": "Oppgave",
   "appointment": "Avtale",
-  "moment": "Moment",
+  "moment": "Tidspunkt",
   "time": "Tid",
   "deleteEvent": "Slett hendelsen {name}",
   "@deleteEvent": {
@@ -326,25 +330,25 @@
       }
     }
   },
-  "createAppointment": "Opprett aktivitet",
-  "editAppointment": "Rediger aktivitet",
-  "createMoment": "Opprett øyeblikk",
-  "editMoment": "Rediger øyeblikk",
-  "convertToNote": "Konverter til notat",
-  "convertToTodo": "Konverter til todo",
+  "createAppointment": "Opprett avtale",
+  "editAppointment": "Rediger avtale",
+  "createMoment": "Opprett tidspunkt",
+  "editMoment": "Rediger tidspunkt",
+  "convertToNote": "Gjør om til notat",
+  "convertToTodo": "Gjør om til oppgave",
   "open": "Åpne",
   "limited": "Begrenset",
   "notSet": "Ikke angitt",
-  "createPending": "Opprett ventende",
-  "editPending": "Rediger ventende",
+  "createPending": "Opprett oppføring uten tidspunkt",
+  "editPending": "Rediger oppføring uten tidspunkt",
   "convertTo": "Konverter til",
   "comingSoon": "Kommer snart",
   "notSupported": "Støttes ikke",
-  "databaseVersion": "Database versjon",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
+  "databaseVersion": "Databaseversjon",
+  "minimize": "Minimer",
+  "maximize": "Maksimer",
   "restore": "Gjenopprett",
-  "markdownIsSupported": "Markdown støttes ikke",
+  "markdownIsSupported": "Markdown støttes",
   "createLabel": "Opprett etikett",
   "editLabel": "Rediger etikett",
   "deleteLabel": "Slett etikett {name}",
@@ -358,7 +362,7 @@
   },
   "deleteLabelDescription": "Er du sikker på at du vil slette etiketten {name}?",
   "label": "Etikett",
-  "startOfWeek": "Start på uken",
+  "startOfWeek": "Første ukedag",
   "headlineNumber": "Overskrift {number}",
   "@headlineNumber": {
     "placeholders": {
@@ -368,35 +372,35 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
+  "bold": "Fet",
+  "italic": "Kursiv",
   "strikethrough": "Gjennomstreking",
   "code": "Kode",
   "link": "Lenke",
-  "codeBlock": "Kode blokk",
+  "codeBlock": "Kodeblokk",
   "quote": "Sitat",
   "numberedList": "Nummerert liste",
-  "density": "Tetthet",
+  "density": "Visningstetthet",
   "compact": "Kompakt",
-  "comfortable": "Komfortabel",
+  "comfortable": "Luftig",
   "standard": "Vanlig",
   "highContrast": "Høy kontrast",
   "labels": "Etiketter",
-  "systemLocale": "System nasjonale innstillinger",
+  "systemLocale": "Systemspråk",
   "notebooks": "Notatbøker",
   "createNotebook": "Opprett notatbok",
   "editNotebook": "Rediger notatbok",
   "update": "Oppdater",
   "currentVersion": "Gjeldende versjon",
   "checkForUpdates": "Se etter oppdateringer",
-  "checkForUpdatesWarning": "Utføre en sjekk for oppdateringer vil koble til Flow nettsiden for å få informasjonen.",
+  "checkForUpdatesWarning": "Flow kobler til nettstedet sitt for å se etter oppdateringer.",
   "usingLatestStable": "Du bruker den nyeste stabile versjonen",
-  "usingLatestNightly": "Du bruker den siste nattlige versjonen",
+  "usingLatestNightly": "Du bruker den nyeste Nightly-versjonen",
   "updateNow": "Oppdater nå",
   "stable": "Stabil",
-  "nightly": "Nattlig",
+  "nightly": "Nightly",
   "updateAvailable": "Oppdatering tilgjengelig",
-  "countItems": "{count, plural, =0 {No items} one {1 item} other {{count} items}}",
+  "countItems": "{count, plural, =0{Ingen elementer} =1{1 element} other{{count} elementer}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -405,15 +409,43 @@
       }
     }
   },
-  "systemTheme": "System tema",
+  "systemTheme": "Systemstandard",
   "desktop": "Skrivebord",
   "restoreSettingsFromFile": "Gjenopprett innstillinger fra fil",
   "exportSettingsToFile": "Eksporter innstillinger til fil",
+  "reminders": "Påminnelser",
+  "defaultReminders": "Standardpåminnelser for nye kalenderoppføringer",
+  "atStart": "Ved start",
+  "minutesBefore": "{count, plural, =1{1 minutt før} other{{count} minutter før}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{1 time før} other{{count} timer før}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{1 dag før} other{{count} dager før}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "Kunne ikke oppdatere kalendervarsler. Sjekk tillatelsene for varsler og alarmer.",
   "alarm": "Alarm",
   "enabled": "Aktivert",
   "countdown": "Nedtelling",
-  "unlink": "Frakoble",
-  "removeSource": "Remove source {name}",
+  "unlink": "Fjern tilknytning",
+  "removeSource": "Fjern kilden {name}",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Vil du fjerne {name} fra Flow? Kontoinnstillingene og lagret påloggingsinformasjon for kilden slettes.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "Det finnes ingen alarmer som skal vises.",
+  "noAlarms": "Ingen alarmer å vise.",
   "allDay": "Hele dagen",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeat": "Gjenta",
+  "repeatFrequency": "Hyppighet",
+  "repeatInterval": "Intervall",
+  "repeatIntervalHelper": "Angi antall dager, uker, måneder eller år mellom gjentakelsene.",
+  "repeatDaily": "Daglig",
+  "repeatWeekly": "Ukentlig",
+  "repeatMonthly": "Månedlig",
+  "repeatYearly": "Årlig",
+  "repeatWeekdays": "Ukedager",
+  "repeatMonthDays": "Dager i måneden",
+  "repeatOccurrences": "Antall forekomster (valgfritt)",
+  "repeatOccurrencesHelper": "La feltet stå tomt for ubegrenset antall.",
+  "repeatUntil": "Til (valgfritt)"
 }

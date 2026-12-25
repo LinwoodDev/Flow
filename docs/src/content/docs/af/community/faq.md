@@ -1,26 +1,26 @@
 ---
-title: Frequently Asked Questions
+title: Gereelde vrae
 ---
 
-Here are some frequently asked questions.
+Hier is antwoorde op ’n paar gereelde vrae.
 
 ## Web
 
-### How do I install the web version?
+### Hoe installeer ek die webweergawe?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+Klik op die installeerknoppie in die titelbalk om die webweergawe te installeer.
+Daarna kan jy die toepassing vanlyn gebruik.
 
-### Flow does not load on Brave
+### Flow laai nie in Brave nie
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+As die beskerming teen blaaiervingerafdrukke in Brave Shields op “Aggressive” gestel is, kies “Standard” of skakel net “Block Fingerprinting” aan.
+Klik op die skildikoon in die adresbalk om die instelling te verander.
+Probeer om jou blaaier na die nuutste weergawe op te dateer.
 
-## Mobiel
+## Mobiele toestelle
 
-### iOS support
+### Ondersteuning vir iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+’n Voorskouweergawe van Flow is vir iOS beskikbaar. [Laai dit hier af](https://flow.linwood.dev/downloads/ios). [Hoekom is dit nie in die App Store nie?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

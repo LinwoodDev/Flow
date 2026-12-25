@@ -1,13 +1,15 @@
 {
+  "guides": "Guías",
+  "introduction": "Introducción",
   "downloads": "Descargas",
   "community": "Comunidad",
   "home": "Inicio",
-  "branding": "Marca",
-  "changelog": "Cambios",
-  "contributing": "Contribuyendo",
+  "branding": "Identidad visual",
+  "changelog": "Historial de cambios",
+  "contributing": "Cómo contribuir",
   "code_of_conduct": "Código de conducta",
-  "faq": "FAQ",
+  "faq": "Preguntas frecuentes",
   "versions": "Versiones",
-  "nightly": "Noche",
-  "privacy_policy": "Política de privacidad"
+  "privacy_policy": "Política de privacidad",
+  "nightly_builds": "Versiones de desarrollo"
 }

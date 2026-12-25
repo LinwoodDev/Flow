@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Błędy
 ---
 
-| Kod błędu | Kod statusu HTTP | Opis                     |
-| --------- | ---------------- | ------------------------ |
-| `0`       | `404`            | Strona nie znaleziona    |
-| `1`       | `404`            | Nieprawidłowa wersja api |
-| `2`       | `403`            | Zabronione               |
-| `3`       | `400`            | Złe żądanie              |
+| Kod błędu | Kod stanu HTTP | Opis         |
+| ---------- | ---------------- | ------------------- |
+| `0`        | `404`            | Nie znaleziono strony      |
+| `1`        | `404`            | Nieprawidłowa wersja API |
+| `2`        | `403`            | Brak dostępu           |
+| `3`        | `400`            | Nieprawidłowe żądanie         |

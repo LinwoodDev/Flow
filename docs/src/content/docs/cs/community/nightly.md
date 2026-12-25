@@ -4,20 +4,19 @@ title: Noční sestavení
 
 :::warning
 
-Nepoužívejte noční verzi toku pro produkci.
+Noční verzi Flow nepoužívejte v produkčním prostředí.
 
 :::
 
-Noční sestavení jsou navržena tak, aby vám dala možnost otestovat nejnovější verzi a získat nejnovější funkce
-a poskytnout zpětnou vazbu.
+Noční sestavení umožňují vyzkoušet nejnovější verzi a funkce a podělit se o zkušenosti.
 
-## Získat sestavení
+## Kde sestavení získat
 
-Přejděte na stránky pro stahování vaší platformy.
-Všechny noční sestavení jsou také publikovány jako předběžný vydání na githubu.
+Přejděte na stránku ke stažení pro svou platformu.
+Všechna noční sestavení vycházejí také na GitHubu jako předběžné verze.
 
-## Experiments
+## Experimenty
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Experimentální funkce ještě nejsou připravené pro běžné používání.
+Ve výchozím nastavení jsou vypnuté. Zapnete je v nastavení v části Experimenty.
+Tato karta je viditelná jen v noční verzi.

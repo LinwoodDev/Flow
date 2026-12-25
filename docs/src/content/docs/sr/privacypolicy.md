@@ -1,71 +1,62 @@
 ---
-title: Privacy Policy
+title: Politika privatnosti
 tableOfContents: false
 ---
 
-This is the privacy policy of the app. Please read it carefully.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Ovo je politika privatnosti aplikacije. Pažljivo je pročitajte.
+[Pročitajte politiku privatnosti sajta](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor built the Flow app as an Open Source app. This SERVICE is provided by CodeDoctor at no cost and is intended for use as is.
+CodeDoctor je napravio Flow kao aplikaciju otvorenog koda. CodeDoctor pruža ovu USLUGU besplatno za korišćenje u postojećem stanju.
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Na ovoj stranici posetiocima objašnjavam kako prikupljam, koristim i otkrivam lične podatke onih koji koriste moju uslugu.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the
-Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+Korišćenjem usluge pristajete na prikupljanje i korišćenje informacija u skladu sa ovom politikom. Prikupljene lične podatke koristim za pružanje i unapređivanje usluge. Vaše podatke neću koristiti niti deliti sa drugima osim u slučajevima opisanim u ovoj politici.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Flow unless otherwise defined in this Privacy Policy.
+Ako ova politika privatnosti ne određuje drugačije, pojmovi imaju isto značenje kao u našim uslovima korišćenja dostupnim u aplikaciji Flow.
 
-**Information Collection and Use**
+**Prikupljanje i korišćenje informacija**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and
-is not collected by me in any way.
+Da bih vam olakšao korišćenje usluge, mogu zatražiti određene podatke na osnovu kojih se može utvrditi vaš identitet. Traženi podaci ostaju na vašem uređaju i ne prikupljam ih ni na koji način.
 
-The app does use third party services that may collect information used to identify you.
+Aplikacija koristi usluge trećih strana koje mogu prikupljati podatke za utvrđivanje vašeg identiteta.
 
-Link to privacy policy of third party service providers used by the app
+Veze ka politikama privatnosti spoljnih pružalaca usluga koje aplikacija koristi
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**Kolačići**
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's
-internal memory.
+Kolačići su datoteke sa malom količinom podataka koje obično služe kao anonimni jedinstveni identifikatori. Sajtovi koje posećujete šalju ih pregledaču, a čuvaju se u unutrašnjoj memoriji uređaja.
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option
-to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+Ova usluga ne koristi kolačiće direktno. Aplikacija ipak može koristiti kôd i biblioteke trećih strana koje pomoću kolačića prikupljaju informacije i unapređuju svoje usluge. Možete prihvatiti ili odbiti te kolačiće i saznati kada se šalju na vaš uređaj. Ako odbijete naše kolačiće, neki delovi usluge možda vam neće biti dostupni.
 
-**Service Providers**
+**Pružaoci usluga**
 
-I may employ third-party companies and individuals due to the following reasons:
+Mogu angažovati druge kompanije i pojedince iz sledećih razloga.
 
-- To facilitate our Service;
-- To provide the Service on our behalf;
-- To perform Service-related services; or
-- To assist us in analyzing how our Service is used.
+* Da olakšaju rad usluge,
+* da pružaju uslugu u naše ime,
+* da obavljaju povezane poslove ili
+* da nam pomognu da analiziramo korišćenje usluge.
 
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated
-not to disclose or use the information for any other purpose.
+Obaveštavam korisnike usluge da te treće strane imaju pristup vašim ličnim podacima. Pristup im je potreban za obavljanje poverenih zadataka u naše ime. Obavezni su da podatke ne otkrivaju niti koriste u druge svrhe.
 
-**Security**
+**Bezbednost**
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet,
-or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+Cenim poverenje koje nam ukazujete davanjem ličnih podataka, pa nastojimo da ih zaštitimo sredstvima prihvaćenim u poslovnoj praksi. Nijedan način prenosa preko interneta ili elektronskog čuvanja nije potpuno bezbedan i pouzdan, pa ne mogu garantovati apsolutnu bezbednost.
 
-**Links to Other Sites**
+**Veze ka drugim sajtovima**
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly
-advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+Usluga može sadržati veze ka drugim sajtovima. Klikom na spoljnu vezu preći ćete na odgovarajući sajt. Tim sajtovima ne upravljam ja. Zato vam preporučujem da pažljivo pročitate njihove politike privatnosti. Nemam kontrolu nad sadržajem, politikama privatnosti niti praksama sajtova i usluga trećih strana i ne preuzimam odgovornost za njih.
 
-**Changes to This Privacy Policy**
+**Izmene politike privatnosti**
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this
-page.
+Povremeno mogu ažurirati našu politiku privatnosti. Zato preporučujem da redovno proveravate ima li izmena na ovoj stranici. O izmenama ću vas obavestiti objavljivanjem nove politike privatnosti na ovoj stranici.
 
-This policy is effective as of 2021-02-07
+Ova politika važi od 7. februara 2021.
 
-**Contact Us**
+**Kontaktirajte nas**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at contact@linwood.dev.
+Ako imate pitanja ili predloge o mojoj politici privatnosti, pišite mi na contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Ova politika je napravljena na sajtu [privacypolicytemplate.net](https://privacypolicytemplate.net) i prilagođena pomoću alata [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

@@ -1,26 +1,26 @@
 ---
-title: Συχνές Ερωτήσεις
+title: Συχνές ερωτήσεις
 ---
 
-Ακολουθούν μερικές συχνές ερωτήσεις.
+Εδώ θα βρείτε απαντήσεις σε συχνές ερωτήσεις.
 
 ## Ιστός
 
-### Πώς μπορώ να εγκαταστήσω την έκδοση web?
+### Πώς εγκαθιστώ τη διαδικτυακή έκδοση;
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+Πατήστε το κουμπί εγκατάστασης στη γραμμή τίτλου.
+Μετά την εγκατάσταση μπορείτε να χρησιμοποιείτε την εφαρμογή και εκτός σύνδεσης.
 
-### Flow does not load on Brave
+### Το Flow δεν φορτώνει στο Brave
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Αν έχετε επιλέξει επιθετική φραγή ψηφιακών αποτυπωμάτων στις ασπίδες του Brave, επιλέξτε την τυπική λειτουργία ή απλώς ενεργοποιήστε τη φραγή αποτυπωμάτων.
+Για να αλλάξετε τη ρύθμιση, πατήστε το εικονίδιο της ασπίδας στη γραμμή διευθύνσεων.
+Δοκιμάστε να ενημερώσετε το πρόγραμμα περιήγησης στην τελευταία έκδοση.
 
-## Κινητό
+## Κινητές συσκευές
 
-### iOS support
+### Υποστήριξη iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Το Flow διατίθεται σε δοκιμαστική έκδοση για iOS. [Κατεβάστε το εδώ](https://flow.linwood.dev/downloads/ios). [Γιατί δεν υπάρχει στο App Store;](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

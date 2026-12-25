@@ -1,5 +1,5 @@
 ---
-title: Indledning
+title: Introduktion
 sidebar_position: 1
 ---
 

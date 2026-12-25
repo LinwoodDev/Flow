@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+خطط للأحداث وأدر المهام ودوّن الملاحظات في تقويم واحد

@@ -1,13 +1,15 @@
 {
-  "downloads": "Downloads",
-  "community": "Community",
+  "guides": "Útmutatók",
+  "introduction": "Bevezetés",
+  "downloads": "Letöltések",
+  "community": "Közösség",
   "home": "Kezdőlap",
-  "branding": "Branding",
+  "branding": "Arculat",
   "changelog": "Változások listája",
-  "contributing": "Contributing",
-  "code_of_conduct": "Code of conduct",
-  "faq": "FAQ",
-  "versions": "Versions",
-  "nightly": "Éjszakai",
-  "privacy_policy": "Adatvédelmi nyilatkozat"
+  "contributing": "Közreműködés",
+  "code_of_conduct": "Magatartási kódex",
+  "faq": "Gyakori kérdések",
+  "versions": "Verziók",
+  "privacy_policy": "Adatvédelmi tájékoztató",
+  "nightly_builds": "Éjszakai kiadások"
 }

@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Etkinliklerinizi planlayın, görevlerinizi yönetin ve tek bir takvimde not alın

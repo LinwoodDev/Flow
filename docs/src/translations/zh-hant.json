@@ -1,13 +1,15 @@
 {
+  "guides": "指南",
+  "introduction": "簡介",
   "downloads": "下載",
-  "community": "Community",
+  "community": "社群",
   "home": "首頁",
-  "branding": "Branding",
+  "branding": "品牌指南",
   "changelog": "更新紀錄",
-  "contributing": "Contributing",
-  "code_of_conduct": "Code of conduct",
-  "faq": "FAQ",
-  "versions": "Versions",
-  "nightly": "預覽版",
-  "privacy_policy": "隱私政策"
+  "contributing": "參與貢獻",
+  "code_of_conduct": "行為準則",
+  "faq": "常見問題",
+  "versions": "版本",
+  "privacy_policy": "隱私權政策",
+  "nightly_builds": "每夜建置版"
 }

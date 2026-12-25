@@ -1,26 +1,26 @@
 ---
-title: Frequently Asked Questions
+title: Česta pitanja
 ---
 
-Here are some frequently asked questions.
+Ovde ćete naći odgovore na česta pitanja.
 
-## Web
+## Veb
 
-### How do I install the web version?
+### Kako da instaliram veb verziju?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+Kliknite na dugme za instalaciju na naslovnoj traci.
+Zatim aplikaciju možete da koristite bez interneta.
 
-### Flow does not load on Brave
+### Flow se ne učitava u pregledaču Brave
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Ako je u zaštiti pregledača Brave blokiranje digitalnih otisaka podešeno na agresivno, izaberite standardni režim ili samo uključite blokiranje digitalnih otisaka.
+Kliknite na ikonu štita u adresnoj traci da biste promenili podešavanje.
+Pokušajte da ažurirate pregledač na najnoviju verziju.
 
-## Mobilni
+## Mobilni uređaji
 
-### iOS support
+### Podrška za iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Flow je za iOS dostupan u probnoj verziji. [Preuzmite je ovde](https://flow.linwood.dev/downloads/ios). [Zašto ga nema u prodavnici App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

@@ -1,6 +1,6 @@
 ---
-title: 一. 导言
+title: 简介
 sidebar_position: 1
 ---
 
-即将开始
+即将推出

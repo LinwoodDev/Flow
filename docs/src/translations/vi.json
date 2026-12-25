@@ -1,13 +1,15 @@
 {
-  "downloads": "Downloads",
-  "community": "Community",
+  "guides": "Hướng dẫn",
+  "introduction": "Giới thiệu",
+  "downloads": "Tải xuống",
+  "community": "Cộng đồng",
   "home": "Trang chủ",
-  "branding": "Branding",
+  "branding": "Bộ nhận diện thương hiệu",
   "changelog": "Nhật ký thay đổi",
-  "contributing": "Contributing",
-  "code_of_conduct": "Code of conduct",
+  "contributing": "Đóng góp",
+  "code_of_conduct": "Quy tắc ứng xử",
   "faq": "Câu hỏi thường gặp",
-  "versions": "Versions",
-  "nightly": "Nightly",
-  "privacy_policy": "Chính sách bảo mật"
+  "versions": "Phiên bản",
+  "privacy_policy": "Chính sách quyền riêng tư",
+  "nightly_builds": "Bản thử nghiệm hằng đêm"
 }

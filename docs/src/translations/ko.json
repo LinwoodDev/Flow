@@ -1,13 +1,15 @@
 {
-  "downloads": "Downloads",
-  "community": "Community",
+  "guides": "가이드",
+  "introduction": "소개",
+  "downloads": "다운로드",
+  "community": "커뮤니티",
   "home": "홈",
-  "branding": "Branding",
-  "changelog": "변경 로그",
-  "contributing": "Contributing",
-  "code_of_conduct": "Code of conduct",
-  "faq": "FAQ",
-  "versions": "Versions",
-  "nightly": "나이틀리",
-  "privacy_policy": "개인정보처리방침"
+  "branding": "브랜드 가이드",
+  "changelog": "변경 내역",
+  "contributing": "기여하기",
+  "code_of_conduct": "행동 강령",
+  "faq": "자주 묻는 질문",
+  "versions": "버전",
+  "privacy_policy": "개인정보 처리방침",
+  "nightly_builds": "나이틀리 빌드"
 }

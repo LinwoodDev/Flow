@@ -1,14 +1,14 @@
 ---
-title: Selfhosting
+title: الاستضافة الذاتية
 ---
 
-![Nightly release version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+![الإصدار الليلي](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
 
-It is very easy to host your own Flow web server.
+يمكنك بسهولة استضافة خادم ويب خاص بك لتشغيل Flow.
 
 ## خادم بسيط
 
-قم بتثبيت طلاقة وبناء التطبيق باستخدام:
+ثبّت Flutter ثم استخدم الأمر التالي لبناء التطبيق.
 
 ```bash
 cd app
@@ -16,9 +16,9 @@ flutter pub get
 flutter build web
 ```
 
-All the files are in the `app/build/web` directory.
+تجد كل الملفات في `app/build/web`.
 
-## دوكر
+## Docker
 
-Clone the repository and build the `Dockerfile` using: `docker build -t linwood-flow`.
-Start the server using: `docker run -p 8080:8080 -d linwood-flow`.
+استنسخ المستودع ثم ابنِ `Dockerfile` باستخدام `docker build -t linwood-flow`.
+شغّل الخادم باستخدام `docker run -p 8080:8080 -d linwood-flow`.

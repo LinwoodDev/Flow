@@ -1,6 +1,6 @@
 ---
-title: Introduction
+title: Giới thiệu
 sidebar_position: 1
 ---
 
-Coming soon
+Sắp ra mắt

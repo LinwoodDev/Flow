@@ -1,15 +1,15 @@
 {
-  "dashboard": "Dashboard",
-  "translate": "תרגם",
-  "calendar": "Calendar",
-  "resources": "Resources",
+  "dashboard": "לוח בקרה",
+  "translate": "תרגום",
+  "calendar": "לוח שנה",
+  "resources": "משאבים",
   "users": "משתמשים",
-  "user": "User",
-  "sources": "Sources",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "user": "משתמש",
+  "sources": "מקורות נתונים",
+  "sourceNameHint": "לא חובה, למשל לוח שנה לעבודה",
+  "readOnly": "לקריאה בלבד",
+  "readOnlySourceDescription": "מקור זה מיועד לקריאה בלבד. אפשר לצפות בנתונים, אך אי אפשר להוסיף, לערוך או למחוק פריטים.",
+  "storedItems": "{count, plural, =0{אין פריטים שמורים} =1{פריט שמור אחד} two{שני פריטים שמורים} other{{count} פריטים שמורים}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,93 +17,97 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "הספירה כוללת את הנתונים השמורים במכשיר הזה. רשומות חוזרות בלוח השנה נספרות פעם אחת בלבד. כדי לעדכן את המקורות המחוברים יש לבצע סנכרון.",
+  "sourceCountsUnavailable": "מספר הפריטים אינו זמין",
+  "calendarEntries": "רשומות בלוח השנה",
+  "syncNow": "סנכרון עכשיו",
+  "sourcesDescription": "כאן אפשר לבחור היכן לשמור את הנתונים ולדאוג שלוחות השנה המחוברים יישארו מעודכנים.",
+  "connectedSources": "מקורות מחוברים",
+  "noConnectedSources": "עדיין אין מקורות מחוברים",
+  "noConnectedSourcesDescription": "אפשר לחבר לוח שנה כדי לסנכרן אותו עם מכשיר או שירות אחר. הנתונים המקומיים תמיד זמינים כאן.",
+  "localSourceDescription": "נתונים השמורים במכשיר הזה. אפשר לפתוח את המקור כדי לייצא את מסד הנתונים או לצפות בפרטי האחסון.",
+  "sourceDetails": "פרטי המקור",
+  "sourceType": "סוג המקור",
+  "sourceBehavior": "איך המקור הזה פועל",
+  "allDeviceCalendars": "כל לוחות השנה הנגישים במכשיר הזה",
+  "selectedCalendars": "מזהי לוחות השנה שנבחרו",
   "settings": "הגדרות",
-  "create": "Create",
+  "create": "יצירה",
   "information": "מידע",
-  "source": "מקור",
+  "source": "מקור נתונים",
   "license": "רישיון",
-  "thirdPartyLicenses": "Third Party Licenses",
+  "thirdPartyLicenses": "רישיונות צד שלישי",
   "documentation": "תיעוד",
-  "privacyPolicy": "Privacy Policy",
-  "imprint": "אודות",
-  "releaseNotes": "Release Notes",
+  "privacyPolicy": "מדיניות פרטיות",
+  "imprint": "פרטי המפעיל",
+  "releaseNotes": "הערות גרסה",
   "changelog": "יומן שינויים",
-  "legal": "Legal",
+  "legal": "מידע משפטי",
   "personalization": "התאמה אישית",
   "design": "עיצוב",
-  "language": "Language",
+  "language": "שפה",
   "theme": "ערכת נושא",
-  "classic": "Classic",
-  "systemDefault": "System Default",
+  "classic": "קלאסי",
+  "systemDefault": "ברירת המחדל של המערכת",
   "light": "בהיר",
   "dark": "כהה",
-  "createResource": "Create resource",
-  "cancel": "Cancel",
-  "name": "Name",
+  "createResource": "יצירת משאב",
+  "cancel": "ביטול",
+  "name": "שם",
   "description": "תיאור",
-  "start": "התחל",
-  "next": "Next",
-  "skip": "Skip",
-  "back": "חזור",
-  "today": "Today",
-  "groups": "Groups",
-  "createGroup": "Create group",
-  "editGroup": "Edit group",
-  "list": "List",
-  "day": "Day",
-  "week": "Week",
-  "month": "Month",
+  "start": "התחלה",
+  "next": "הבא",
+  "skip": "דילוג",
+  "back": "חזרה",
+  "today": "היום",
+  "groups": "קבוצות",
+  "createGroup": "יצירת קבוצה",
+  "editGroup": "עריכת קבוצה",
+  "list": "רשימה",
+  "day": "יום",
+  "week": "שבוע",
+  "month": "חודש",
   "version": "גרסה",
-  "intro": "Intro",
-  "caldavDescription": "The CalDAV interface allows you to access your data from any CalDAV server. It has limited support and only basic functions are supported. You can use it to synchronize your data with other devices or services.",
-  "webdavDescription": "The WebDAV interface allows you to access your data from any WebDAV server. It files and directories to store data. You can use it to synchronize your data with other devices or services.",
+  "intro": "מבוא",
+  "caldavDescription": "גישה לנתונים בשרת CalDAV וסנכרון שלהם עם מכשירים או שירותים אחרים. יש תמיכה בפעולות בסיסיות בלבד.",
+  "webdavDescription": "אחסון נתונים בקבצים ובתיקיות בשרת WebDAV וסנכרון שלהם עם מכשירים או שירותים אחרים.",
   "server": "שרת",
-  "serverDescription": "Sync your data with a native Linwood Flow server. This is recommended for users that want to self-host their data.",
-  "googleDescription": "Sync your data with Google. This is recommended for users that want to use their Google account to access their data. Not all features are available with this option.",
-  "microsoftDescription": "Sync your data with Microsoft. This is recommended for users that want to use their Microsoft account to access their data. Not all features are available with this option.",
-  "addSource": "Add source",
+  "serverDescription": "סנכרון נתונים עם שרת Linwood Flow. מומלץ למי שרוצה לאחסן את הנתונים בשרת משלו.",
+  "googleDescription": "גישה לנתונים דרך חשבון Google וסנכרון עם Google. חלק מהתכונות אינן זמינות.",
+  "microsoftDescription": "גישה לנתונים דרך חשבון Microsoft וסנכרון עם Microsoft. חלק מהתכונות אינן זמינות.",
+  "addSource": "הוספת מקור נתונים",
   "local": "מקומי",
-  "close": "Close",
-  "unknown": "Unknown",
-  "loading": "Loading",
+  "close": "סגירה",
+  "unknown": "לא ידוע",
+  "loading": "בטעינה",
   "export": "ייצוא",
-  "createEvent": "Create event",
+  "createEvent": "יצירת אירוע",
   "save": "שמירה",
-  "allSources": "All sources",
-  "editEvent": "Edit event",
-  "end": "End",
+  "allSources": "כל מקורות הנתונים",
+  "editEvent": "עריכת אירוע",
+  "end": "סיום",
   "location": "מיקום",
-  "status": "Status",
-  "confirmed": "Confirmed",
-  "draft": "Draft",
-  "cancelled": "Cancelled",
+  "status": "מצב",
+  "color": "צבע",
+  "defaultColor": "צבע ברירת המחדל",
+  "colorHex": "קוד צבע הקסדצימלי",
+  "invalidColorHex": "יש להזין קוד צבע הקסדצימלי בן שש ספרות, למשל ‎#4CAF50‎.",
+  "confirmed": "אושר",
+  "draft": "טיוטה",
+  "cancelled": "בוטל",
   "general": "כללי",
-  "notes": "Notes",
-  "createNote": "Create note",
-  "editNote": "Edit note",
-  "indicatorEmpty": "No items found",
-  "indicatorEmptyDescription": "The list is currently empty.",
-  "indicatorLoading": "Loading",
-  "indicatorError": "An error occurred",
-  "indicatorErrorDescription": "An error occurred while loading the data.",
-  "tryAgain": "Try again",
-  "refresh": "רענן",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "notes": "פתקים",
+  "createNote": "יצירת פתק",
+  "editNote": "עריכת פתק",
+  "indicatorEmpty": "לא נמצאו פריטים",
+  "indicatorEmptyDescription": "הרשימה ריקה כרגע.",
+  "indicatorLoading": "בטעינה",
+  "indicatorError": "אירעה שגיאה",
+  "indicatorErrorDescription": "אירעה שגיאה בטעינת הנתונים.",
+  "tryAgain": "ניסיון חוזר",
+  "refresh": "רענון",
+  "neverSynced": "טרם בוצע סנכרון",
+  "lastSuccessfulSync": "הסנכרון האחרון שהושלם בהצלחה: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "יש להזין כתובת HTTP או HTTPS תקינה",
+  "sourceAlreadyExists": "מקור זה כבר מחובר.",
+  "connectionFailed": "החיבור נכשל: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "הצגת הסיסמה",
+  "hidePassword": "הסתרת הסיסמה",
+  "endBeforeStart": "זמן הסיום לא יכול להיות מוקדם מזמן ההתחלה.",
+  "repeatUntilBeforeStart": "לא ניתן לסיים את החזרה לפני המופע הראשון.",
+  "saveFailed": "לא ניתן לשמור את השינויים. אפשר לנסות שוב.",
+  "deleteFailed": "לא ניתן למחוק את הפריט. אפשר לנסות שוב.",
+  "futureAlarmRequired": "כדי להפעיל שעון מעורר יש לבחור שעה בעתיד.",
+  "deleteAlarm": "מחיקת השעון המעורר ״{name}״",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "למחוק את השעון המעורר ״{name}״?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "מחיקת ״{name}״ מלוח השנה",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "למחוק את ״{name}״ מלוח השנה?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} on {date} at {time} in {location} ({status})",
+  "eventInfo": "{event} בתאריך {date} בשעה {time}, מיקום: {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -185,13 +189,13 @@
       }
     }
   },
-  "filter": "Filter",
-  "done": "Done",
-  "inProgress": "In progress",
+  "filter": "סינון",
+  "done": "הושלם",
+  "inProgress": "בתהליך",
   "note": "פתק",
   "delete": "מחיקה",
   "edit": "עריכה",
-  "deleteGroup": "Delete group {name}",
+  "deleteGroup": "מחיקת הקבוצה ״{name}״",
   "@deleteGroup": {
     "placeholders": {
       "name": {
@@ -200,7 +204,7 @@
       }
     }
   },
-  "deleteGroupDescription": "Are you sure you want to delete the group {name}?",
+  "deleteGroupDescription": "למחוק את הקבוצה ״{name}״?",
   "@deleteGroupDescription": {
     "placeholders": {
       "name": {
@@ -209,7 +213,7 @@
       }
     }
   },
-  "groupName": "Group {name}",
+  "groupName": "הקבוצה ״{name}״",
   "@groupName": {
     "placeholders": {
       "name": {
@@ -218,22 +222,22 @@
       }
     }
   },
-  "noData": "There is no data to display.",
-  "noEvents": "There are no events to display.",
-  "group": "Group",
+  "noData": "אין נתונים להצגה.",
+  "noEvents": "אין אירועים להצגה.",
+  "group": "קבוצה",
   "search": "חיפוש",
-  "events": "Events",
-  "past": "Past",
-  "decentralized": "Decentralized",
-  "decentralizedDescription": "The decentralized interface allows you to access your data from any decentralized server. You can use it to synchronize your data with other devices or services.",
-  "importFile": "Import file",
-  "importFileDescription": "Import a file from your device. You can import a database file from another Linwood Flow instance or a regular calendar file.",
-  "icalDescription": "The iCal interface allows you to access your data from any iCal server. It can only read data and does not support writing. You can use it to synchronize your data with other devices or services that do not support CalDAV.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
-  "resource": "Resource",
-  "editResource": "Edit resource",
-  "deleteResource": "Delete resource {name}",
+  "events": "אירועים",
+  "past": "בעבר",
+  "decentralized": "מבוזר",
+  "decentralizedDescription": "גישה לנתונים בשרת מבוזר וסנכרון שלהם עם מכשירים או שירותים אחרים.",
+  "importFile": "ייבוא קובץ",
+  "importFileDescription": "ייבוא קובץ מהמכשיר. אפשר לייבא קובץ מסד נתונים מהתקנה אחרת של Linwood Flow או קובץ לוח שנה רגיל.",
+  "icalDescription": "קריאת נתונים משרת iCal וסנכרון עם מכשירים או שירותים שאינם תומכים ב־CalDAV. לא ניתן לכתוב נתונים לשרת.",
+  "deviceCalendar": "לוח השנה במכשיר",
+  "deviceCalendarDescription": "צפייה באירועים וניהול שלהם בלוחות השנה שבמכשיר הזה.",
+  "resource": "משאב",
+  "editResource": "עריכת משאב",
+  "deleteResource": "מחיקת המשאב ״{name}״",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Are you sure you want to delete the resource {name}?",
+  "deleteResourceDescription": "למחוק את המשאב ״{name}״?",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -251,11 +255,11 @@
       }
     }
   },
-  "priority": "Priority",
-  "assignEvent": "Assign event",
-  "noEvent": "No event",
-  "parentGroup": "Parent group",
-  "deleteUser": "Delete user {name}",
+  "priority": "עדיפות",
+  "assignEvent": "שיוך אירוע",
+  "noEvent": "ללא אירוע",
+  "parentGroup": "קבוצת אב",
+  "deleteUser": "מחיקת המשתמש ״{name}״",
   "@deleteUser": {
     "placeholders": {
       "name": {
@@ -264,9 +268,9 @@
       }
     }
   },
-  "createUser": "Create user",
-  "editUser": "Edit user",
-  "deleteUserDescription": "Are you sure you want to delete the user {name}?",
+  "createUser": "יצירת משתמש",
+  "editUser": "עריכת משתמש",
+  "deleteUserDescription": "למחוק את המשתמש ״{name}״?",
   "@deleteUserDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Pending",
-  "removeEvent": "Remove event",
-  "event": "Event",
-  "nativeTitleBar": "סרגל כותרת מקורי",
-  "blocked": "Blocked",
-  "countEvents": "{count, plural, =0 {No events} one {1 event} other {{count} events}}",
+  "pending": "ללא מועד",
+  "removeEvent": "ביטול שיוך האירוע",
+  "event": "אירוע",
+  "nativeTitleBar": "שורת הכותרת של המערכת",
+  "blocked": "הצגת הזמן כתפוס",
+  "countEvents": "{count, plural, =0{אין אירועים} one{אירוע אחד} two{שני אירועים} other{{count} אירועים}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,25 +294,25 @@
     }
   },
   "import": "ייבוא",
-  "confirmImport": "Are you sure you want to import it?",
-  "welcome": "Welcome",
-  "url": "כתובת אתר",
+  "confirmImport": "לייבא את הנתונים?",
+  "welcome": "ברוכים הבאים",
+  "url": "כתובת URL",
   "username": "שם משתמש",
   "password": "סיסמה",
-  "connect": "התחבר",
+  "connect": "התחברות",
   "data": "נתונים",
-  "syncing": "Syncing",
-  "synced": "סונכרן",
+  "syncing": "בסנכרון",
+  "synced": "מסונכרן",
   "error": "שגיאה",
   "always": "תמיד",
-  "noMobile": "לא בנייד",
+  "noMobile": "ללא שימוש בנתונים סלולריים",
   "manual": "ידני",
   "syncMode": "מצב סנכרון",
-  "todo": "Todo",
-  "appointment": "Appointment",
-  "moment": "Moment",
-  "time": "Time",
-  "deleteEvent": "Delete event {name}",
+  "todo": "משימה",
+  "appointment": "פגישה",
+  "moment": "נקודת זמן",
+  "time": "שעה",
+  "deleteEvent": "מחיקת האירוע ״{name}״",
   "@deleteEvent": {
     "placeholders": {
       "name": {
@@ -317,7 +321,7 @@
       }
     }
   },
-  "deleteEventDescription": "Are you sure you want to delete the event {name}?",
+  "deleteEventDescription": "למחוק את האירוע ״{name}״?",
   "@deleteEventDescription": {
     "placeholders": {
       "name": {
@@ -326,28 +330,28 @@
       }
     }
   },
-  "createAppointment": "Create appointment",
-  "editAppointment": "Edit appointment",
-  "createMoment": "Create moment",
-  "editMoment": "Edit moment",
-  "convertToNote": "Convert to note",
-  "convertToTodo": "Convert to todo",
-  "open": "פתח",
-  "limited": "Limited",
+  "createAppointment": "יצירת פגישה",
+  "editAppointment": "עריכת פגישה",
+  "createMoment": "יצירת נקודת זמן",
+  "editMoment": "עריכת נקודת זמן",
+  "convertToNote": "המרה לפתק",
+  "convertToTodo": "המרה למשימה",
+  "open": "פתיחה",
+  "limited": "תמיכה חלקית",
   "notSet": "לא הוגדר",
-  "createPending": "Create pending",
-  "editPending": "Edit pending",
-  "convertTo": "Convert to",
-  "comingSoon": "Coming soon",
-  "notSupported": "Not supported",
-  "databaseVersion": "Database version",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
-  "restore": "Restore",
-  "markdownIsSupported": "Markdown is supported",
-  "createLabel": "Create label",
-  "editLabel": "Edit label",
-  "deleteLabel": "Delete label {name}",
+  "createPending": "יצירת רשומה ללא מועד",
+  "editPending": "עריכת רשומה ללא מועד",
+  "convertTo": "המרה ל־",
+  "comingSoon": "בקרוב",
+  "notSupported": "אין תמיכה",
+  "databaseVersion": "גרסת מסד הנתונים",
+  "minimize": "מזעור",
+  "maximize": "הגדלה",
+  "restore": "שחזור",
+  "markdownIsSupported": "יש תמיכה ב־Markdown",
+  "createLabel": "יצירת תווית",
+  "editLabel": "עריכת תווית",
+  "deleteLabel": "מחיקת התווית ״{name}״",
   "@deleteLabel": {
     "placeholders": {
       "name": {
@@ -356,9 +360,9 @@
       }
     }
   },
-  "deleteLabelDescription": "Are you sure you want to delete the label {name}?",
+  "deleteLabelDescription": "למחוק את התווית ״{name}״?",
   "label": "תווית",
-  "startOfWeek": "Start of week",
+  "startOfWeek": "תחילת השבוע",
   "headlineNumber": "כותרת {number}",
   "@headlineNumber": {
     "placeholders": {
@@ -373,30 +377,30 @@
   "strikethrough": "קו חוצה",
   "code": "קוד",
   "link": "קישור",
-  "codeBlock": "Code block",
+  "codeBlock": "בלוק קוד",
   "quote": "ציטוט",
-  "numberedList": "Numbered list",
-  "density": "צפיפות",
-  "compact": "קומפקטי",
-  "comfortable": "נוח",
-  "standard": "סטנדרטי",
+  "numberedList": "רשימה ממוספרת",
+  "density": "צפיפות התצוגה",
+  "compact": "צפוף",
+  "comfortable": "מרווח",
+  "standard": "רגיל",
   "highContrast": "ניגודיות גבוהה",
-  "labels": "Labels",
+  "labels": "תוויות",
   "systemLocale": "שפת המערכת",
-  "notebooks": "Notebooks",
-  "createNotebook": "Create notebook",
-  "editNotebook": "Edit notebook",
+  "notebooks": "מחברות",
+  "createNotebook": "יצירת מחברת",
+  "editNotebook": "עריכת מחברת",
   "update": "עדכון",
   "currentVersion": "גרסה נוכחית",
-  "checkForUpdates": "בדוק עדכונים",
-  "checkForUpdatesWarning": "Performing a check for updates will connect to the Flow website to get the information.",
-  "usingLatestStable": "אתה משתמש בגרסה היציבה האחרונה",
-  "usingLatestNightly": "אתה משתמש בגרסה הלילית האחרונה",
-  "updateNow": "עדכן כעת",
-  "stable": "יציב",
-  "nightly": "לילי",
-  "updateAvailable": "עדכון זמין",
-  "countItems": "{count, plural, =0 {No items} one {1 item} other {{count} items}}",
+  "checkForUpdates": "בדיקת עדכונים",
+  "checkForUpdatesWarning": "כדי לבדוק אם יש עדכונים, היישום יתחבר לאתר של Flow לקבלת פרטי הגרסה.",
+  "usingLatestStable": "הגרסה היציבה העדכנית ביותר מותקנת",
+  "usingLatestNightly": "הגרסה הלילית העדכנית ביותר מותקנת",
+  "updateNow": "עדכון עכשיו",
+  "stable": "גרסה יציבה",
+  "nightly": "גרסה לילית",
+  "updateAvailable": "יש עדכון זמין",
+  "countItems": "{count, plural, =0{אין פריטים} one{פריט אחד} two{שני פריטים} other{{count} פריטים}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -405,15 +409,43 @@
       }
     }
   },
-  "systemTheme": "System theme",
+  "systemTheme": "ערכת הנושא של המערכת",
   "desktop": "שולחן עבודה",
-  "restoreSettingsFromFile": "שחזר הגדרות מקובץ",
-  "exportSettingsToFile": "ייצא הגדרות לקובץ",
-  "alarm": "Alarm",
-  "enabled": "Enabled",
-  "countdown": "Countdown",
-  "unlink": "Unlink",
-  "removeSource": "Remove source {name}",
+  "restoreSettingsFromFile": "שחזור הגדרות מקובץ",
+  "exportSettingsToFile": "ייצוא הגדרות לקובץ",
+  "reminders": "תזכורות",
+  "defaultReminders": "תזכורות ברירת המחדל לרשומות חדשות בלוח השנה",
+  "atStart": "בזמן ההתחלה",
+  "minutesBefore": "{count, plural, =1{דקה לפני} two{שתי דקות לפני} other{{count} דקות לפני}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{שעה לפני} two{שעתיים לפני} other{{count} שעות לפני}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{יום לפני} two{יומיים לפני} other{{count} ימים לפני}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "לא ניתן לעדכן את ההתראות של לוח השנה. יש לבדוק את ההרשאות להתראות ולשעונים מעוררים.",
+  "alarm": "שעון מעורר",
+  "enabled": "מופעל",
+  "countdown": "ספירה לאחור",
+  "unlink": "ביטול הקישור",
+  "removeSource": "הסרת המקור ״{name}״",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "להסיר את ״{name}״ מ־Flow? הגדרות החשבון ופרטי הכניסה השמורים שלו יימחקו.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "There are no alarms to display.",
-  "allDay": "All day",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "noAlarms": "אין שעונים מעוררים להצגה.",
+  "allDay": "כל היום",
+  "repeat": "חזרה",
+  "repeatFrequency": "תדירות",
+  "repeatInterval": "מרווח",
+  "repeatIntervalHelper": "חזרה לאחר מספר המחזורים שנבחר",
+  "repeatDaily": "מדי יום",
+  "repeatWeekly": "מדי שבוע",
+  "repeatMonthly": "מדי חודש",
+  "repeatYearly": "מדי שנה",
+  "repeatWeekdays": "ימים בשבוע",
+  "repeatMonthDays": "ימים בחודש",
+  "repeatOccurrences": "מספר מופעים (לא חובה)",
+  "repeatOccurrencesHelper": "לחזרה ללא הגבלת כמות יש להשאיר את השדה ריק",
+  "repeatUntil": "עד תאריך (לא חובה)"
 }

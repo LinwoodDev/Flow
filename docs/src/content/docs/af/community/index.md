@@ -1,22 +1,22 @@
 ---
-title: Community
+title: Handelsmerk
 ---
 
-Welcome to the community section.
+Welkom by die gemeenskapsafdeling.
 
-## Acknowledgements
+## Erkennings
 
-A special thanks goes to:
+Ons bedank veral:
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) vir die raamwerk vir gebruikerskoppelvlakke op verskillende platforms
+* [window_manager](https://github.com/leanflutter/window_manager) vir vensterbestuur op die werkskerm
+* [Starlight](https://github.com/withastro/starlight) vir die dokumentasieraamwerk
+* [Phosphor Icons](https://phosphoricons.com/) vir die ikone
 
-All other licenses can you found in the settings.
+Jy kry al die ander lisensies onder Instellings.
 
-## Useful links
+## Nuttige skakels
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

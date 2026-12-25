@@ -1,23 +1,22 @@
 ---
-title: Nachts Builds
+title: Nightly-Versionen
 ---
 
 :::warning
 
-Verwenden Sie nicht die nächtliche Version von Flow für die Produktion.
+Verwende die Nightly-Version von Flow nicht im produktiven Einsatz.
 
 :::
 
-Die nächtlichen Builds sind so konzipiert, dass sie dir die Möglichkeit geben, die neueste Version zu testen und die neuesten Funktionen
-zu erhalten und Feedback zu geben.
+Mit den Nightly-Versionen kannst du die neuesten Funktionen ausprobieren und uns Rückmeldung geben.
 
-## Erhalte die Builds
+## Nightly-Versionen herunterladen
 
-Gehen Sie zu den Download-Seiten Ihrer Plattform.
-Alle Nightly Builds werden auch als Pre-Release auf github veröffentlicht.
+Öffne die Downloadseite für deine Plattform.
+Alle Nightly-Versionen erscheinen auch als Vorabversionen auf GitHub.
 
 ## Experimente
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Experimentelle Funktionen sind noch nicht für den produktiven Einsatz bereit.
+Sie sind standardmäßig deaktiviert. Du kannst sie in den Einstellungen unter „Experimente“ aktivieren.
+Diesen Reiter gibt es nur in der Nightly-Version.

@@ -1,15 +1,15 @@
 {
-  "dashboard": "Nástěnka",
+  "dashboard": "Přehled",
   "translate": "Přeložit",
   "calendar": "Kalendář",
   "resources": "Zdroje",
   "users": "Uživatelé",
   "user": "Uživatel",
-  "sources": "Zdroje",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sources": "Zdroje dat",
+  "sourceNameHint": "Nepovinné, např. Pracovní kalendář",
+  "readOnly": "Jen pro čtení",
+  "readOnlySourceDescription": "Data z tohoto zdroje můžete prohlížet, ale nemůžete přidávat, upravovat ani mazat položky.",
+  "storedItems": "{count, plural, =0{Žádné uložené položky} =1{{count} uložená položka} few{{count} uložené položky} other{{count} uložených položek}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,36 +17,36 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "Počty vycházejí z dat uložených na tomto zařízení. Opakované záznamy v kalendáři se započítávají jen jednou. Připojené zdroje aktualizujete synchronizací.",
+  "sourceCountsUnavailable": "Počty položek nejsou k dispozici",
+  "calendarEntries": "Záznamy v kalendáři",
+  "syncNow": "Synchronizovat nyní",
+  "sourcesDescription": "Vyberte, kam se mají data ukládat, a udržujte připojené kalendáře aktuální.",
+  "connectedSources": "Připojené zdroje dat",
+  "noConnectedSources": "Zatím nejsou připojeny žádné zdroje",
+  "noConnectedSourcesDescription": "Připojte kalendář a synchronizujte ho s jiným zařízením nebo službou. Místní data zde máte vždy k dispozici.",
+  "localSourceDescription": "Data uložená na tomto zařízení. Otevřete zdroj a exportujte databázi nebo zobrazte podrobnosti o úložišti.",
+  "sourceDetails": "Podrobnosti o zdroji dat",
+  "sourceType": "Typ zdroje dat",
+  "sourceBehavior": "Jak tento zdroj funguje",
+  "allDeviceCalendars": "Všechny dostupné kalendáře na tomto zařízení",
+  "selectedCalendars": "ID vybraných kalendářů",
   "settings": "Nastavení",
   "create": "Vytvořit",
   "information": "Informace",
-  "source": "Zdroj",
+  "source": "Zdroj dat",
   "license": "Licence",
   "thirdPartyLicenses": "Licence třetích stran",
   "documentation": "Dokumentace",
   "privacyPolicy": "Ochrana osobních údajů",
-  "imprint": "Tisk",
+  "imprint": "Údaje o provozovateli",
   "releaseNotes": "Poznámky k vydání",
   "changelog": "Seznam změn",
-  "legal": "Právní předpisy",
+  "legal": "Právní informace",
   "personalization": "Přizpůsobení",
   "design": "Vzhled",
   "language": "Jazyk",
-  "theme": "Téma",
+  "theme": "Motiv",
   "classic": "Klasický",
   "systemDefault": "Výchozí nastavení systému",
   "light": "Světlý",
@@ -54,7 +54,7 @@
   "createResource": "Vytvořit zdroj",
   "cancel": "Zrušit",
   "name": "Název",
-  "description": "L 343, 22.12.2009, s. 1).",
+  "description": "Popis",
   "start": "Začít",
   "next": "Další",
   "skip": "Přeskočit",
@@ -69,13 +69,13 @@
   "month": "Měsíc",
   "version": "Verze",
   "intro": "Úvod",
-  "caldavDescription": "Rozhraní CalDAV umožňuje přístup k vašim datům z jakéhokoliv serveru CalDAV. Má omezenou podporu a jsou podporovány pouze základní funkce. Můžete ji použít k synchronizaci dat s jinými zařízeními nebo službami.",
-  "webdavDescription": "WebDAV rozhraní umožňuje přístup k vašim datům z jakéhokoliv WebDAV serveru. Soubory a adresáře pro ukládání dat. Můžete je použít k synchronizaci dat s jinými zařízeními nebo službami.",
+  "caldavDescription": "Připojte se k libovolnému serveru CalDAV a synchronizujte data s dalšími zařízeními nebo službami. K dispozici jsou jen základní funkce.",
+  "webdavDescription": "Synchronizujte data s dalšími zařízeními nebo službami prostřednictvím libovolného serveru WebDAV. Data se ukládají do souborů a složek.",
   "server": "Server",
-  "serverDescription": "Synchronizujte svá data s nativním Linwood Flow serverem. To je doporučeno pro uživatele, kteří chtějí hostit svá data.",
-  "googleDescription": "Synchronizujte svá data s Googlem. To je doporučeno uživatelům, kteří chtějí použít svůj účet Google pro přístup ke svým datům. Ne všechny funkce jsou dostupné s touto možností.",
-  "microsoftDescription": "Synchronizujte svá data s Microsoftem. To je doporučeno pro uživatele, kteří chtějí použít svůj účet Microsoft pro přístup ke svým datům. Ne všechny funkce jsou dostupné s touto možností.",
-  "addSource": "Přidat zdroj",
+  "serverDescription": "Synchronizujte data se serverem Linwood Flow. Tuto možnost doporučujeme, pokud chcete data ukládat na vlastním serveru.",
+  "googleDescription": "K přístupu k datům a jejich synchronizaci použijte účet Google. Některé funkce nejsou dostupné.",
+  "microsoftDescription": "K přístupu k datům a jejich synchronizaci použijte účet Microsoft. Některé funkce nejsou dostupné.",
+  "addSource": "Přidat zdroj dat",
   "local": "Místní",
   "close": "Zavřít",
   "unknown": "Neznámý",
@@ -83,15 +83,19 @@
   "export": "Exportovat",
   "createEvent": "Vytvořit událost",
   "save": "Uložit",
-  "allSources": "Všechny zdroje",
+  "allSources": "Všechny zdroje dat",
   "editEvent": "Upravit událost",
-  "end": "Ukončit",
-  "location": "Poloha",
+  "end": "Konec",
+  "location": "Místo",
   "status": "Stav",
+  "color": "Barva",
+  "defaultColor": "Výchozí barva",
+  "colorHex": "Barva ve formátu HEX",
+  "invalidColorHex": "Zadejte šestimístný kód barvy ve formátu HEX, například #4CAF50.",
   "confirmed": "Potvrzeno",
   "draft": "Koncept",
   "cancelled": "Zrušeno",
-  "general": "Obecná ustanovení",
+  "general": "Obecné",
   "notes": "Poznámky",
   "createNote": "Vytvořit poznámku",
   "editNote": "Upravit poznámku",
@@ -100,10 +104,10 @@
   "indicatorLoading": "Načítání",
   "indicatorError": "Došlo k chybě",
   "indicatorErrorDescription": "Při načítání dat došlo k chybě.",
-  "tryAgain": "Zkuste to znovu",
+  "tryAgain": "Zkusit znovu",
   "refresh": "Aktualizovat",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "Dosud nesynchronizováno",
+  "lastSuccessfulSync": "Poslední úspěšná synchronizace: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "Zadejte platnou adresu URL s protokolem HTTP nebo HTTPS",
+  "sourceAlreadyExists": "Tento zdroj už je připojený.",
+  "connectionFailed": "Připojení se nezdařilo: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "Zobrazit heslo",
+  "hidePassword": "Skrýt heslo",
+  "endBeforeStart": "Konec nesmí být před začátkem.",
+  "repeatUntilBeforeStart": "Opakování nemůže skončit před prvním výskytem.",
+  "saveFailed": "Změny se nepodařilo uložit. Zkuste to znovu.",
+  "deleteFailed": "Položku se nepodařilo odstranit. Zkuste to znovu.",
+  "futureAlarmRequired": "Pro zapnutý budík nastavte čas v budoucnosti.",
+  "deleteAlarm": "Odstranit budík „{name}“",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "Opravdu chcete odstranit budík „{name}“?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "Odstranit záznam „{name}“ z kalendáře",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "Opravdu chcete odstranit záznam „{name}“ z kalendáře?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} dne {date} v {time} v {location} ({status})",
+  "eventInfo": "{event}, {date} v {time}, {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -189,7 +193,7 @@
   "done": "Hotovo",
   "inProgress": "Probíhá",
   "note": "Poznámka",
-  "delete": "Vymazat",
+  "delete": "Odstranit",
   "edit": "Upravit",
   "deleteGroup": "Odstranit skupinu {name}",
   "@deleteGroup": {
@@ -225,15 +229,15 @@
   "events": "Události",
   "past": "Minulé",
   "decentralized": "Decentralizováno",
-  "decentralizedDescription": "decentralizované rozhraní umožňuje přístup k vašim datům z libovolného decentralizovaného serveru. Můžete ji použít k synchronizaci dat s jinými zařízeními nebo službami.",
+  "decentralizedDescription": "Synchronizujte data s dalšími zařízeními nebo službami prostřednictvím libovolného decentralizovaného serveru.",
   "importFile": "Importovat soubor",
-  "importFileDescription": "Importujte soubor z vašeho zařízení. Můžete importovat databázový soubor z jiné instance toku linwood nebo z běžného souboru kalendáře.",
-  "icalDescription": "Rozhraní iCal umožňuje přístup k vašim datům z jakéhokoliv serveru iCal. Může pouze číst data a nepodporuje psaní. Můžete ji použít k synchronizaci dat s jinými zařízeními nebo službami, které CalDAV.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
+  "importFileDescription": "Vyberte na zařízení soubor databáze z jiné instalace Linwood Flow nebo běžný soubor kalendáře.",
+  "icalDescription": "Připojte kalendář z libovolného serveru iCal v režimu jen pro čtení. Data tak můžete synchronizovat i se zařízeními a službami bez podpory CalDAV.",
+  "deviceCalendar": "Kalendář zařízení",
+  "deviceCalendarDescription": "Prohlížejte a spravujte události v kalendářích na tomto zařízení.",
   "resource": "Zdroj",
   "editResource": "Upravit zdroj",
-  "deleteResource": "Odstranit dokument {name}",
+  "deleteResource": "Odstranit zdroj „{name}“",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Jste si jisti, že chcete odstranit dokument {name}?",
+  "deleteResourceDescription": "Opravdu chcete odstranit zdroj „{name}“?",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Nevyřízeno",
+  "pending": "Bez termínu",
   "removeEvent": "Odstranit událost",
   "event": "Událost",
-  "nativeTitleBar": "Nativní titulek",
-  "blocked": "Blokované",
-  "countEvents": "{count, plural, =0 {Žádné události} one {1 události} other {{count} události}}",
+  "nativeTitleBar": "Systémový záhlavní pruh",
+  "blocked": "Blokováno",
+  "countEvents": "{count, plural, =0{Žádné události} one{{count} událost} few{{count} události} other{{count} událostí}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,23 +294,23 @@
     }
   },
   "import": "Importovat",
-  "confirmImport": "Jste si jisti, že ho chcete importovat?",
+  "confirmImport": "Opravdu chcete importovat vybraná data?",
   "welcome": "Vítejte",
   "url": "URL",
   "username": "Uživatelské jméno",
   "password": "Heslo",
   "connect": "Připojit",
-  "data": "Údaje",
+  "data": "Data",
   "syncing": "Synchronizace",
   "synced": "Synchronizováno",
   "error": "Chyba",
   "always": "Vždy",
-  "noMobile": "Žádný mobil",
-  "manual": "Ruční",
+  "noMobile": "Bez mobilních dat",
+  "manual": "Ručně",
   "syncMode": "Režim synchronizace",
-  "todo": "Todo",
-  "appointment": "Jmenování",
-  "moment": "Moment",
+  "todo": "Úkol",
+  "appointment": "Schůzka",
+  "moment": "Okamžik",
   "time": "Čas",
   "deleteEvent": "Odstranit událost {name}",
   "@deleteEvent": {
@@ -326,8 +330,8 @@
       }
     }
   },
-  "createAppointment": "Vytvořit jmenování",
-  "editAppointment": "Upravit jmenování",
+  "createAppointment": "Vytvořit schůzku",
+  "editAppointment": "Upravit schůzku",
   "createMoment": "Vytvořit okamžik",
   "editMoment": "Upravit okamžik",
   "convertToNote": "Převést na poznámku",
@@ -335,14 +339,14 @@
   "open": "Otevřít",
   "limited": "Omezeno",
   "notSet": "Nenastaveno",
-  "createPending": "Vytvořit nevyřízené",
-  "editPending": "Upravit čekající",
+  "createPending": "Vytvořit záznam bez termínu",
+  "editPending": "Upravit záznam bez termínu",
   "convertTo": "Převést na",
   "comingSoon": "Již brzy",
   "notSupported": "Nepodporováno",
   "databaseVersion": "Verze databáze",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
+  "minimize": "Minimalizovat",
+  "maximize": "Maximalizovat",
   "restore": "Obnovit",
   "markdownIsSupported": "Markdown je podporován",
   "createLabel": "Vytvořit štítek",
@@ -357,7 +361,7 @@
     }
   },
   "deleteLabelDescription": "Jste si jisti, že chcete odstranit štítek {name}?",
-  "label": "Popisek",
+  "label": "Štítek",
   "startOfWeek": "Začátek týdne",
   "headlineNumber": "Nadpis {number}",
   "@headlineNumber": {
@@ -368,35 +372,35 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
-  "strikethrough": "Úderná",
+  "bold": "Tučné",
+  "italic": "Kurzíva",
+  "strikethrough": "Přeškrtnuté",
   "code": "Kód",
   "link": "Odkaz",
   "codeBlock": "Blok kódu",
-  "quote": "Cenová nabídka",
+  "quote": "Citace",
   "numberedList": "Číslovaný seznam",
   "density": "Hustota",
   "compact": "Kompaktní",
   "comfortable": "Komfortní",
   "standard": "Standardní",
   "highContrast": "Vysoký kontrast",
-  "labels": "Popisky",
-  "systemLocale": "Systémová lokalizace",
+  "labels": "Štítky",
+  "systemLocale": "Jazyk systému",
   "notebooks": "Sešity",
   "createNotebook": "Vytvořit sešit",
   "editNotebook": "Upravit sešit",
   "update": "Aktualizovat",
   "currentVersion": "Aktuální verze",
   "checkForUpdates": "Zkontrolovat aktualizace",
-  "checkForUpdatesWarning": "Kontrola aktualizací se připojí k webu Flow pro získání informací.",
+  "checkForUpdatesWarning": "Při kontrole aktualizací se aplikace připojí k webu Flow.",
   "usingLatestStable": "Používáte nejnovější stabilní verzi",
   "usingLatestNightly": "Používáte nejnovější noční verzi",
   "updateNow": "Aktualizovat nyní",
   "stable": "Stabilní",
   "nightly": "Noční",
   "updateAvailable": "K dispozici je aktualizace",
-  "countItems": "{count, plural, =0 {Žádné položky} one {1 položka} other {{count} položky}}",
+  "countItems": "{count, plural, =0{Žádné položky} one{{count} položka} few{{count} položky} other{{count} položek}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -409,11 +413,39 @@
   "desktop": "Stolní počítače",
   "restoreSettingsFromFile": "Obnovit nastavení ze souboru",
   "exportSettingsToFile": "Exportovat nastavení do souboru",
-  "alarm": "Alarm",
-  "enabled": "Povoleno",
+  "reminders": "Připomenutí",
+  "defaultReminders": "Výchozí připomenutí pro nové záznamy v kalendáři",
+  "atStart": "Na začátku",
+  "minutesBefore": "{count, plural, =1{{count} minutu předem} few{{count} minuty předem} other{{count} minut předem}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{{count} hodinu předem} few{{count} hodiny předem} other{{count} hodin předem}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{{count} den předem} few{{count} dny předem} other{{count} dní předem}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "Připomenutí v kalendáři se nepodařilo aktualizovat. Zkontrolujte oprávnění k oznámením a budíkům.",
+  "alarm": "Budík",
+  "enabled": "Zapnuto",
   "countdown": "Odpočítávání",
   "unlink": "Odpojit",
-  "removeSource": "Remove source {name}",
+  "removeSource": "Odebrat zdroj dat „{name}“",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Odebrat zdroj „{name}“ z aplikace Flow? Nastavení účtu i uložené přihlašovací údaje se odstraní.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "Žádné budíky k zobrazení.",
+  "noAlarms": "Žádné budíky.",
   "allDay": "Celý den",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
+  "repeat": "Opakovat",
+  "repeatFrequency": "Četnost",
   "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeatIntervalHelper": "Po kolika obdobích se má záznam opakovat",
+  "repeatDaily": "Denně",
+  "repeatWeekly": "Týdně",
+  "repeatMonthly": "Měsíčně",
+  "repeatYearly": "Ročně",
+  "repeatWeekdays": "Dny v týdnu",
+  "repeatMonthDays": "Dny v měsíci",
+  "repeatOccurrences": "Počet výskytů (nepovinné)",
+  "repeatOccurrencesHelper": "Pro neomezený počet výskytů ponechte pole prázdné",
+  "repeatUntil": "Do (nepovinné)"
 }

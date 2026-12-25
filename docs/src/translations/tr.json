@@ -1,13 +1,15 @@
 {
-  "downloads": "İndirilenler",
+  "guides": "Kılavuzlar",
+  "introduction": "Giriş",
+  "downloads": "İndir",
   "community": "Topluluk",
   "home": "Ana sayfa",
-  "branding": "Markalaştırma",
-  "changelog": "Değişim kaydı",
-  "contributing": "Katkıda bulunanlar",
-  "code_of_conduct": "Davranış kodu",
-  "faq": "S.S.S.",
+  "branding": "Marka kimliği",
+  "changelog": "Değişiklik günlüğü",
+  "contributing": "Katkıda bulunma",
+  "code_of_conduct": "Davranış kuralları",
+  "faq": "Sık sorulan sorular",
   "versions": "Sürümler",
-  "nightly": "Nightly",
-  "privacy_policy": "Gizlilik politikası"
+  "privacy_policy": "Gizlilik politikası",
+  "nightly_builds": "Gecelik derlemeler"
 }

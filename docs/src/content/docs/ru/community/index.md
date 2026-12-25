@@ -4,19 +4,19 @@ title: Сообщество
 
 Добро пожаловать в раздел сообщества.
 
-## Выражение признательности
+## Благодарности
 
-Особая благодарность дает:
+Особая благодарность
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) за кроссплатформенные инструменты для создания интерфейса
+* [window_manager](https://github.com/leanflutter/window_manager) за управление окнами на компьютере
+* [Starlight](https://github.com/withastro/starlight) за платформу для документации
+* [Phosphor Icons](https://phosphoricons.com/) за значки
 
-Все остальные лицензии могут быть найдены в настройках.
+Остальные лицензии можно найти в настройках.
 
 ## Полезные ссылки
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

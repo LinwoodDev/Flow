@@ -1,20 +1,20 @@
 ---
 title: Linwood Flow
-description: ⌚ A feature rich event and time management system ⌚
+description: ⌚ イベントとタスクを管理するカレンダー ⌚
 template: splash
 hero:
-  tagline: ⌚ A feature rich event and time management system ⌚
+  tagline: ⌚ イベントとタスクを管理するカレンダー ⌚
   image:
     file: /public/img/logo.svg
   actions:
-    - text: Download
-      link: /ダウンロード/
+    - text: ダウンロード
+      link: /downloads/
       icon: download
       variant: primary
-    - text: はじめに
+    - text: 使い始める
       link: /docs/v1/intro/
       icon: document
-    - text: Web App
+    - text: ウェブアプリ
       link: https://web.flow.linwood.dev
       icon: rocket
     - text: Blog
@@ -25,19 +25,19 @@ hero:
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## Next steps
+## 次のステップ
 
 <CardGrid stagger>
-	<Card title="Cross platform" icon="laptop">
-		You can use the app on your phone, tablet, laptop, or desktop. The app is available on Linux, Android, and Windows. You can also use the app on the web.
+	<Card title="マルチプラットフォーム" icon="laptop">
+		スマートフォン、タブレット、ノートパソコン、デスクトップで使えます。 Linux、Android、Windows に対応しています。 ウェブ版も利用できます。
 	</Card>
-	<Card title="Choose where your data is stored" icon="open-book">
-		You can choose to store your data locally or in your favorite cloud (webdav). You can also export your data to a file and import it again.
+	<Card title="データの保存先を選択" icon="open-book">
+		端末やお好みのクラウド（WebDAV）にデータを保存できます。 データをファイルに書き出して、再び取り込むこともできます。
 	</Card>
-	<Card title="Manage tasks and events" icon="puzzle">
-    Combine your tasks and events to keep track of your progress. You can also group your events to know which events are related to each other and add users to it.
+	<Card title="タスクとイベントの管理" icon="puzzle">
+		タスクとイベントをまとめて進捗を把握できます。 関連するイベントをグループにまとめたり、ユーザーを追加したりできます。
 	</Card>
-	<Card title="Simple and intuitive" icon="puzzle">
-		Every tool is in the right place. Open the app and start managing your time.
+	<Card title="シンプルで直感的" icon="puzzle">
+		必要なツールがすぐに見つかります。 アプリを開いて時間の管理を始めましょう。
 	</Card>
 </CardGrid>

@@ -1,22 +1,22 @@
 ---
-title: Nightly Builds
+title: Bản thử nghiệm hằng đêm
 ---
 
 :::warning
 
-Do not use the nightly version of Flow for production.
+Không dùng bản thử nghiệm hằng đêm của Flow trong môi trường vận hành chính thức.
 
 :::
 
-Bản nightly được thiết kế để cho bạn lựa chọn được thử phiên bản mới nhất, trải nghiệm những tính năng mới nhất và để lại phản hồi.
+Các bản này giúp bạn thử phiên bản mới nhất, trải nghiệm tính năng mới và gửi phản hồi.
 
-## Get the builds
+## Tải bản thử nghiệm
 
-Go to the download pages of your platform.
-All nightly builds get also published as pre-release on github.
+Truy cập trang tải xuống dành cho nền tảng của bạn.
+Tất cả bản thử nghiệm hằng đêm cũng được đăng trên GitHub dưới dạng bản phát hành trước.
 
-## Thử nghiệm
+## Tính năng thử nghiệm
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Các tính năng này vẫn chưa sẵn sàng cho môi trường vận hành chính thức.
+Theo mặc định, các tính năng này bị tắt. Bạn có thể bật chúng trong mục Tính năng thử nghiệm của phần Cài đặt.
+Thẻ này chỉ xuất hiện trong bản thử nghiệm hằng đêm.

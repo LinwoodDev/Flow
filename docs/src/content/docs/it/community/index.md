@@ -1,22 +1,22 @@
 ---
-title: Community
+title: Comunità
 ---
 
-Benvenuti nella sezione della comunità.
+Ti diamo il benvenuto nella sezione dedicata alla comunità.
 
-## Riconoscimenti
+## Ringraziamenti
 
-Un ringraziamento speciale va a:
+Un ringraziamento speciale a:
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) per il framework di sviluppo di interfacce multipiattaforma
+* [window_manager](https://github.com/leanflutter/window_manager) per la gestione delle finestre su desktop
+* [Starlight](https://github.com/withastro/starlight) per il framework della documentazione
+* [Phosphor Icons](https://phosphoricons.com/) per le icone
 
-Tutte le altre licenze possono essere trovate nelle impostazioni.
+Trovi tutte le altre licenze nelle Impostazioni.
 
 ## Link utili
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

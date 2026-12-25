@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Οργανώστε συμβάντα, εργασίες και σημειώσεις σε ένα ημερολόγιο

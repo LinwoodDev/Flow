@@ -1,10 +1,10 @@
 ---
-title: Errors
+title: Foute
 ---
 
-| Error code | HTTP status code | Beskrywing          |
+| Foutkode | HTTP-statuskode | Beskrywing         |
 | ---------- | ---------------- | ------------------- |
-| `0`        | `404`            | Page not found      |
-| `1`        | `404`            | Invalid api version |
-| `2`        | `403`            | Forbidden           |
-| `3`        | `400`            | Bad request         |
+| `0`        | `404`            | Bladsy nie gevind nie      |
+| `1`        | `404`            | Ongeldige API-weergawe |
+| `2`        | `403`            | Toegang verbode           |
+| `3`        | `400`            | Ongeldige versoek         |

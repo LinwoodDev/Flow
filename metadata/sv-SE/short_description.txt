@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Planera händelser, hantera uppgifter och gör anteckningar i en kalender

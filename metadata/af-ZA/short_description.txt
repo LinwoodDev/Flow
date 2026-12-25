@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Beplan gebeurtenisse, bestuur take en maak notas in een kalender

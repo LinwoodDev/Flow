@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Események, feladatok és jegyzetek egyetlen naptárban

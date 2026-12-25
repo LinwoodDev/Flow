@@ -1,15 +1,15 @@
 {
-  "dashboard": "Dashboard",
+  "dashboard": "대시보드",
   "translate": "번역",
-  "calendar": "Calendar",
-  "resources": "Resources",
+  "calendar": "캘린더",
+  "resources": "리소스",
   "users": "사용자",
-  "user": "User",
-  "sources": "Sources",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "user": "사용자",
+  "sources": "데이터 소스",
+  "sourceNameHint": "선택 사항, 예: 업무용 캘린더",
+  "readOnly": "읽기 전용",
+  "readOnlySourceDescription": "읽기 전용 데이터 소스입니다. 데이터를 볼 수는 있지만 항목을 추가하거나 수정 또는 삭제할 수는 없습니다.",
+  "storedItems": "{count, plural, =0{저장된 항목 없음} =1{저장된 항목 1개} other{저장된 항목 {count}개}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,93 +17,97 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "이 기기에 저장된 항목 수입니다. 반복 일정은 한 번만 집계합니다. 연결된 데이터 소스를 업데이트하려면 동기화하세요.",
+  "sourceCountsUnavailable": "항목 수를 확인할 수 없습니다",
+  "calendarEntries": "캘린더 항목",
+  "syncNow": "지금 동기화",
+  "sourcesDescription": "데이터 저장 위치를 관리하고 연결된 캘린더를 최신 상태로 유지하세요.",
+  "connectedSources": "연결된 데이터 소스",
+  "noConnectedSources": "아직 연결된 데이터 소스가 없습니다",
+  "noConnectedSourcesDescription": "캘린더를 연결하면 다른 기기나 서비스와 동기화할 수 있습니다. 이 기기에 저장된 데이터는 언제든지 여기에서 볼 수 있습니다.",
+  "localSourceDescription": "이 기기에 저장된 데이터입니다. 열어서 데이터베이스를 내보내거나 저장 공간 정보를 확인하세요.",
+  "sourceDetails": "데이터 소스 세부정보",
+  "sourceType": "데이터 소스 유형",
+  "sourceBehavior": "데이터 소스 작동 방식",
+  "allDeviceCalendars": "이 기기에서 접근할 수 있는 모든 캘린더",
+  "selectedCalendars": "선택한 캘린더 ID",
   "settings": "설정",
-  "create": "Create",
+  "create": "만들기",
   "information": "정보",
-  "source": "소스",
+  "source": "데이터 소스",
   "license": "라이선스",
-  "thirdPartyLicenses": "Third Party Licenses",
+  "thirdPartyLicenses": "타사 라이선스",
   "documentation": "문서",
-  "privacyPolicy": "Privacy Policy",
-  "imprint": "제작 정보",
-  "releaseNotes": "Release Notes",
-  "changelog": "변경 로그",
-  "legal": "Legal",
-  "personalization": "개인화",
+  "privacyPolicy": "개인정보 처리방침",
+  "imprint": "운영자 정보",
+  "releaseNotes": "출시 노트",
+  "changelog": "변경 내역",
+  "legal": "법적 고지",
+  "personalization": "개인 설정",
   "design": "디자인",
-  "language": "Language",
+  "language": "언어",
   "theme": "테마",
-  "classic": "Classic",
-  "systemDefault": "System Default",
-  "light": "밝음",
-  "dark": "어두움",
-  "createResource": "Create resource",
-  "cancel": "Cancel",
-  "name": "Name",
+  "classic": "클래식",
+  "systemDefault": "시스템 기본값",
+  "light": "라이트",
+  "dark": "다크",
+  "createResource": "리소스 만들기",
+  "cancel": "취소",
+  "name": "이름",
   "description": "설명",
   "start": "시작",
-  "next": "Next",
-  "skip": "Skip",
+  "next": "다음",
+  "skip": "건너뛰기",
   "back": "뒤로",
-  "today": "Today",
-  "groups": "Groups",
-  "createGroup": "Create group",
-  "editGroup": "Edit group",
-  "list": "List",
-  "day": "Day",
-  "week": "Week",
-  "month": "Month",
+  "today": "오늘",
+  "groups": "그룹",
+  "createGroup": "그룹 만들기",
+  "editGroup": "그룹 수정",
+  "list": "목록",
+  "day": "일",
+  "week": "주",
+  "month": "월",
   "version": "버전",
-  "intro": "Intro",
-  "caldavDescription": "The CalDAV interface allows you to access your data from any CalDAV server. It has limited support and only basic functions are supported. You can use it to synchronize your data with other devices or services.",
-  "webdavDescription": "The WebDAV interface allows you to access your data from any WebDAV server. It files and directories to store data. You can use it to synchronize your data with other devices or services.",
+  "intro": "소개",
+  "caldavDescription": "CalDAV 서버의 데이터에 접근하고 다른 기기나 서비스와 동기화합니다. 기본 기능만 지원합니다.",
+  "webdavDescription": "WebDAV 서버에 파일과 폴더로 데이터를 저장하고 다른 기기나 서비스와 동기화합니다.",
   "server": "서버",
-  "serverDescription": "Sync your data with a native Linwood Flow server. This is recommended for users that want to self-host their data.",
-  "googleDescription": "Sync your data with Google. This is recommended for users that want to use their Google account to access their data. Not all features are available with this option.",
-  "microsoftDescription": "Sync your data with Microsoft. This is recommended for users that want to use their Microsoft account to access their data. Not all features are available with this option.",
-  "addSource": "Add source",
+  "serverDescription": "Linwood Flow 서버와 데이터를 동기화합니다. 서버를 직접 운영하려는 분께 권장합니다.",
+  "googleDescription": "Google 계정으로 데이터에 접근하고 Google과 동기화합니다. 일부 기능은 사용할 수 없습니다.",
+  "microsoftDescription": "Microsoft 계정으로 데이터에 접근하고 Microsoft와 동기화합니다. 일부 기능은 사용할 수 없습니다.",
+  "addSource": "데이터 소스 추가",
   "local": "로컬",
-  "close": "Close",
-  "unknown": "Unknown",
-  "loading": "Loading",
+  "close": "닫기",
+  "unknown": "알 수 없음",
+  "loading": "불러오는 중",
   "export": "내보내기",
-  "createEvent": "Create event",
+  "createEvent": "이벤트 만들기",
   "save": "저장",
-  "allSources": "All sources",
-  "editEvent": "Edit event",
-  "end": "End",
-  "location": "위치",
-  "status": "Status",
-  "confirmed": "Confirmed",
-  "draft": "Draft",
-  "cancelled": "Cancelled",
+  "allSources": "모든 데이터 소스",
+  "editEvent": "이벤트 수정",
+  "end": "종료",
+  "location": "장소",
+  "status": "상태",
+  "color": "색상",
+  "defaultColor": "기본 색상",
+  "colorHex": "16진수 색상 코드",
+  "invalidColorHex": "#4CAF50처럼 6자리 16진수 색상 코드를 입력하세요.",
+  "confirmed": "확정",
+  "draft": "초안",
+  "cancelled": "취소됨",
   "general": "일반",
-  "notes": "Notes",
-  "createNote": "Create note",
-  "editNote": "Edit note",
-  "indicatorEmpty": "No items found",
-  "indicatorEmptyDescription": "The list is currently empty.",
-  "indicatorLoading": "Loading",
-  "indicatorError": "An error occurred",
-  "indicatorErrorDescription": "An error occurred while loading the data.",
-  "tryAgain": "Try again",
+  "notes": "노트",
+  "createNote": "노트 만들기",
+  "editNote": "노트 수정",
+  "indicatorEmpty": "항목을 찾을 수 없습니다",
+  "indicatorEmptyDescription": "목록이 비어 있습니다.",
+  "indicatorLoading": "불러오는 중",
+  "indicatorError": "오류가 발생했습니다",
+  "indicatorErrorDescription": "데이터를 불러오는 중에 오류가 발생했습니다.",
+  "tryAgain": "다시 시도",
   "refresh": "새로고침",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "아직 동기화하지 않음",
+  "lastSuccessfulSync": "마지막 동기화 성공: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "유효한 HTTP 또는 HTTPS URL을 입력하세요",
+  "sourceAlreadyExists": "이미 연결된 데이터 소스입니다.",
+  "connectionFailed": "연결 실패: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "비밀번호 표시",
+  "hidePassword": "비밀번호 숨기기",
+  "endBeforeStart": "종료 시간은 시작 시간보다 빠를 수 없습니다.",
+  "repeatUntilBeforeStart": "반복 종료일은 첫 일정 날짜보다 빠를 수 없습니다.",
+  "saveFailed": "변경 사항을 저장할 수 없습니다. 다시 시도하세요.",
+  "deleteFailed": "항목을 삭제할 수 없습니다. 다시 시도하세요.",
+  "futureAlarmRequired": "알람을 켜려면 현재 시각보다 늦은 시간을 지정하세요.",
+  "deleteAlarm": "알람 ‘{name}’ 삭제",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "알람 ‘{name}’을 삭제할까요?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "캘린더 항목 ‘{name}’ 삭제",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "캘린더 항목 ‘{name}’을 삭제할까요?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} on {date} at {time} in {location} ({status})",
+  "eventInfo": "{event}({status}), {date} {time}, {location}",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -185,13 +189,13 @@
       }
     }
   },
-  "filter": "Filter",
-  "done": "Done",
-  "inProgress": "In progress",
+  "filter": "필터",
+  "done": "완료",
+  "inProgress": "진행 중",
   "note": "노트",
   "delete": "삭제",
   "edit": "편집",
-  "deleteGroup": "Delete group {name}",
+  "deleteGroup": "그룹 ‘{name}’ 삭제",
   "@deleteGroup": {
     "placeholders": {
       "name": {
@@ -200,7 +204,7 @@
       }
     }
   },
-  "deleteGroupDescription": "Are you sure you want to delete the group {name}?",
+  "deleteGroupDescription": "그룹 ‘{name}’을 삭제할까요?",
   "@deleteGroupDescription": {
     "placeholders": {
       "name": {
@@ -209,7 +213,7 @@
       }
     }
   },
-  "groupName": "Group {name}",
+  "groupName": "그룹 ‘{name}’",
   "@groupName": {
     "placeholders": {
       "name": {
@@ -218,22 +222,22 @@
       }
     }
   },
-  "noData": "There is no data to display.",
-  "noEvents": "There are no events to display.",
-  "group": "Group",
+  "noData": "표시할 데이터가 없습니다.",
+  "noEvents": "표시할 이벤트가 없습니다.",
+  "group": "그룹",
   "search": "검색",
-  "events": "Events",
-  "past": "Past",
-  "decentralized": "Decentralized",
-  "decentralizedDescription": "The decentralized interface allows you to access your data from any decentralized server. You can use it to synchronize your data with other devices or services.",
-  "importFile": "Import file",
-  "importFileDescription": "Import a file from your device. You can import a database file from another Linwood Flow instance or a regular calendar file.",
-  "icalDescription": "The iCal interface allows you to access your data from any iCal server. It can only read data and does not support writing. You can use it to synchronize your data with other devices or services that do not support CalDAV.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
-  "resource": "Resource",
-  "editResource": "Edit resource",
-  "deleteResource": "Delete resource {name}",
+  "events": "이벤트",
+  "past": "지난 이벤트",
+  "decentralized": "분산형",
+  "decentralizedDescription": "분산형 서버의 데이터에 접근하고 다른 기기나 서비스와 동기화합니다.",
+  "importFile": "파일 가져오기",
+  "importFileDescription": "이 기기에서 다른 Linwood Flow 인스턴스의 데이터베이스 파일이나 일반 캘린더 파일을 가져올 수 있습니다.",
+  "icalDescription": "iCal 서버의 데이터를 읽고 CalDAV를 지원하지 않는 기기나 서비스와 동기화합니다. 쓰기는 지원하지 않습니다.",
+  "deviceCalendar": "기기 캘린더",
+  "deviceCalendarDescription": "이 기기의 캘린더에서 이벤트를 확인하고 관리하세요.",
+  "resource": "리소스",
+  "editResource": "리소스 수정",
+  "deleteResource": "리소스 ‘{name}’ 삭제",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Are you sure you want to delete the resource {name}?",
+  "deleteResourceDescription": "리소스 ‘{name}’을 삭제할까요?",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -251,11 +255,11 @@
       }
     }
   },
-  "priority": "Priority",
-  "assignEvent": "Assign event",
-  "noEvent": "No event",
-  "parentGroup": "Parent group",
-  "deleteUser": "Delete user {name}",
+  "priority": "우선순위",
+  "assignEvent": "이벤트 연결",
+  "noEvent": "이벤트 없음",
+  "parentGroup": "상위 그룹",
+  "deleteUser": "사용자 ‘{name}’ 삭제",
   "@deleteUser": {
     "placeholders": {
       "name": {
@@ -264,9 +268,9 @@
       }
     }
   },
-  "createUser": "Create user",
-  "editUser": "Edit user",
-  "deleteUserDescription": "Are you sure you want to delete the user {name}?",
+  "createUser": "사용자 만들기",
+  "editUser": "사용자 수정",
+  "deleteUserDescription": "사용자 ‘{name}’을 삭제할까요?",
   "@deleteUserDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Pending",
-  "removeEvent": "Remove event",
-  "event": "Event",
-  "nativeTitleBar": "네이티브 제목 표시줄",
-  "blocked": "Blocked",
-  "countEvents": "{count, plural, =0 {No events} one {1 event} other {{count} events}}",
+  "pending": "일시 미정",
+  "removeEvent": "이벤트 연결 해제",
+  "event": "이벤트",
+  "nativeTitleBar": "시스템 제목 표시줄",
+  "blocked": "바쁨으로 표시",
+  "countEvents": "{count, plural, =0{이벤트 없음} one{이벤트 1개} other{이벤트 {count}개}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,25 +294,25 @@
     }
   },
   "import": "가져오기",
-  "confirmImport": "Are you sure you want to import it?",
-  "welcome": "Welcome",
+  "confirmImport": "가져올까요?",
+  "welcome": "환영합니다",
   "url": "URL",
   "username": "사용자 이름",
   "password": "비밀번호",
   "connect": "연결",
   "data": "데이터",
-  "syncing": "Syncing",
+  "syncing": "동기화 중",
   "synced": "동기화됨",
   "error": "오류",
-  "always": "항상",
-  "noMobile": "모바일 제외",
+  "always": "항상 동기화",
+  "noMobile": "모바일 데이터 사용 시 동기화 안 함",
   "manual": "수동",
   "syncMode": "동기화 모드",
-  "todo": "Todo",
-  "appointment": "Appointment",
-  "moment": "Moment",
-  "time": "Time",
-  "deleteEvent": "Delete event {name}",
+  "todo": "할 일",
+  "appointment": "시간대가 있는 일정",
+  "moment": "시각만 지정한 일정",
+  "time": "시간",
+  "deleteEvent": "이벤트 ‘{name}’ 삭제",
   "@deleteEvent": {
     "placeholders": {
       "name": {
@@ -317,7 +321,7 @@
       }
     }
   },
-  "deleteEventDescription": "Are you sure you want to delete the event {name}?",
+  "deleteEventDescription": "이벤트 ‘{name}’을 삭제할까요?",
   "@deleteEventDescription": {
     "placeholders": {
       "name": {
@@ -326,28 +330,28 @@
       }
     }
   },
-  "createAppointment": "Create appointment",
-  "editAppointment": "Edit appointment",
-  "createMoment": "Create moment",
-  "editMoment": "Edit moment",
-  "convertToNote": "Convert to note",
-  "convertToTodo": "Convert to todo",
+  "createAppointment": "시간대가 있는 일정 만들기",
+  "editAppointment": "시간대가 있는 일정 수정",
+  "createMoment": "시각만 지정한 일정 만들기",
+  "editMoment": "시각만 지정한 일정 수정",
+  "convertToNote": "노트로 변환",
+  "convertToTodo": "할 일로 변환",
   "open": "열기",
-  "limited": "Limited",
+  "limited": "일부 기능만 지원",
   "notSet": "설정 안 됨",
-  "createPending": "Create pending",
-  "editPending": "Edit pending",
-  "convertTo": "Convert to",
-  "comingSoon": "Coming soon",
-  "notSupported": "Not supported",
-  "databaseVersion": "Database version",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
-  "restore": "Restore",
-  "markdownIsSupported": "Markdown is supported",
-  "createLabel": "Create label",
-  "editLabel": "Edit label",
-  "deleteLabel": "Delete label {name}",
+  "createPending": "일시 미정 일정 만들기",
+  "editPending": "일시 미정 일정 수정",
+  "convertTo": "변환 대상",
+  "comingSoon": "출시 예정",
+  "notSupported": "지원되지 않음",
+  "databaseVersion": "데이터베이스 버전",
+  "minimize": "최소화",
+  "maximize": "최대화",
+  "restore": "이전 크기로 복원",
+  "markdownIsSupported": "Markdown을 지원합니다",
+  "createLabel": "라벨 만들기",
+  "editLabel": "라벨 수정",
+  "deleteLabel": "라벨 ‘{name}’ 삭제",
   "@deleteLabel": {
     "placeholders": {
       "name": {
@@ -356,10 +360,10 @@
       }
     }
   },
-  "deleteLabelDescription": "Are you sure you want to delete the label {name}?",
-  "label": "레이블",
-  "startOfWeek": "Start of week",
-  "headlineNumber": "헤드라인 {number}",
+  "deleteLabelDescription": "라벨 ‘{name}’을 삭제할까요?",
+  "label": "라벨",
+  "startOfWeek": "한 주의 시작 요일",
+  "headlineNumber": "제목 {number}",
   "@headlineNumber": {
     "placeholders": {
       "number": {
@@ -373,30 +377,30 @@
   "strikethrough": "취소선",
   "code": "코드",
   "link": "링크",
-  "codeBlock": "Code block",
+  "codeBlock": "코드 블록",
   "quote": "인용",
-  "numberedList": "Numbered list",
-  "density": "밀도",
+  "numberedList": "번호 매기기 목록",
+  "density": "화면 밀도",
   "compact": "좁게",
-  "comfortable": "편안하게",
+  "comfortable": "여유롭게",
   "standard": "표준",
   "highContrast": "고대비",
-  "labels": "Labels",
+  "labels": "라벨",
   "systemLocale": "시스템 언어",
-  "notebooks": "Notebooks",
-  "createNotebook": "Create notebook",
-  "editNotebook": "Edit notebook",
+  "notebooks": "노트북",
+  "createNotebook": "노트북 만들기",
+  "editNotebook": "노트북 수정",
   "update": "업데이트",
   "currentVersion": "현재 버전",
   "checkForUpdates": "업데이트 확인",
-  "checkForUpdatesWarning": "Performing a check for updates will connect to the Flow website to get the information.",
-  "usingLatestStable": "최신 안정 버전을 사용하고 있습니다",
-  "usingLatestNightly": "최신 나이틀리 버전을 사용하고 있습니다",
+  "checkForUpdatesWarning": "업데이트를 확인하면 Flow 웹사이트에 연결하여 버전 정보를 가져옵니다.",
+  "usingLatestStable": "최신 안정 버전을 사용 중입니다",
+  "usingLatestNightly": "최신 나이틀리 버전을 사용 중입니다",
   "updateNow": "지금 업데이트",
-  "stable": "안정",
-  "nightly": "나이틀리",
-  "updateAvailable": "업데이트 가능",
-  "countItems": "{count, plural, =0 {No items} one {1 item} other {{count} items}}",
+  "stable": "안정 버전",
+  "nightly": "나이틀리 버전",
+  "updateAvailable": "업데이트가 있습니다",
+  "countItems": "{count, plural, =0{항목 없음} one{항목 1개} other{항목 {count}개}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -405,15 +409,43 @@
       }
     }
   },
-  "systemTheme": "System theme",
+  "systemTheme": "시스템 테마",
   "desktop": "데스크톱",
   "restoreSettingsFromFile": "파일에서 설정 복원",
   "exportSettingsToFile": "설정을 파일로 내보내기",
-  "alarm": "Alarm",
-  "enabled": "Enabled",
-  "countdown": "Countdown",
-  "unlink": "Unlink",
-  "removeSource": "Remove source {name}",
+  "reminders": "알림",
+  "defaultReminders": "새 일정의 기본 알림",
+  "atStart": "시작할 때",
+  "minutesBefore": "{count, plural, =1{1분 전} other{{count}분 전}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{1시간 전} other{{count}시간 전}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{1일 전} other{{count}일 전}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "캘린더 알림을 업데이트할 수 없습니다. 알림 및 알람 권한을 확인하세요.",
+  "alarm": "알람",
+  "enabled": "사용 설정됨",
+  "countdown": "카운트다운",
+  "unlink": "연결 해제",
+  "removeSource": "데이터 소스 ‘{name}’ 삭제",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Flow에서 ‘{name}’을 삭제할까요? 해당 계정 설정과 저장된 로그인 정보도 삭제됩니다.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "There are no alarms to display.",
-  "allDay": "All day",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "noAlarms": "표시할 알람이 없습니다.",
+  "allDay": "하루 종일",
+  "repeat": "반복",
+  "repeatFrequency": "반복 주기",
+  "repeatInterval": "반복 간격",
+  "repeatIntervalHelper": "지정한 주기 간격으로 반복합니다",
+  "repeatDaily": "매일",
+  "repeatWeekly": "매주",
+  "repeatMonthly": "매월",
+  "repeatYearly": "매년",
+  "repeatWeekdays": "요일",
+  "repeatMonthDays": "매월 반복할 날짜",
+  "repeatOccurrences": "반복 횟수(선택 사항)",
+  "repeatOccurrencesHelper": "비워 두면 횟수 제한 없이 반복합니다",
+  "repeatUntil": "종료일(선택 사항)"
 }

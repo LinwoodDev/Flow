@@ -1,13 +1,15 @@
 {
-  "downloads": "Stahování",
+  "guides": "Návody",
+  "introduction": "Úvod",
+  "downloads": "Ke stažení",
   "community": "Komunita",
   "home": "Domů",
   "branding": "Značka",
   "changelog": "Seznam změn",
-  "contributing": "Přispěje",
+  "contributing": "Jak přispět",
   "code_of_conduct": "Kodex chování",
   "faq": "Nejčastější dotazy",
   "versions": "Verze",
-  "nightly": "Noční",
-  "privacy_policy": "Zásady ochrany soukromí"
+  "privacy_policy": "Ochrana osobních údajů",
+  "nightly_builds": "Noční sestavení"
 }

@@ -1,13 +1,15 @@
 {
-  "downloads": "Downloads",
-  "community": "Community",
+  "guides": "Guies",
+  "introduction": "Introducció",
+  "downloads": "Baixades",
+  "community": "Comunitat",
   "home": "Inici",
-  "branding": "Branding",
+  "branding": "Identitat visual",
   "changelog": "Registre de canvis",
-  "contributing": "Contributing",
-  "code_of_conduct": "Code of conduct",
-  "faq": "FAQ",
+  "contributing": "Com hi pots contribuir",
+  "code_of_conduct": "Codi de conducta",
+  "faq": "Preguntes freqüents",
   "versions": "Versions",
-  "nightly": "Nightly",
-  "privacy_policy": "Política de privacitat"
+  "privacy_policy": "Política de privacitat",
+  "nightly_builds": "Versions de desenvolupament"
 }

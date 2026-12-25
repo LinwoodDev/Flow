@@ -1,26 +1,26 @@
 ---
-title: Sıkça Sorulan Sorular
+title: Sık sorulan sorular
 ---
 
-Daha sık sorulan soruları görüntüleyin…
+Sık sorulan bazı soruların yanıtlarını burada bulabilirsiniz.
 
 ## Web
 
-### Web sürümünü nasıl yükleyebilirim?
+### Web sürümünü nasıl yüklerim?
 
-Başlık çubuğundaki yükle düğmesine tıklayarak web sürümünü yükleyebilirsiniz.
-Ardından bu uygulamayı çevrimdışı kullanabilirsiniz.
+Başlık çubuğundaki yükleme düğmesine tıklayın.
+Ardından uygulamayı çevrimdışı kullanabilirsiniz.
 
-### Flow does not load on Brave
+### Flow, Brave tarayıcısında yüklenmiyor
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Brave Kalkanları ayarlarında parmak izi almayı engellemek için agresif modu seçtiyseniz standart moda geçin veya yalnızca parmak izi engellemeyi açın.
+Ayarı değiştirmek için adres çubuğundaki kalkan simgesine tıklayın.
+Tarayıcınızı en son sürüme güncellemeyi deneyin.
 
 ## Mobil
 
-### iOS support
+### iOS desteği
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Flow, iOS için önizleme sürümü olarak sunuluyor. [Buradan indirin](https://flow.linwood.dev/downloads/ios). [Neden App Store’da yok?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

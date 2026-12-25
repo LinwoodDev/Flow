@@ -1,15 +1,15 @@
 {
   "dashboard": "لوحة التحكم",
-  "translate": "ترجم",
+  "translate": "ترجمة",
   "calendar": "التقويم",
   "resources": "الموارد",
   "users": "المستخدمون",
   "user": "المستخدم",
-  "sources": "المصادر",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sources": "مصادر البيانات",
+  "sourceNameHint": "اختياري، مثل تقويم العمل",
+  "readOnly": "للقراءة فقط",
+  "readOnlySourceDescription": "هذا المصدر للقراءة فقط. يمكنك عرض بياناته، لكن لا يمكنك إضافة عناصر أو تعديلها أو حذفها.",
+  "storedItems": "{count, plural, =0{لا توجد عناصر محفوظة} =1{عنصر واحد محفوظ} two{عنصران محفوظان} few{{count} عناصر محفوظة} many{{count} عنصرًا محفوظًا} other{{count} عنصر محفوظ}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,93 +17,97 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "يشمل العدد البيانات المحفوظة على هذا الجهاز فقط. يُحسب كل إدخال متكرر في التقويم مرة واحدة. لتحديث المصادر المتصلة، ابدأ المزامنة.",
+  "sourceCountsUnavailable": "يتعذر معرفة عدد العناصر",
+  "calendarEntries": "إدخالات التقويم",
+  "syncNow": "المزامنة الآن",
+  "sourcesDescription": "اختر مكان حفظ بياناتك وحافظ على تحديث التقويمات المتصلة.",
+  "connectedSources": "المصادر المتصلة",
+  "noConnectedSources": "لا توجد مصادر متصلة بعد",
+  "noConnectedSourcesDescription": "اربط تقويمًا للمزامنة مع جهاز آخر أو خدمة أخرى. يمكنك دائمًا الوصول إلى بياناتك المحلية من هنا.",
+  "localSourceDescription": "البيانات المحفوظة على هذا الجهاز. افتح هذا المصدر لتصدير قاعدة البيانات أو الاطلاع على تفاصيل التخزين.",
+  "sourceDetails": "تفاصيل المصدر",
+  "sourceType": "نوع المصدر",
+  "sourceBehavior": "آلية عمل هذا المصدر",
+  "allDeviceCalendars": "كل التقويمات التي يمكن الوصول إليها على هذا الجهاز",
+  "selectedCalendars": "معرّفات التقويمات المحددة",
   "settings": "الإعدادات",
   "create": "إنشاء",
   "information": "معلومات",
-  "source": "المصدر",
+  "source": "مصدر البيانات",
   "license": "الترخيص",
-  "thirdPartyLicenses": "تراخيص الطرف الثالث",
+  "thirdPartyLicenses": "تراخيص الجهات الخارجية",
   "documentation": "الوثائق",
   "privacyPolicy": "سياسة الخصوصية",
-  "imprint": "بصمة",
+  "imprint": "بيانات الناشر",
   "releaseNotes": "ملاحظات الإصدار",
-  "changelog": "تغيير",
-  "legal": "قانوني",
+  "changelog": "سجل التغييرات",
+  "legal": "معلومات قانونية",
   "personalization": "التخصيص",
   "design": "تصميم",
   "language": "اللغة",
   "theme": "السمة",
   "classic": "كلاسيكي",
-  "systemDefault": "النظام الافتراضي",
+  "systemDefault": "الإعداد التلقائي للنظام",
   "light": "فاتح",
   "dark": "داكن",
   "createResource": "إنشاء مورد",
   "cancel": "إلغاء",
   "name": "الاسم",
   "description": "الوصف",
-  "start": "ابدأ",
+  "start": "البدء",
   "next": "التالي",
   "skip": "تخطي",
   "back": "الرجوع",
   "today": "اليوم",
   "groups": "المجموعات",
   "createGroup": "إنشاء مجموعة",
-  "editGroup": "تحرير المجموعة",
+  "editGroup": "تعديل المجموعة",
   "list": "قائمة",
   "day": "يوم",
   "week": "أسبوع",
   "month": "شهر",
   "version": "الإصدار",
   "intro": "مقدمة",
-  "caldavDescription": "تتيح لك واجهة CalDAV الوصول إلى بياناتك من أي خادم CalDAV. يحتوي على دعم محدود و فقط الوظائف الأساسية مدعومة. يمكنك استخدامه لمزامنة بياناتك مع الأجهزة أو الخدمات الأخرى.",
-  "webdavDescription": "تتيح لك واجهة WebDAV الوصول إلى بياناتك من أي خادم WebDAV. إنها الملفات والدلائل لتخزين البيانات. يمكنك استخدامها لمزامنة بياناتك مع الأجهزة أو الخدمات الأخرى.",
-  "server": "خادم",
-  "serverDescription": "مزامنة بياناتك مع خادم لينود الأصلي. ينصح هذا للمستخدمين الذين يريدون استضافة بياناتهم ذاتيا.",
-  "googleDescription": "قم بمزامنة بياناتك مع جوجل. وهذا ينصح للمستخدمين الذين يريدون استخدام حساب جوجل للوصول إلى بياناتهم. ليست كل الميزات متوفرة مع هذا الخيار.",
-  "microsoftDescription": "قم بمزامنة بياناتك مع مايكروسوفت. ينصح هذا للمستخدمين الذين يريدون استخدام حساب مايكروسوفت للوصول إلى بياناتهم. ليست كل الميزات متوفرة مع هذا الخيار.",
-  "addSource": "إضافة مصدر",
+  "caldavDescription": "يمكنك الوصول إلى بياناتك على خادم CalDAV ومزامنتها مع أجهزة أو خدمات أخرى. تتوفر الوظائف الأساسية فقط.",
+  "webdavDescription": "يمكنك حفظ بياناتك في ملفات ومجلدات على خادم WebDAV ومزامنتها مع أجهزة أو خدمات أخرى.",
+  "server": "الخادم",
+  "serverDescription": "زامن بياناتك مع خادم Linwood Flow. نوصي بهذا الخيار إذا كنت تريد استضافة بياناتك بنفسك.",
+  "googleDescription": "استخدم حساب Google للوصول إلى بياناتك ومزامنتها مع Google. بعض الميزات غير متاحة.",
+  "microsoftDescription": "استخدم حساب Microsoft للوصول إلى بياناتك ومزامنتها مع Microsoft. بعض الميزات غير متاحة.",
+  "addSource": "إضافة مصدر بيانات",
   "local": "محلي",
-  "close": "أغلق",
+  "close": "إغلاق",
   "unknown": "غير معروف",
-  "loading": "جاري التحميل",
+  "loading": "جارٍ التحميل",
   "export": "تصدير",
   "createEvent": "إنشاء حدث",
   "save": "حفظ",
   "allSources": "جميع المصادر",
-  "editEvent": "تحرير الحدث",
-  "end": "نهاية",
+  "editEvent": "تعديل الحدث",
+  "end": "الانتهاء",
   "location": "الموقع",
   "status": "الحالة",
+  "color": "اللون",
+  "defaultColor": "اللون الافتراضي",
+  "colorHex": "رمز اللون السداسي عشري",
+  "invalidColorHex": "أدخل رمز لون من ست خانات بالنظام السداسي عشري، مثل ‎#4CAF50‎.",
   "confirmed": "مؤكد",
   "draft": "مسودة",
-  "cancelled": "ملغاة",
+  "cancelled": "ملغى",
   "general": "عام",
-  "notes": "الحواشي",
+  "notes": "الملاحظات",
   "createNote": "إنشاء ملاحظة",
   "editNote": "تعديل الملاحظة",
   "indicatorEmpty": "لم يتم العثور على عناصر",
-  "indicatorEmptyDescription": "القائمة فارغة حاليا.",
-  "indicatorLoading": "جاري التحميل",
+  "indicatorEmptyDescription": "القائمة فارغة حاليًا.",
+  "indicatorLoading": "جارٍ التحميل",
   "indicatorError": "حدث خطأ",
   "indicatorErrorDescription": "حدث خطأ أثناء تحميل البيانات.",
-  "tryAgain": "حاول مرة أخرى",
+  "tryAgain": "إعادة المحاولة",
   "refresh": "تحديث",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "لم تتم المزامنة بعد",
+  "lastSuccessfulSync": "آخر مزامنة ناجحة: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "أدخل عنوان URL صالحًا يبدأ بـ HTTP أو HTTPS",
+  "sourceAlreadyExists": "هذا المصدر متصل بالفعل.",
+  "connectionFailed": "تعذر الاتصال: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "إظهار كلمة المرور",
+  "hidePassword": "إخفاء كلمة المرور",
+  "endBeforeStart": "لا يمكن أن يسبق وقت الانتهاء وقت البدء.",
+  "repeatUntilBeforeStart": "لا يمكن أن ينتهي التكرار قبل الموعد الأول.",
+  "saveFailed": "تعذر حفظ التغييرات. حاول مرة أخرى.",
+  "deleteFailed": "تعذر حذف العنصر. حاول مرة أخرى.",
+  "futureAlarmRequired": "لتفعيل المنبّه، اختر وقتًا لاحقًا للوقت الحالي.",
+  "deleteAlarm": "حذف المنبّه «{name}»",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "هل تريد بالتأكيد حذف المنبّه «{name}»؟",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "حذف «{name}» من التقويم",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "هل تريد بالتأكيد حذف «{name}» من التقويم؟",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} في {date} في {time} في {location} ({status})",
+  "eventInfo": "{event} يوم {date} الساعة {time} في {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -186,12 +190,12 @@
     }
   },
   "filter": "تصفية",
-  "done": "تم",
-  "inProgress": "قيد التقدم",
+  "done": "مكتمل",
+  "inProgress": "قيد التنفيذ",
   "note": "ملاحظة",
   "delete": "حذف",
-  "edit": "تحرير",
-  "deleteGroup": "حذف المجموعة {name}",
+  "edit": "تعديل",
+  "deleteGroup": "حذف المجموعة «{name}»",
   "@deleteGroup": {
     "placeholders": {
       "name": {
@@ -200,7 +204,7 @@
       }
     }
   },
-  "deleteGroupDescription": "هل أنت متأكد من أنك تريد حذف المجموعة {name}؟",
+  "deleteGroupDescription": "هل تريد بالتأكيد حذف المجموعة «{name}»؟",
   "@deleteGroupDescription": {
     "placeholders": {
       "name": {
@@ -209,7 +213,7 @@
       }
     }
   },
-  "groupName": "مجموعة {name}",
+  "groupName": "مجموعة «{name}»",
   "@groupName": {
     "placeholders": {
       "name": {
@@ -224,16 +228,16 @@
   "search": "البحث",
   "events": "الأحداث",
   "past": "الماضي",
-  "decentralized": "لامركزية",
-  "decentralizedDescription": "تتيح لك الواجهة اللامركزية الوصول إلى بياناتك من أي خادم لامركزي. يمكنك استخدامه لمزامنة بياناتك مع الأجهزة أو الخدمات الأخرى.",
+  "decentralized": "لامركزي",
+  "decentralizedDescription": "يمكنك الوصول إلى بياناتك على خادم لامركزي ومزامنتها مع أجهزة أو خدمات أخرى.",
   "importFile": "استيراد ملف",
-  "importFileDescription": "استيراد ملف من جهازك. يمكنك استيراد ملف قاعدة بيانات من نموذج لينود آخر أو ملف تقويم عادي.",
-  "icalDescription": "واجهة iCal تسمح لك بالوصول إلى بياناتك من أي خادم iCal. يمكنها فقط قراءة البيانات ولا تدعم الكتابة. يمكنك استخدامه لمزامنة بياناتك مع الأجهزة الأخرى أو الخدمات التي لا تدعم CalDAV.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
-  "resource": "المورد",
+  "importFileDescription": "استورد ملفًا من جهازك. يمكنك اختيار ملف قاعدة بيانات من نسخة أخرى من Linwood Flow أو ملف تقويم عادي.",
+  "icalDescription": "يمكنك قراءة البيانات من خادم iCal ومزامنتها مع الأجهزة أو الخدمات التي لا تدعم CalDAV. لا يمكنك كتابة البيانات على الخادم.",
+  "deviceCalendar": "تقويم الجهاز",
+  "deviceCalendarDescription": "عرض الأحداث وإدارتها في تقويمات هذا الجهاز.",
+  "resource": "مورد",
   "editResource": "تعديل المورد",
-  "deleteResource": "حذف المورد {name}",
+  "deleteResource": "حذف المورد «{name}»",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "هل أنت متأكد من أنك تريد حذف المورد {name}؟",
+  "deleteResourceDescription": "هل تريد بالتأكيد حذف المورد «{name}»؟",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -252,10 +256,10 @@
     }
   },
   "priority": "الأولوية",
-  "assignEvent": "تعيين الحدث",
+  "assignEvent": "ربط بحدث",
   "noEvent": "لا يوجد حدث",
-  "parentGroup": "المجموعة الأصل",
-  "deleteUser": "حذف المستخدم {name}",
+  "parentGroup": "المجموعة الرئيسية",
+  "deleteUser": "حذف المستخدم «{name}»",
   "@deleteUser": {
     "placeholders": {
       "name": {
@@ -265,8 +269,8 @@
     }
   },
   "createUser": "إنشاء مستخدم",
-  "editUser": "تحرير المستخدم",
-  "deleteUserDescription": "هل أنت متأكد من أنك تريد حذف المستخدم {name}؟",
+  "editUser": "تعديل المستخدم",
+  "deleteUserDescription": "هل تريد بالتأكيد حذف المستخدم «{name}»؟",
   "@deleteUserDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "معلق",
-  "removeEvent": "إزالة الحدث",
-  "event": "الحدث",
-  "nativeTitleBar": "شريط العنوان الأصلي",
-  "blocked": "محظور",
-  "countEvents": "{count, plural, =0 {لا أحداث} one {حدث واحد} other {{count} أحداث}}",
+  "pending": "غير مجدول",
+  "removeEvent": "إلغاء ربط الحدث",
+  "event": "حدث",
+  "nativeTitleBar": "شريط عنوان النظام",
+  "blocked": "إظهار الوقت كمشغول",
+  "countEvents": "{count, plural, =0{لا توجد أحداث} one{حدث واحد} two{حدثان} few{{count} أحداث} many{{count} حدثًا} other{{count} حدث}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,25 +294,25 @@
     }
   },
   "import": "استيراد",
-  "confirmImport": "هل أنت متأكد من أنك تريد استيرادها؟",
-  "welcome": "مرحبا بك",
-  "url": "الرابط",
+  "confirmImport": "هل تريد بالتأكيد استيراد هذه البيانات؟",
+  "welcome": "مرحبًا بك",
+  "url": "عنوان URL",
   "username": "اسم المستخدم",
   "password": "كلمة المرور",
-  "connect": "الاتصال",
+  "connect": "اتصال",
   "data": "البيانات",
-  "syncing": "مزامنة",
-  "synced": "مزامنة",
+  "syncing": "جارٍ إجراء المزامنة",
+  "synced": "تمت المزامنة",
   "error": "خطأ",
-  "always": "دائما",
-  "noMobile": "لا يوجد هاتف",
-  "manual": "دليل",
+  "always": "دائمًا",
+  "noMobile": "باستثناء عند استخدام بيانات الهاتف",
+  "manual": "يدوي",
   "syncMode": "وضع المزامنة",
-  "todo": "Todo",
-  "appointment": "تعيين",
-  "moment": "لحظة",
+  "todo": "مهمة",
+  "appointment": "موعد",
+  "moment": "نقطة زمنية",
   "time": "الوقت",
-  "deleteEvent": "حذف الحدث {name}",
+  "deleteEvent": "حذف الحدث «{name}»",
   "@deleteEvent": {
     "placeholders": {
       "name": {
@@ -317,7 +321,7 @@
       }
     }
   },
-  "deleteEventDescription": "هل أنت متأكد من أنك تريد حذف الحدث {name}؟",
+  "deleteEventDescription": "هل تريد بالتأكيد حذف الحدث «{name}»؟",
   "@deleteEventDescription": {
     "placeholders": {
       "name": {
@@ -328,26 +332,26 @@
   },
   "createAppointment": "إنشاء موعد",
   "editAppointment": "تعديل الموعد",
-  "createMoment": "إنشاء لحظة",
-  "editMoment": "تحرير اللحظة",
+  "createMoment": "إضافة نقطة زمنية",
+  "editMoment": "تعديل النقطة الزمنية",
   "convertToNote": "تحويل إلى ملاحظة",
   "convertToTodo": "تحويل إلى مهمة",
   "open": "فتح",
-  "limited": "محدود",
-  "notSet": "لم يتم تعيينه",
-  "createPending": "إنشاء معلق",
-  "editPending": "تحرير معلق",
+  "limited": "دعم محدود",
+  "notSet": "غير محدد",
+  "createPending": "إنشاء إدخال غير مجدول",
+  "editPending": "تعديل إدخال غير مجدول",
   "convertTo": "تحويل إلى",
-  "comingSoon": "قريباً",
+  "comingSoon": "قريبًا",
   "notSupported": "غير مدعوم",
   "databaseVersion": "إصدار قاعدة البيانات",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
-  "restore": "إستعادة",
-  "markdownIsSupported": "Markdown مدعوم",
+  "minimize": "تصغير",
+  "maximize": "تكبير",
+  "restore": "استعادة",
+  "markdownIsSupported": "يدعم تنسيق Markdown",
   "createLabel": "إنشاء تسمية",
   "editLabel": "تعديل التسمية",
-  "deleteLabel": "حذف التسمية {name}",
+  "deleteLabel": "حذف التسمية «{name}»",
   "@deleteLabel": {
     "placeholders": {
       "name": {
@@ -356,10 +360,10 @@
       }
     }
   },
-  "deleteLabelDescription": "هل أنت متأكد من أنك تريد حذف التسمية {name}؟",
+  "deleteLabelDescription": "هل تريد بالتأكيد حذف التسمية «{name}»؟",
   "label": "تسمية",
   "startOfWeek": "بداية الأسبوع",
-  "headlineNumber": "العنوان {number}",
+  "headlineNumber": "عنوان {number}",
   "@headlineNumber": {
     "placeholders": {
       "number": {
@@ -368,35 +372,35 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
-  "strikethrough": "ضربة",
-  "code": "الكود",
+  "bold": "عريض",
+  "italic": "مائل",
+  "strikethrough": "يتوسطه خط",
+  "code": "شفرة برمجية",
   "link": "رابط",
-  "codeBlock": "كتلة التعليمات البرمجية",
+  "codeBlock": "كتلة برمجية",
   "quote": "اقتباس",
-  "numberedList": "قائمة مرقمة",
-  "density": "الكثافة",
-  "compact": "مدمج",
+  "numberedList": "قائمة مرقّمة",
+  "density": "كثافة العرض",
+  "compact": "مضغوط",
   "comfortable": "مريح",
   "standard": "قياسي",
-  "highContrast": "تباين عالي",
+  "highContrast": "تباين عالٍ",
   "labels": "التسميات",
-  "systemLocale": "محلي النظام",
-  "notebooks": "الحواشي",
+  "systemLocale": "لغة النظام",
+  "notebooks": "دفاتر الملاحظات",
   "createNotebook": "إنشاء دفتر ملاحظات",
-  "editNotebook": "تحرير دفتر الملاحظات",
+  "editNotebook": "تعديل دفتر الملاحظات",
   "update": "تحديث",
   "currentVersion": "الإصدار الحالي",
   "checkForUpdates": "التحقق من وجود تحديثات",
-  "checkForUpdatesWarning": "إجراء التحقق من التحديثات سوف يتصل بموقع التدفق للحصول على المعلومات.",
-  "usingLatestStable": "أنت تستخدم أحدث إصدار مستقر",
-  "usingLatestNightly": "أنت تستخدم أحدث إصدار ليلي",
+  "checkForUpdatesWarning": "عند التحقق من وجود تحديثات، يتصل التطبيق بموقع Flow للحصول على معلومات الإصدار.",
+  "usingLatestStable": "تستخدم أحدث إصدار مستقر",
+  "usingLatestNightly": "تستخدم أحدث إصدار ليلي",
   "updateNow": "التحديث الآن",
-  "stable": "اسطبل",
-  "nightly": "ليلي",
-  "updateAvailable": "التحديث متاح",
-  "countItems": "{count, plural, =0 {لا توجد عناصر} one {عنصر واحد} other {{count} عناصر}}",
+  "stable": "إصدار مستقر",
+  "nightly": "إصدار ليلي",
+  "updateAvailable": "يتوفر تحديث",
+  "countItems": "{count, plural, =0{لا توجد عناصر} one{عنصر واحد} two{عنصران} few{{count} عناصر} many{{count} عنصرًا} other{{count} عنصر}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -407,13 +411,41 @@
   },
   "systemTheme": "سمة النظام",
   "desktop": "سطح المكتب",
-  "restoreSettingsFromFile": "استعادة الإعدادات من الملف",
+  "restoreSettingsFromFile": "استعادة الإعدادات من ملف",
   "exportSettingsToFile": "تصدير الإعدادات إلى ملف",
-  "alarm": "Alarm",
-  "enabled": "تمكين",
+  "reminders": "التذكيرات",
+  "defaultReminders": "التذكيرات الافتراضية لإدخالات التقويم الجديدة",
+  "atStart": "عند البدء",
+  "minutesBefore": "{count, plural, =1{قبل دقيقة واحدة} two{قبل دقيقتين} few{قبل {count} دقائق} many{قبل {count} دقيقة} other{قبل {count} دقيقة}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{قبل ساعة واحدة} two{قبل ساعتين} few{قبل {count} ساعات} many{قبل {count} ساعة} other{قبل {count} ساعة}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{قبل يوم واحد} two{قبل يومين} few{قبل {count} أيام} many{قبل {count} يومًا} other{قبل {count} يوم}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "تعذر تحديث إشعارات التقويم. تحقق من أذونات الإشعارات والمنبّهات.",
+  "alarm": "منبّه",
+  "enabled": "مفعّل",
   "countdown": "العد التنازلي",
-  "unlink": "إلغاء الارتباط",
-  "removeSource": "Remove source {name}",
+  "unlink": "إلغاء الربط",
+  "removeSource": "إزالة المصدر «{name}»",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "هل تريد إزالة «{name}» من Flow؟ ستُحذف إعدادات الحساب وبيانات تسجيل الدخول المحفوظة لهذا المصدر.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "لا يوجد تنبيهات لعرضها.",
+  "noAlarms": "لا توجد منبّهات لعرضها.",
   "allDay": "طوال اليوم",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeat": "تكرار",
+  "repeatFrequency": "وتيرة التكرار",
+  "repeatInterval": "الفاصل بين التكرارات",
+  "repeatIntervalHelper": "التكرار بعد العدد المحدد من الفترات",
+  "repeatDaily": "يوميًا",
+  "repeatWeekly": "أسبوعيًا",
+  "repeatMonthly": "شهريًا",
+  "repeatYearly": "سنويًا",
+  "repeatWeekdays": "أيام الأسبوع",
+  "repeatMonthDays": "أيام الشهر",
+  "repeatOccurrences": "عدد مرات التكرار (اختياري)",
+  "repeatOccurrencesHelper": "اترك الحقل فارغًا للتكرار بلا حد أقصى",
+  "repeatUntil": "حتى تاريخ (اختياري)"
 }

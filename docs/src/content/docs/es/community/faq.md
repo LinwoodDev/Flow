@@ -2,25 +2,25 @@
 title: Preguntas frecuentes
 ---
 
-He aquí algunas preguntas frecuentes.
+Aquí encontrarás respuestas a algunas preguntas frecuentes.
 
 ## Web
 
 ### ¿Cómo instalo la versión web?
 
-Puede instalar la versión web haciendo clic en el botón instalar en la barra de título.
-Después puedes usar esta aplicación sin conexión.
+Para instalar la versión web, haz clic en el botón de instalación de la barra de título.
+Después podrás usar la aplicación sin conexión.
 
-### Flow does not load on Brave
+### Flow no se carga en Brave
 
-Los usuarios que han configurado el escudo 'Bloquear la huella dactilar' a Agresivo, necesitan cambiarlo a 'Estándar' o simplemente 'Bloquear la huella dactilar'.
-Haga clic en el icono de escudo en la barra de direcciones para cambiar la configuración.
-Intenta actualizar tu navegador a la última versión.
+Si en los escudos de Brave has configurado el bloqueo de la identificación por huella digital en modo agresivo, cambia al modo estándar o activa la opción básica de bloqueo.
+Haz clic en el icono del escudo en la barra de direcciones para cambiar este ajuste.
+Prueba a actualizar el navegador a la última versión.
 
-## Móvil
+## Dispositivos móviles
 
-### iOS support
+### Compatibilidad con iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Flow está disponible para iOS en una versión preliminar. [Descárgala aquí](https://flow.linwood.dev/downloads/ios). [¿Por qué no está en el App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

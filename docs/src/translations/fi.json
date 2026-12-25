@@ -1,13 +1,15 @@
 {
+  "guides": "Oppaat",
+  "introduction": "Johdanto",
   "downloads": "Lataukset",
   "community": "Yhteisö",
-  "home": "Koti",
-  "branding": "Brändi",
+  "home": "Etusivu",
+  "branding": "Visuaalinen ilme",
   "changelog": "Muutosloki",
   "contributing": "Osallistuminen",
-  "code_of_conduct": "Käytännesäännöt ja -säännöt",
+  "code_of_conduct": "Käytännesäännöt",
   "faq": "UKK",
   "versions": "Versiot",
-  "nightly": "Yöllä",
-  "privacy_policy": "Yksityisyyden suoja"
+  "privacy_policy": "Tietosuojaseloste",
+  "nightly_builds": "Yöversiot"
 }

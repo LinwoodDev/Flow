@@ -3,69 +3,60 @@ title: Datenschutzerklärung
 tableOfContents: false
 ---
 
-Dies ist die Datenschutzerklärung der App. Bitte lesen Sie es sorgfältig.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Dies ist die Datenschutzerklärung für die App. Bitte lies sie sorgfältig durch.
+[Zur Datenschutzerklärung der Website](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor hat die Flow-App als Open Source App entwickelt. Dieser SERVICE wird von CodeDoctor kostenlos zur Verfügung gestellt und ist so konzipiert, wie er ist.
+CodeDoctor hat Flow als Open-Source-App entwickelt. CodeDoctor stellt diesen Dienst kostenlos in seiner vorliegenden Form bereit.
 
-Diese Seite wird verwendet, um Besucher über meine Richtlinien mit der Sammlung zu informieren, Nutzung und Weitergabe persönlicher Informationen, wenn jemand sich für die Nutzung meines Dienstes entschieden hat.
+Auf dieser Seite erfährst du, wie ich personenbezogene Daten erhebe, nutze und weitergebe, wenn du meinen Dienst nutzt.
 
-Wenn Sie sich für die Nutzung meines Dienstes entscheiden, stimmen Sie der Erhebung und Nutzung von Informationen in Bezug auf diese Richtlinie zu. Die persönlichen Daten, die ich erfasse, werden für die Bereitstellung und Verbesserung des
-Dienstes verwendet. Ich werde Ihre Informationen nicht verwenden oder an Dritte weitergeben, außer wie in dieser Datenschutzerklärung beschrieben.
+Mit der Nutzung meines Dienstes stimmst du der Erhebung und Verwendung von Informationen gemäß dieser Erklärung zu. Ich verwende die von mir erhobenen personenbezogenen Daten, um den Dienst bereitzustellen und zu verbessern. Ich verwende deine Daten und gebe sie an andere nur so weiter, wie in dieser Datenschutzerklärung beschrieben.
 
-Die in dieser Datenschutzerklärung verwendeten Begriffe haben die gleiche Bedeutung wie in unseren Nutzungsbedingungen, , die bei Flow erreichbar ist, sofern in dieser Datenschutzrichtlinie nicht anders definiert ist.
+Sofern hier nichts anderes angegeben ist, haben die Begriffe in dieser Datenschutzerklärung dieselbe Bedeutung wie in den Nutzungsbedingungen, die du in Flow findest.
 
-**Informationssammlung und -nutzung**
+**Erhebung und Verwendung von Daten**
 
-Für eine bessere Erfahrung bei der Nutzung unseres Services kann ich von Ihnen verlangen, dass Sie uns bestimmte personenbezogene Daten zur Verfügung stellen. Die von mir angeforderten Informationen werden auf Ihrem Gerät gespeichert und
-wird von mir in keiner Weise gesammelt.
+Um die Nutzung des Dienstes zu verbessern, kann ich dich bitten, bestimmte personenbezogene Daten anzugeben. Diese Angaben bleiben auf deinem Gerät und werden von mir in keiner Weise erhoben.
 
-Die App nutzt Dienste von Dritten, die möglicherweise Informationen sammeln, um Sie zu identifizieren.
+Die App nutzt Dienste Dritter, die möglicherweise Daten erheben, anhand derer du identifiziert werden kannst.
 
-Link zur Datenschutzrichtlinie von Drittanbietern, die von der App verwendet werden
+Datenschutzerklärung des von der App genutzten Drittanbieters
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
 **Cookies**
 
-Cookies sind Dateien mit einer geringen Datenmenge, die häufig als anonyme eindeutige Identifikatoren verwendet werden. Diese werden von den Webseiten, die Sie besuchen und auf dem
-internen Speicher Ihres Geräts gespeichert werden, an Ihren Browser gesendet.
+Cookies sind kleine Dateien, die häufig als anonyme, eindeutige Kennungen dienen. Die von dir besuchten Websites senden sie an deinen Browser, der sie im internen Speicher deines Geräts ablegt.
 
-Dieser Service verwendet diese „Cookies“ nicht explizit. Die App kann jedoch den Code und die Bibliotheken von Drittanbietern verwenden, die „Cookies“ verwenden, um Informationen zu sammeln und ihre Dienste zu verbessern. Sie haben die Option
-, diese Cookies zu akzeptieren oder abzulehnen und zu wissen, wann ein Cookie an Ihr Gerät gesendet wird. Wenn Sie sich entscheiden, unsere Cookies abzulehnen, können Sie einige Bereiche dieses Services nicht nutzen.
+Dieser Dienst verwendet selbst keine Cookies. Die App kann jedoch Code und Bibliotheken von Drittanbietern enthalten, die mithilfe von Cookies Informationen sammeln und ihre Dienste verbessern. Du kannst diese Cookies annehmen oder ablehnen und dich informieren lassen, wenn ein Cookie an dein Gerät gesendet wird. Wenn du Cookies ablehnst, kannst du möglicherweise Teile dieses Dienstes nicht nutzen.
 
-**Diensteanbieter**
+**Dienstleister**
 
-Ich kann aus folgenden Gründen Drittunternehmen und Einzelpersonen beschäftigen:
+Ich kann Unternehmen und Einzelpersonen mit folgenden Aufgaben beauftragen.
 
-- Um unseren Service zu erleichtern;
-- Den Service in unserem Namen erbringen;
-- Dienstebezogene Dienste durchführen; oder
-- Um uns bei der Analyse der Nutzung unseres Services zu unterstützen.
+* Den Betrieb unseres Dienstes erleichtern
+* Den Dienst in unserem Namen bereitstellen
+* Dienstleistungen im Zusammenhang mit unserem Angebot erbringen
+* Uns bei der Analyse der Nutzung unseres Dienstes unterstützen
 
-Ich möchte die Nutzer dieses Dienstes darüber informieren, dass diese Dritten Zugriff auf Ihre persönlichen Daten haben. Der Grund dafür ist, die ihnen zugewiesenen Aufgaben in unserem Namen auszuführen. Sie sind jedoch
-verpflichtet, die Informationen nicht für andere Zwecke offen zu legen oder zu verwenden.
+Diese Dritten haben Zugriff auf deine personenbezogenen Daten. Sie benötigen diesen Zugriff, um die ihnen übertragenen Aufgaben in unserem Namen zu erfüllen. Sie sind verpflichtet, die Daten weder weiterzugeben noch für andere Zwecke zu verwenden.
 
-**Security**
+**Sicherheit**
 
-Ich schätze Ihr Vertrauen, uns Ihre persönlichen Daten zur Verfügung zu stellen, daher bemühen wir uns, kommerziell akzeptable Schutzmittel einzusetzen. Aber denken Sie daran, dass keine Übertragungsmethode über das Internet
-oder Methode der elektronischen Speicherung ist 100% sicher und zuverlässig, und ich kann seine absolute Sicherheit nicht garantieren.
+Ich schätze dein Vertrauen und bemühe mich, deine personenbezogenen Daten mit branchenüblichen Maßnahmen zu schützen. Die Übertragung über das Internet und die elektronische Speicherung sind jedoch nie vollkommen sicher und zuverlässig. Daher kann ich keine absolute Sicherheit garantieren.
 
-**Links zu anderen Seiten**
+**Links zu anderen Websites**
 
-Dieser Service kann Links zu anderen Websites enthalten. Wenn Sie auf einen Link von Drittanbietern klicken, werden Sie zu dieser Seite weitergeleitet. Beachten Sie, dass diese externen Seiten nicht von mir betrieben werden. Daher empfehle ich Ihnen,
-die Datenschutzerklärung dieser Websites zu lesen. Ich habe keine Kontrolle über den Inhalt, die Datenschutzrichtlinien oder die Praktiken von Websites oder Diensten von Drittanbietern.
+Dieser Dienst kann Links zu anderen Websites enthalten. Wenn du auf einen Link eines Drittanbieters klickst, gelangst du zu dessen Website. Ich betreibe diese externen Websites nicht. Ich empfehle dir daher dringend, die jeweiligen Datenschutzerklärungen zu lesen. Ich habe keinen Einfluss auf die Inhalte, Datenschutzrichtlinien oder Verfahren externer Websites und Dienste und übernehme dafür keine Verantwortung.
 
-**Änderungen an dieser Datenschutzerklärung**
+**Änderungen dieser Datenschutzerklärung**
 
-Ich kann unsere Datenschutzerklärung von Zeit zu Zeit aktualisieren. Daher wird empfohlen, diese Seite regelmäßig auf alle Änderungen zu überprüfen. Ich werde Sie über alle Änderungen informieren, indem ich die neue Datenschutzerklärung auf dieser
--Seite veröffentliche.
+Ich kann diese Datenschutzerklärung gelegentlich aktualisieren. Bitte prüfe diese Seite regelmäßig auf Änderungen. Über Änderungen informiere ich dich, indem ich die neue Datenschutzerklärung auf dieser Seite veröffentliche.
 
-Diese Richtlinie gilt ab 2021-02-07
+Diese Erklärung gilt seit dem 7. Februar 2021.
 
-**Contact Us**
+**Kontakt**
 
-Wenn Sie Fragen oder Anregungen zu meiner Datenschutzrichtlinie haben, zögern Sie nicht, mich unter contact@linwood.dev zu kontaktieren.
+Bei Fragen oder Anregungen zu dieser Datenschutzerklärung erreichst du mich unter contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Diese Datenschutzerklärung wurde mit [privacypolicytemplate.net](https://privacypolicytemplate.net) erstellt und mit dem [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/) angepasst.

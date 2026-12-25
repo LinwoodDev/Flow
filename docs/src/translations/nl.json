@@ -1,13 +1,15 @@
 {
-  "downloads": "downloads",
+  "guides": "Handleidingen",
+  "introduction": "Inleiding",
+  "downloads": "Downloads",
   "community": "Gemeenschap",
   "home": "Startpagina",
-  "branding": "Merk",
-  "changelog": "Wijzigingslogboek",
+  "branding": "Huisstijl",
+  "changelog": "Wijzigingsgeschiedenis",
   "contributing": "Bijdragen",
   "code_of_conduct": "Gedragscode",
-  "faq": "FAQ",
-  "versions": "versies",
-  "nightly": "Nachtelijk",
-  "privacy_policy": "Privacy Beleid"
+  "faq": "Veelgestelde vragen",
+  "versions": "Versies",
+  "privacy_policy": "Privacybeleid",
+  "nightly_builds": "Ontwikkelversies"
 }

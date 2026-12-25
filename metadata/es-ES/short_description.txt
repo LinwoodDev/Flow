@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Planifica eventos, gestiona tareas y toma notas en un mismo calendario

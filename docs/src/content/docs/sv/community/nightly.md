@@ -1,23 +1,22 @@
 ---
-title: Nattliga byggnader
+title: Utvecklingsversioner
 ---
 
 :::warning
 
-Använd inte den nattliga versionen av Flow för produktion.
+Använd inte utvecklingsversionen av Flow i produktion.
 
 :::
 
-Nattliga byggen är utformade för att ge dig möjlighet att testa den senaste versionen och få de nyaste funktionerna
-och ge feedback.
+Med utvecklingsversionerna kan du prova de senaste funktionerna och ge oss återkoppling.
 
-## Hämta byggnationerna
+## Hämta utvecklingsversionerna
 
-Gå till nedladdningssidorna på din plattform.
-Alla nattliga byggen publiceras också som förhandsrelease på github.
+Gå till hämtningssidan för din plattform.
+Alla utvecklingsversioner publiceras också som förhandsversioner på GitHub.
 
-## Experiments
+## Experimentella funktioner
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Experimentella funktioner är ännu inte redo att användas i produktion.
+De är avstängda som standard. Aktivera dem under Experimentella funktioner i Inställningar.
+Den här fliken visas bara i utvecklingsversionen.

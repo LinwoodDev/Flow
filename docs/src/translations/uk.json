@@ -1,13 +1,15 @@
 {
-  "downloads": "Завантажень",
+  "guides": "Посібники",
+  "introduction": "Вступ",
+  "downloads": "Завантаження",
   "community": "Спільнота",
-  "home": "Домашній екран",
+  "home": "Головна",
   "branding": "Фірмове оформлення",
   "changelog": "Список змін",
-  "contributing": "Зробити внесок",
+  "contributing": "Як допомогти проєкту",
   "code_of_conduct": "Кодекс поведінки",
-  "faq": "ЧАП",
+  "faq": "Поширені запитання",
   "versions": "Версії",
-  "nightly": "Нічна",
-  "privacy_policy": "Політика конфіденційності"
+  "privacy_policy": "Політика конфіденційності",
+  "nightly_builds": "Нічні збірки"
 }

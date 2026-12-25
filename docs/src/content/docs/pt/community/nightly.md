@@ -1,23 +1,22 @@
 ---
-title: Builds Noturnas
+title: Versões de desenvolvimento
 ---
 
 :::warning
 
-Não use a versão noturna do Flow para produção.
+Não utilize a versão de desenvolvimento do Flow em produção.
 
 :::
 
-Builds Noturnas são projetadas para lhe dar a opção de testar a versão mais recente e obter os recursos mais recentes
-e dar feedback.
+As versões de desenvolvimento permitem-lhe testar as funcionalidades mais recentes e enviar-nos a sua opinião.
 
-## Obter as compilações
+## Obter as versões de desenvolvimento
 
-Vá para as páginas de download da sua plataforma.
-Todas as compilações noturnas também são publicadas como pré-lançamento no github.
+Aceda à página de transferências da sua plataforma.
+Todas as versões de desenvolvimento também são publicadas no GitHub como versões preliminares.
 
-## Experimentos
+## Funcionalidades experimentais
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+As funcionalidades experimentais ainda não estão prontas para utilização em produção.
+Por predefinição, estão desativadas. Ative-as na secção Funcionalidades experimentais das Definições.
+Este separador só aparece na versão de desenvolvimento.

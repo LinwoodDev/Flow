@@ -1,5 +1,5 @@
 ---
-title: Wprowadzanie
+title: Wprowadzenie
 sidebar_position: 1
 ---
 

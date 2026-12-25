@@ -1,13 +1,15 @@
 {
+  "guides": "Ghiduri",
+  "introduction": "Introducere",
   "downloads": "Descărcări",
   "community": "Comunitate",
   "home": "Acasă",
-  "branding": "Branding",
-  "changelog": "Jurnal modificări",
-  "contributing": "Contribuție",
+  "branding": "Identitate vizuală",
+  "changelog": "Jurnal de modificări",
+  "contributing": "Cum poți contribui",
   "code_of_conduct": "Codul de conduită",
-  "faq": "Întrebări",
+  "faq": "Întrebări frecvente",
   "versions": "Versiuni",
-  "nightly": "Noptez",
-  "privacy_policy": "Politica de confidenţialitate"
+  "privacy_policy": "Politica de confidențialitate",
+  "nightly_builds": "Versiuni nocturne"
 }

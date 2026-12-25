@@ -1,13 +1,15 @@
 {
+  "guides": "ガイド",
+  "introduction": "はじめに",
   "downloads": "ダウンロード",
   "community": "コミュニティ",
   "home": "ホーム",
-  "branding": "Branding",
+  "branding": "ブランドガイドライン",
   "changelog": "更新履歴",
-  "contributing": "コントリビューション",
-  "code_of_conduct": "行動基準",
-  "faq": "FAQ",
+  "contributing": "開発に参加する",
+  "code_of_conduct": "行動規範",
+  "faq": "よくある質問",
   "versions": "バージョン",
-  "nightly": "ナイトリー",
-  "privacy_policy": "プライバシーポリシー"
+  "privacy_policy": "プライバシーポリシー",
+  "nightly_builds": "ナイトリー版"
 }

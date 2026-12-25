@@ -2,9 +2,9 @@
 title: Errors
 ---
 
-| Error code | HTTP status code | Descripció          |
+| Codi d’error | Codi d’estat HTTP | Descripció         |
 | ---------- | ---------------- | ------------------- |
-| `0`        | `404`            | Page not found      |
-| `1`        | `404`            | Invalid api version |
-| `2`        | `403`            | Forbidden           |
-| `3`        | `400`            | Bad request         |
+| `0`        | `404`            | No s’ha trobat la pàgina      |
+| `1`        | `404`            | Versió de l’API no vàlida |
+| `2`        | `403`            | Accés prohibit           |
+| `3`        | `400`            | Sol·licitud incorrecta         |

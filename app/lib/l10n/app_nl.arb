@@ -1,15 +1,15 @@
 {
-  "dashboard": "Dashboard",
+  "dashboard": "Overzicht",
   "translate": "Vertalen",
-  "calendar": "Kalender",
-  "resources": "Hulpmiddelen",
+  "calendar": "Agenda",
+  "resources": "Middelen",
   "users": "Gebruikers",
   "user": "Gebruiker",
   "sources": "Bronnen",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sourceNameHint": "Optioneel, bijv. Werkagenda",
+  "readOnly": "Alleen-lezen",
+  "readOnlySourceDescription": "Deze bron is alleen-lezen. Je kunt de gegevens bekijken, maar je kunt geen items toevoegen, bewerken of verwijderen.",
+  "storedItems": "{count, plural, =0{Geen opgeslagen items} =1{1 opgeslagen item} other{{count} opgeslagen items}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,20 +17,20 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "De telling is gebaseerd op de gegevens op dit apparaat. Terugkerende agenda-items tellen maar één keer mee. Synchroniseer om de gekoppelde bronnen bij te werken.",
+  "sourceCountsUnavailable": "Aantal items niet beschikbaar",
+  "calendarEntries": "Agenda-items",
+  "syncNow": "Nu synchroniseren",
+  "sourcesDescription": "Kies waar je gegevens worden opgeslagen en houd je gekoppelde agenda’s up-to-date.",
+  "connectedSources": "Gekoppelde bronnen",
+  "noConnectedSources": "Nog geen bronnen gekoppeld",
+  "noConnectedSourcesDescription": "Koppel een agenda om die met een ander apparaat of een andere dienst te synchroniseren. Je lokale gegevens blijven hier altijd beschikbaar.",
+  "localSourceDescription": "Gegevens op dit apparaat. Open deze bron om je database te exporteren of opslagdetails te bekijken.",
+  "sourceDetails": "Brongegevens",
+  "sourceType": "Type bron",
+  "sourceBehavior": "Hoe deze bron werkt",
+  "allDeviceCalendars": "Alle toegankelijke agenda’s op dit apparaat",
+  "selectedCalendars": "ID’s van geselecteerde agenda’s",
   "settings": "Instellingen",
   "create": "Aanmaken",
   "information": "Informatie",
@@ -38,72 +38,76 @@
   "license": "Licentie",
   "thirdPartyLicenses": "Licenties van derden",
   "documentation": "Documentatie",
-  "privacyPolicy": "Privacy Beleid",
-  "imprint": "Impressum",
-  "releaseNotes": "Release opmerkingen",
-  "changelog": "Wijzigingslogboek",
-  "legal": "Juridisch",
+  "privacyPolicy": "Privacybeleid",
+  "imprint": "Colofon",
+  "releaseNotes": "Versie-informatie",
+  "changelog": "Wijzigingsgeschiedenis",
+  "legal": "Juridische informatie",
   "personalization": "Personalisatie",
-  "design": "Ontwerp",
+  "design": "Vormgeving",
   "language": "Taal",
   "theme": "Thema",
   "classic": "Klassiek",
-  "systemDefault": "Standaard systeeminstelling",
+  "systemDefault": "Systeemstandaard",
   "light": "Licht",
   "dark": "Donker",
-  "createResource": "Bron aanmaken",
-  "cancel": "annuleren",
-  "name": "naam",
+  "createResource": "Middel aanmaken",
+  "cancel": "Annuleren",
+  "name": "Naam",
   "description": "Beschrijving",
-  "start": "Beginnen",
+  "start": "Begin",
   "next": "Volgende",
   "skip": "Overslaan",
-  "back": "Achterzijde",
-  "today": "vandaag",
+  "back": "Terug",
+  "today": "Vandaag",
   "groups": "Groepen",
   "createGroup": "Groep aanmaken",
   "editGroup": "Groep bewerken",
-  "list": "Klantenlijst",
-  "day": "dag",
-  "week": "week",
-  "month": "maand",
+  "list": "Lijst",
+  "day": "Dag",
+  "week": "Week",
+  "month": "Maand",
   "version": "Versie",
   "intro": "Introductie",
-  "caldavDescription": "Op de CalDAV interface kunt u toegang krijgen tot uw gegevens uit elke CalDAV server. Het heeft beperkte ondersteuning en alleen basisfuncties worden ondersteund. U kunt het gebruiken om uw gegevens te synchroniseren met andere apparaten of diensten.",
-  "webdavDescription": "De WebDAV interface geeft u toegang tot uw gegevens vanaf elke WebDAV server. Het zijn bestanden en mappen om gegevens op te slaan. U kunt deze gebruiken om uw gegevens te synchroniseren met andere apparaten of diensten.",
+  "caldavDescription": "Synchroniseer je gegevens met andere apparaten of diensten via een CalDAV-server. Alleen de basisfuncties zijn beschikbaar.",
+  "webdavDescription": "Bewaar je gegevens in bestanden en mappen op een WebDAV-server en synchroniseer ze met andere apparaten of diensten.",
   "server": "Server",
-  "serverDescription": "Synchroniseer je gegevens met een native Linwood Flow server. Dit is aanbevolen voor gebruikers die hun gegevens zelf willen organiseren.",
-  "googleDescription": "Synchroniseer uw gegevens met Google. Dit wordt aanbevolen voor gebruikers die hun Google-account willen gebruiken om toegang te krijgen tot hun gegevens. Niet alle functies zijn beschikbaar met deze optie.",
-  "microsoftDescription": "Synchroniseer je gegevens met Microsoft. Dit wordt aanbevolen voor gebruikers die hun Microsoft account willen gebruiken om toegang te krijgen tot hun gegevens. Niet alle functies zijn beschikbaar met deze optie.",
+  "serverDescription": "Synchroniseer je gegevens met een Linwood Flow-server. Aanbevolen als je je gegevens zelf wilt hosten.",
+  "googleDescription": "Gebruik je Google-account om je gegevens te bekijken en te synchroniseren. Sommige functies zijn niet beschikbaar.",
+  "microsoftDescription": "Gebruik je Microsoft-account om je gegevens te bekijken en te synchroniseren. Sommige functies zijn niet beschikbaar.",
   "addSource": "Bron toevoegen",
-  "local": "lokaal",
-  "close": "Afsluiten",
-  "unknown": "onbekend",
-  "loading": "Laden...",
+  "local": "Lokaal",
+  "close": "Sluiten",
+  "unknown": "Onbekend",
+  "loading": "Laden",
   "export": "Exporteren",
-  "createEvent": "Creëer evenement",
+  "createEvent": "Evenement aanmaken",
   "save": "Opslaan",
   "allSources": "Alle bronnen",
-  "editEvent": "Afspraak bewerken",
-  "end": "Beëindigen",
+  "editEvent": "Evenement bewerken",
+  "end": "Einde",
   "location": "Locatie",
-  "status": "status",
+  "status": "Status",
+  "color": "Kleur",
+  "defaultColor": "Standaardkleur",
+  "colorHex": "Hexadecimale kleur",
+  "invalidColorHex": "Voer een hexadecimale kleurcode van zes cijfers in, bijvoorbeeld #4CAF50.",
   "confirmed": "Bevestigd",
-  "draft": "Kladversie",
+  "draft": "Concept",
   "cancelled": "Geannuleerd",
   "general": "Algemeen",
-  "notes": "Opmerkingen",
-  "createNote": "Notitie maken",
+  "notes": "Notities",
+  "createNote": "Notitie aanmaken",
   "editNote": "Notitie bewerken",
   "indicatorEmpty": "Geen items gevonden",
   "indicatorEmptyDescription": "De lijst is momenteel leeg.",
-  "indicatorLoading": "Laden...",
+  "indicatorLoading": "Laden",
   "indicatorError": "Er is een fout opgetreden",
   "indicatorErrorDescription": "Er is een fout opgetreden tijdens het laden van de gegevens.",
   "tryAgain": "Opnieuw proberen",
   "refresh": "Vernieuwen",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "Nog niet gesynchroniseerd",
+  "lastSuccessfulSync": "Laatste geslaagde synchronisatie: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "Voer een geldige HTTP- of HTTPS-URL in",
+  "sourceAlreadyExists": "Deze bron is al gekoppeld.",
+  "connectionFailed": "Verbinding mislukt: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "Wachtwoord tonen",
+  "hidePassword": "Wachtwoord verbergen",
+  "endBeforeStart": "Het einde mag niet vóór het begin liggen.",
+  "repeatUntilBeforeStart": "De herhaling mag niet eindigen vóór de eerste geplande datum.",
+  "saveFailed": "Kan de wijzigingen niet opslaan. Probeer het opnieuw.",
+  "deleteFailed": "Kan het item niet verwijderen. Probeer het opnieuw.",
+  "futureAlarmRequired": "Kies een tijdstip in de toekomst om het alarm in te schakelen.",
+  "deleteAlarm": "Alarm ‘{name}’ verwijderen",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "Weet je zeker dat je het alarm ‘{name}’ wilt verwijderen?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "Agenda-item ‘{name}’ verwijderen",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "Weet je zeker dat je het agenda-item ‘{name}’ wilt verwijderen?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -187,11 +191,11 @@
   },
   "filter": "Filteren",
   "done": "Voltooid",
-  "inProgress": "In behandeling",
+  "inProgress": "Bezig",
   "note": "Notitie",
   "delete": "Verwijderen",
   "edit": "Bewerken",
-  "deleteGroup": "Verwijder groep {name}",
+  "deleteGroup": "Groep ‘{name}’ verwijderen",
   "@deleteGroup": {
     "placeholders": {
       "name": {
@@ -200,7 +204,7 @@
       }
     }
   },
-  "deleteGroupDescription": "Weet u zeker dat u de groep {name} wilt verwijderen?",
+  "deleteGroupDescription": "Weet je zeker dat je de groep ‘{name}’ wilt verwijderen?",
   "@deleteGroupDescription": {
     "placeholders": {
       "name": {
@@ -220,20 +224,20 @@
   },
   "noData": "Er zijn geen gegevens om weer te geven.",
   "noEvents": "Er zijn geen evenementen om weer te geven.",
-  "group": "Groeperen",
+  "group": "Groep",
   "search": "Zoeken",
   "events": "Evenementen",
   "past": "Verleden",
-  "decentralized": "Ongecentraliseerd",
-  "decentralizedDescription": "Het gedecentraliseerde scherm geeft u toegang tot uw gegevens van elke gedecentraliseerde server. U kunt het gebruiken om uw gegevens te synchroniseren met andere apparaten of diensten.",
+  "decentralized": "Gedecentraliseerd",
+  "decentralizedDescription": "Bekijk je gegevens op een gedecentraliseerde server en synchroniseer ze met andere apparaten of diensten.",
   "importFile": "Bestand importeren",
-  "importFileDescription": "Importeer een bestand vanaf uw apparaat. U kunt een databasebestand importeren uit een ander Linwood Flow exemplaar of een normaal kalenderbestand.",
-  "icalDescription": "De iCal interface geeft u toegang tot uw gegevens op elke iCal server. Het kan alleen gegevens lezen en ondersteunt geen schrijfgegevens. U kunt het gebruiken om uw gegevens te synchroniseren met andere apparaten of diensten die CalDAV niet ondersteunen.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
-  "resource": "Bron",
-  "editResource": "Bewerk document",
-  "deleteResource": "Verwijder resource {name}",
+  "importFileDescription": "Importeer vanaf je apparaat een database van een andere installatie van Linwood Flow of een standaard agendabestand.",
+  "icalDescription": "Bekijk een agenda van een iCal-server in de alleen-lezenmodus. Handig voor apparaten en diensten die geen CalDAV ondersteunen.",
+  "deviceCalendar": "Agenda van apparaat",
+  "deviceCalendarDescription": "Bekijk en beheer evenementen in de agenda’s op dit apparaat.",
+  "resource": "Middel",
+  "editResource": "Middel bewerken",
+  "deleteResource": "Middel ‘{name}’ verwijderen",
   "@deleteResource": {
     "placeholders": {
       "name": {
@@ -242,7 +246,7 @@
       }
     }
   },
-  "deleteResourceDescription": "Weet u zeker dat u de bron {name} wilt verwijderen?",
+  "deleteResourceDescription": "Weet je zeker dat je het middel ‘{name}’ wilt verwijderen?",
   "@deleteResourceDescription": {
     "placeholders": {
       "name": {
@@ -252,10 +256,10 @@
     }
   },
   "priority": "Prioriteit",
-  "assignEvent": "Afspraak toewijzen",
-  "noEvent": "Geen gebeurtenis",
+  "assignEvent": "Evenement toewijzen",
+  "noEvent": "Geen evenement",
   "parentGroup": "Bovenliggende groep",
-  "deleteUser": "Verwijder gebruiker {name}",
+  "deleteUser": "Gebruiker ‘{name}’ verwijderen",
   "@deleteUser": {
     "placeholders": {
       "name": {
@@ -266,7 +270,7 @@
   },
   "createUser": "Gebruiker aanmaken",
   "editUser": "Gebruiker bewerken",
-  "deleteUserDescription": "Weet u zeker dat u gebruiker {name} wilt verwijderen?",
+  "deleteUserDescription": "Weet je zeker dat je gebruiker ‘{name}’ wilt verwijderen?",
   "@deleteUserDescription": {
     "placeholders": {
       "name": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Lopende",
-  "removeEvent": "Gebeurtenis verwijderen",
-  "event": "Gebeurtenis",
-  "nativeTitleBar": "Oorspronkelijke titelbalk",
+  "pending": "Zonder datum",
+  "removeEvent": "Evenement loskoppelen",
+  "event": "Evenement",
+  "nativeTitleBar": "Titelbalk van het systeem",
   "blocked": "Geblokkeerd",
-  "countEvents": "{count, plural, =0 {No events} one {1 event} other {{count} events}}",
+  "countEvents": "{count, plural, =0 {Geen evenementen} one {1 evenement} other {{count} evenementen}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,8 +294,8 @@
     }
   },
   "import": "Importeren",
-  "confirmImport": "Weet u zeker dat u deze wilt importeren?",
-  "welcome": "Verwelkoming",
+  "confirmImport": "Weet je zeker dat je dit wilt importeren?",
+  "welcome": "Welkom",
   "url": "URL",
   "username": "Gebruikersnaam",
   "password": "Wachtwoord",
@@ -299,16 +303,16 @@
   "data": "Gegevens",
   "syncing": "Synchroniseren",
   "synced": "Gesynchroniseerd",
-  "error": "Foutmelding",
-  "always": "altijd",
-  "noMobile": "Geen mobiel",
-  "manual": "Handleiding",
-  "syncMode": "Synchronisatie modus",
-  "todo": "Todo",
+  "error": "Fout",
+  "always": "Altijd",
+  "noMobile": "Geen mobiele data",
+  "manual": "Handmatig",
+  "syncMode": "Synchronisatiemodus",
+  "todo": "Taak",
   "appointment": "Afspraak",
   "moment": "Moment",
-  "time": "Tijd",
-  "deleteEvent": "Afspraak {name} verwijderen",
+  "time": "Tijdstip",
+  "deleteEvent": "Evenement ‘{name}’ verwijderen",
   "@deleteEvent": {
     "placeholders": {
       "name": {
@@ -317,7 +321,7 @@
       }
     }
   },
-  "deleteEventDescription": "Weet u zeker dat u het evenement {name} wilt verwijderen?",
+  "deleteEventDescription": "Weet je zeker dat je het evenement ‘{name}’ wilt verwijderen?",
   "@deleteEventDescription": {
     "placeholders": {
       "name": {
@@ -326,28 +330,28 @@
       }
     }
   },
-  "createAppointment": "Creëer afspraak",
+  "createAppointment": "Afspraak aanmaken",
   "editAppointment": "Afspraak bewerken",
   "createMoment": "Moment aanmaken",
-  "editMoment": "Bewerk moment",
-  "convertToNote": "Converteren naar notitie",
-  "convertToTodo": "Converteren naar todo",
-  "open": "Open",
-  "limited": "Beperkt",
+  "editMoment": "Moment bewerken",
+  "convertToNote": "Omzetten in notitie",
+  "convertToTodo": "Omzetten in taak",
+  "open": "Openen",
+  "limited": "Beperkte functionaliteit",
   "notSet": "Niet ingesteld",
-  "createPending": "Aanmaken in afwachting",
-  "editPending": "In afwachting bewerken",
-  "convertTo": "Converteren naar",
+  "createPending": "Item zonder datum aanmaken",
+  "editPending": "Item zonder datum bewerken",
+  "convertTo": "Omzetten in",
   "comingSoon": "Binnenkort beschikbaar",
   "notSupported": "Niet ondersteund",
-  "databaseVersion": "Database versie",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
+  "databaseVersion": "Databaseversie",
+  "minimize": "Minimaliseren",
+  "maximize": "Maximaliseren",
   "restore": "Herstellen",
   "markdownIsSupported": "Markdown wordt ondersteund",
   "createLabel": "Label aanmaken",
-  "editLabel": "Bewerk label",
-  "deleteLabel": "Verwijder label {name}",
+  "editLabel": "Label bewerken",
+  "deleteLabel": "Label ‘{name}’ verwijderen",
   "@deleteLabel": {
     "placeholders": {
       "name": {
@@ -356,8 +360,8 @@
       }
     }
   },
-  "deleteLabelDescription": "Weet u zeker dat u het label {name} wilt verwijderen?",
-  "label": "Omschrijving",
+  "deleteLabelDescription": "Weet je zeker dat je het label ‘{name}’ wilt verwijderen?",
+  "label": "Label",
   "startOfWeek": "Begin van de week",
   "headlineNumber": "Kop {number}",
   "@headlineNumber": {
@@ -368,35 +372,35 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
+  "bold": "Vet",
+  "italic": "Cursief",
   "strikethrough": "Doorhalen",
   "code": "Code",
   "link": "Koppeling",
-  "codeBlock": "Code blok",
-  "quote": "Offerte",
+  "codeBlock": "Codeblok",
+  "quote": "Citaat",
   "numberedList": "Genummerde lijst",
   "density": "Dichtheid",
-  "compact": "Compacte",
+  "compact": "Compact",
   "comfortable": "Comfortabel",
   "standard": "Standaard",
   "highContrast": "Hoog contrast",
   "labels": "Labels",
-  "systemLocale": "Systeem lokalisatie",
-  "notebooks": "Notitieboekjes",
-  "createNotebook": "Notitieboekje maken",
-  "editNotebook": "Notitieboekje bewerken",
-  "update": "Vernieuwen",
+  "systemLocale": "Systeemtaal",
+  "notebooks": "Notitieboeken",
+  "createNotebook": "Notitieboek aanmaken",
+  "editNotebook": "Notitieboek bewerken",
+  "update": "Updates",
   "currentVersion": "Huidige versie",
   "checkForUpdates": "Op updates controleren",
-  "checkForUpdatesWarning": "Door controle uit te voeren op updates wordt verbinding gemaakt met de Flow website om de informatie te krijgen.",
-  "usingLatestStable": "U gebruikt de laatste stabiele versie",
-  "usingLatestNightly": "U gebruikt de laatste nightly versie",
+  "checkForUpdatesWarning": "Om te controleren of er updates zijn, maakt de app verbinding met de website van Flow.",
+  "usingLatestStable": "Je gebruikt de nieuwste stabiele versie",
+  "usingLatestNightly": "Je gebruikt de nieuwste ontwikkelversie",
   "updateNow": "Nu bijwerken",
   "stable": "Stabiel",
-  "nightly": "Nachtelijk",
+  "nightly": "Ontwikkelversie",
   "updateAvailable": "Update beschikbaar",
-  "countItems": "{count, plural, =0 {No items} one {1 item} other {{count} items}}",
+  "countItems": "{count, plural, =0 {Geen items} one {1 item} other {{count} items}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -405,15 +409,43 @@
       }
     }
   },
-  "systemTheme": "Systeem thema",
-  "desktop": "Startscherm",
+  "systemTheme": "Systeemthema",
+  "desktop": "Bureaublad",
   "restoreSettingsFromFile": "Instellingen herstellen vanuit bestand",
   "exportSettingsToFile": "Instellingen exporteren naar bestand",
+  "reminders": "Herinneringen",
+  "defaultReminders": "Standaardherinneringen voor nieuwe agenda-items",
+  "atStart": "Bij aanvang",
+  "minutesBefore": "{count, plural, =1{1 minuut van tevoren} other{{count} minuten van tevoren}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{1 uur van tevoren} other{{count} uur van tevoren}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{1 dag van tevoren} other{{count} dagen van tevoren}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "Kan agendameldingen niet bijwerken. Controleer de machtigingen voor meldingen en alarmen.",
   "alarm": "Alarm",
   "enabled": "Ingeschakeld",
   "countdown": "Aftellen",
   "unlink": "Ontkoppelen",
-  "removeSource": "Remove source {name}",
+  "removeSource": "Bron ‘{name}’ verwijderen",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Wil je ‘{name}’ uit Flow verwijderen? De accountinstellingen en opgeslagen inloggegevens worden verwijderd.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -431,17 +463,17 @@
   },
   "noAlarms": "Er zijn geen alarmen om weer te geven.",
   "allDay": "De hele dag",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
+  "repeat": "Herhalen",
+  "repeatFrequency": "Frequentie",
   "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeatIntervalHelper": "Elke n perioden herhalen",
+  "repeatDaily": "Dagelijks",
+  "repeatWeekly": "Wekelijks",
+  "repeatMonthly": "Maandelijks",
+  "repeatYearly": "Jaarlijks",
+  "repeatWeekdays": "Dagen van de week",
+  "repeatMonthDays": "Dagen van de maand",
+  "repeatOccurrences": "Aantal keren (optioneel)",
+  "repeatOccurrencesHelper": "Laat dit leeg voor een onbeperkt aantal keren",
+  "repeatUntil": "Tot en met (optioneel)"
 }

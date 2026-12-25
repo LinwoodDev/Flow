@@ -1,23 +1,22 @@
 ---
-title: Natlige Bygninger
+title: Nightly-versioner
 ---
 
 :::warning
 
-Brug ikke natlig version af Flow til produktion.
+Brug ikke Nightly-versionen af Flow i produktion.
 
 :::
 
-Nightly builds er designet til at give dig mulighed for at teste den nyeste version og få de nyeste funktioner
-og give feedback.
+Med Nightly-versionerne kan du afprøve de nyeste funktioner og give os feedback.
 
-## Få bygherrer
+## Hent en Nightly-version
 
-Gå til download-siderne på din platform.
-Alle natlige bygger får også offentliggjort som pre-release på github.
+Gå til downloadsiden for din platform.
+Alle Nightly-versioner udgives også som foreløbige versioner på GitHub.
 
-## Experiments
+## Eksperimenter
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Eksperimentelle funktioner er endnu ikke klar til produktion.
+De er som standard slået fra. Du kan slå dem til under Eksperimenter i indstillingerne.
+Fanen findes kun i Nightly-versionen.

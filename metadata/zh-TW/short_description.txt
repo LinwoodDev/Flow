@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+在同一個行事曆安排活動、管理工作和記筆記

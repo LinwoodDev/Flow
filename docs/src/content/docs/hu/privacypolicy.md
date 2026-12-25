@@ -1,71 +1,62 @@
 ---
-title: Privacy Policy
+title: Adatvédelmi tájékoztató
 tableOfContents: false
 ---
 
-This is the privacy policy of the app. Please read it carefully.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Ez az alkalmazás adatvédelmi tájékoztatója. Kérjük, figyelmesen olvassa el.
+[Olvassa el a webhely adatvédelmi tájékoztatóját](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor built the Flow app as an Open Source app. This SERVICE is provided by CodeDoctor at no cost and is intended for use as is.
+A CodeDoctor nyílt forráskódú alkalmazásként hozta létre a Flow-t. A CodeDoctor ezt a SZOLGÁLTATÁST ingyenesen, jelen állapotában bocsátja rendelkezésre.
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Ezen az oldalon a szolgáltatásomat használók személyes adatainak gyűjtéséről, felhasználásáról és továbbításáról tájékoztatom a látogatókat.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the
-Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+A szolgáltatás használatával Ön hozzájárul az adatok e tájékoztató szerinti gyűjtéséhez és felhasználásához. Az összegyűjtött személyes adatokat a szolgáltatás nyújtására és fejlesztésére használom. Az itt leírt eseteken kívül az adatait nem használom fel és nem osztom meg senkivel.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Flow unless otherwise defined in this Privacy Policy.
+Ha ez az adatvédelmi tájékoztató másként nem rendelkezik, a benne használt fogalmak jelentése megegyezik a Flow-ban elérhető felhasználási feltételeinkben megadott jelentéssel.
 
-**Information Collection and Use**
+**Adatgyűjtés és felhasználás**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and
-is not collected by me in any way.
+A jobb felhasználói élmény érdekében a szolgáltatás használatakor kérhetek Öntől bizonyos, azonosításra alkalmas adatokat. A kért adatok az eszközén maradnak, én semmilyen módon nem gyűjtöm őket.
 
-The app does use third party services that may collect information used to identify you.
+Az alkalmazás olyan külső szolgáltatásokat használ, amelyek az Ön azonosítására alkalmas adatokat gyűjthetnek.
 
-Link to privacy policy of third party service providers used by the app
+Hivatkozások az alkalmazás által használt külső szolgáltatók adatvédelmi tájékoztatóira
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**Sütik**
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's
-internal memory.
+A sütik kis mennyiségű adatot tartalmazó fájlok, amelyek általában névtelen, egyedi azonosítóként szolgálnak. A felkeresett webhelyek küldik őket a böngészőnek, és az eszköz belső memóriájában tárolódnak.
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option
-to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+A szolgáltatás közvetlenül nem használ sütiket. Az alkalmazás azonban tartalmazhat olyan külső kódot és programkönyvtárakat, amelyek sütikkel gyűjtenek adatokat és fejlesztik szolgáltatásaikat. Ön elfogadhatja vagy elutasíthatja ezeket a sütiket, és értesülhet arról, mikor küldenek sütit az eszközére. Ha elutasítja sütijeinket, előfordulhat, hogy a szolgáltatás egyes részeit nem tudja használni.
 
-**Service Providers**
+**Szolgáltatók**
 
-I may employ third-party companies and individuals due to the following reasons:
+A következő célokra külső cégeket és magánszemélyeket bízhatok meg.
 
-- To facilitate our Service;
-- To provide the Service on our behalf;
-- To perform Service-related services; or
-- To assist us in analyzing how our Service is used.
+* A szolgáltatás működésének megkönnyítése,
+* a szolgáltatás nyújtása a nevünkben,
+* kapcsolódó szolgáltatások ellátása vagy
+* segítség a szolgáltatás használatának elemzésében.
 
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated
-not to disclose or use the information for any other purpose.
+Tájékoztatom a felhasználókat, hogy ezek a külső felek hozzáférnek a személyes adataikhoz. Erre a nevünkben végzett, rájuk bízott feladatok ellátásához van szükségük. Az adatokat más célra nem adhatják át és nem használhatják fel.
 
-**Security**
+**Biztonság**
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet,
-or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+Nagyra értékelem a személyes adatai átadásával belénk vetett bizalmát, ezért az üzleti gyakorlatban elfogadott eszközökkel igyekszünk védeni azokat. Az internetes adattovábbítás és az elektronikus tárolás egyetlen módja sem teljesen biztonságos és megbízható, így teljes biztonságot nem garantálhatok.
 
-**Links to Other Sites**
+**Más webhelyekre mutató hivatkozások**
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly
-advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+A szolgáltatás más webhelyekre mutató hivatkozásokat tartalmazhat. Külső hivatkozásra kattintva az adott webhelyre kerül. Ezeket a külső webhelyeket nem én üzemeltetem. Ezért nyomatékosan javaslom adatvédelmi tájékoztatóik áttekintését. A külső webhelyek és szolgáltatások tartalma, adatvédelmi szabályai és gyakorlata felett nincs ellenőrzésem, és nem vállalok értük felelősséget.
 
-**Changes to This Privacy Policy**
+**Az adatvédelmi tájékoztató módosításai**
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this
-page.
+Időről időre frissíthetem az adatvédelmi tájékoztatónkat. Ezért érdemes rendszeresen ellenőriznie az oldalon megjelenő változásokat. A változásokról az új tájékoztató ezen az oldalon történő közzétételével értesítem.
 
-This policy is effective as of 2021-02-07
+Ez a tájékoztató 2021. február 7-től hatályos.
 
-**Contact Us**
+**Kapcsolat**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at contact@linwood.dev.
+A tájékoztatóval kapcsolatos kérdéseit vagy javaslatait a contact@linwood.dev címre küldheti.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+A tájékoztató a [privacypolicytemplate.net](https://privacypolicytemplate.net) oldalon készült, és az [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/) segítségével módosult.

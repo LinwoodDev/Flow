@@ -3,69 +3,60 @@ title: Ochrana osobních údajů
 tableOfContents: false
 ---
 
-Toto jsou zásady ochrany osobních údajů aplikace. Přečtěte si to prosím pozorně.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Toto jsou zásady ochrany osobních údajů aplikace. Přečtěte si je pozorně.
+[Přečtěte si zásady ochrany osobních údajů webu](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor vytvořil aplikaci Flow jako Open Source aplikaci. Tato služba je poskytována CodeDoctorem bez nákladů a je určena k použití tak, jak je.
+CodeDoctor vytvořil Flow jako aplikaci s otevřeným zdrojovým kódem. CodeDoctor poskytuje tuto SLUŽBU zdarma k používání v aktuálním stavu.
 
-Tato stránka se používá k informování návštěvníků o mých pravidlech se sběrem, používání a zveřejňování osobních údajů, pokud se někdo rozhodne použít mou službu.
+Na této stránce návštěvníkům vysvětluji, jak shromažďuji, používám a zpřístupňuji osobní údaje uživatelů své služby.
 
-Pokud se rozhodnete využít moji službu, pak souhlasíte se shromažďováním a využíváním informací týkajících se této politiky. Osobní informace, které shromažďuji, jsou využívány k poskytování a zlepšování
-Služby. Nebudu používat ani sdílet vaše informace s nikým kromě těch, které jsou popsány v těchto Zásadách ochrany osobních údajů.
+Používáním mé služby souhlasíte se shromažďováním a využíváním informací podle těchto zásad. Shromážděné osobní údaje využívám k poskytování a zlepšování služby. Vaše údaje nevyužiji ani nikomu neposkytnu jinak, než popisují tyto zásady.
 
-Výrazy použité v těchto zásadách ochrany osobních údajů mají stejný význam jako v našich Podmínkách, která je přístupná při Flow pokud není v těchto zásadách ochrany osobních údajů stanoveno jinak.
+Pokud tyto zásady nestanoví jinak, mají použité pojmy stejný význam jako v našich podmínkách používání dostupných ve Flow.
 
-**Shromažďování a používání informací**
+**Shromažďování a využívání informací**
 
-Za účelem lepšího zážitku při používání naší služby vám mohu požádat, abyste nám poskytli určité osobní informace. Informace, které požaduji, budou uchovávány na vašem zařízení a
-mi v žádném případě nejsou shromažďovány.
+Pro pohodlnější používání služby vás mohu požádat o určité údaje umožňující vaši identifikaci. Požadované údaje zůstanou ve vašem zařízení a nijak je neshromažďuji.
 
-Aplikace používá služby třetích stran, které mohou shromažďovat informace použité k vaší identifikaci.
+Aplikace používá služby třetích stran, které mohou shromažďovat údaje umožňující vaši identifikaci.
 
-Odkaz na zásady ochrany osobních údajů poskytovatelů služeb třetích stran, které aplikace používá
+Odkazy na zásady ochrany osobních údajů externích poskytovatelů služeb využívaných aplikací
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**Soubory cookie**
 
-Soubory cookie jsou soubory s malým množstvím dat, které se běžně používají jako anonymní jedinečné identifikátory. Ty jsou odeslány vašemu prohlížeči z webových stránek, které navštívíte a které jsou uloženy v
-vnitřní paměti vašeho zařízení.
+Soubory cookie obsahují malé množství dat a obvykle slouží jako anonymní jedinečné identifikátory. Navštívené weby je posílají do prohlížeče a ukládají se do vnitřní paměti zařízení.
 
-Tato služba tyto „cookies“ výslovně nepoužívá. Aplikace však může pro sběr informací a zlepšení svých služeb používat kód třetích stran a knihovny, které používají „cookies“. Máte možnost
-buď tyto soubory cookie přijmout, nebo je odmítnout, a víte, kdy je cookie odesílána do vašeho zařízení. Pokud se rozhodnete odmítnout soubory cookie, nemusí být možné použít některé části této služby.
+Tato služba soubory cookie přímo nepoužívá. Aplikace však může využívat kód a knihovny třetích stran, které pomocí souborů cookie shromažďují informace a zlepšují své služby. Tyto soubory můžete přijmout nebo odmítnout a můžete se nechat upozornit na jejich odeslání do zařízení. Odmítnete-li naše soubory cookie, některé části služby vám nemusí být dostupné.
 
 **Poskytovatelé služeb**
 
-Mohu zaměstnat třetí strany a jednotlivce z těchto důvodů:
+Externí firmy a jednotlivce mohu zapojit z následujících důvodů.
 
-- pro usnadnění naší služby;
-- poskytovat službu naším jménem;
-- poskytovat služby nebo
-- Abyste nám pomohli analyzovat, jak je naše služba používána.
+* Usnadnění provozu služby,
+* poskytování služby naším jménem,
+* zajištění souvisejících služeb nebo
+* pomoc s analýzou využívání naší služby.
 
-Chci uživatele této služby informovat, že tyto třetí strany mají přístup k vašim osobním údajům. Důvodem je plnění úkolů, které jim byly přiděleny naším jménem. Jsou však povinny
-nezveřejňovat ani používat tyto informace k jiným účelům.
+Upozorňuji uživatele služby, že tyto třetí strany mají přístup k vašim osobním údajům. Potřebují jej k plnění úkolů, které jsme jim svěřili. Nesmějí však tyto údaje zveřejňovat ani využívat k jiným účelům.
 
-**Security**
+**Zabezpečení**
 
-Oceňuji vaši důvěru v to, že nám poskytnete vaše osobní údaje, a proto se snažíme používat komerčně přijatelné prostředky na jejich ochranu. Ale nezapomeňte, že žádná metoda přenosu přes internet,
-nebo metoda elektronického ukládání je 100% bezpečná a spolehlivá a já nemohu zaručit jeho absolutní bezpečnost.
+Vážím si důvěry, se kterou nám svěřujete své osobní údaje, a proto se je snažíme chránit prostředky běžnými v obchodní praxi. Žádný způsob přenosu dat přes internet ani elektronického ukládání není zcela bezpečný a spolehlivý, takže absolutní bezpečnost nemohu zaručit.
 
 **Odkazy na jiné weby**
 
-Tato služba může obsahovat odkazy na jiné stránky. Pokud kliknete na odkaz třetí strany, budete přesměrováni na tento web. Všimněte si, že tyto externí stránky mě neprovozuji. Proto vám důrazně
-doporučuji, abyste přezkoumali Zásady ochrany osobních údajů těchto webových stránek. Nemám žádnou kontrolu a nepřevezmu žádnou odpovědnost za obsah, zásady ochrany osobních údajů nebo praktiky třetích stran na stránkách nebo službách.
+Tato služba může obsahovat odkazy na jiné weby. Kliknutím na odkaz třetí strany přejdete na příslušný web. Tyto externí weby neprovozuji. Důrazně proto doporučuji přečíst si jejich zásady ochrany osobních údajů. Obsah, zásady ochrany osobních údajů ani postupy webů a služeb třetích stran neovlivňuji a nenesu za ně odpovědnost.
 
-**Změny těchto zásad ochrany osobních údajů**
+**Změny těchto zásad**
 
-Mohu čas od času aktualizovat naše zásady ochrany osobních údajů. Proto se doporučuje, abyste tuto stránku pravidelně přezkoumávali pro jakékoliv změny. Budu vás informovat o jakýchkoli změnách zveřejněním nových zásad ochrany osobních údajů na této
-stránce.
+Zásady ochrany osobních údajů mohu čas od času aktualizovat. Doporučuji proto tuto stránku pravidelně kontrolovat. O změnách vás budu informovat zveřejněním nových zásad na této stránce.
 
-Tato politika je účinná od roku 2021-02-07
+Tyto zásady platí od 7. února 2021.
 
-**Contact Us**
+**Kontaktujte nás**
 
-Pokud máte jakékoliv dotazy nebo návrhy ohledně mých zásad ochrany osobních údajů, neváhejte mě kontaktovat na contact@linwood.dev.
+Máte-li dotazy nebo návrhy k těmto zásadám, napište mi na contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Tyto zásady vznikly na [privacypolicytemplate.net](https://privacypolicytemplate.net) a byly upraveny pomocí [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

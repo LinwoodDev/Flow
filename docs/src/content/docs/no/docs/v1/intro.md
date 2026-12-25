@@ -1,5 +1,5 @@
 ---
-title: Introduksjon
+title: Innledning
 sidebar_position: 1
 ---
 

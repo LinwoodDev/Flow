@@ -1,23 +1,22 @@
 ---
-title: Nightly Builds
+title: 每夜建置版
 ---
 
 :::warning
 
-Do not use the nightly version of Flow for production.
+請勿在正式環境中使用 Flow 每夜建置版。
 
 :::
 
-Nightly builds are designed to give you the option to test the latest version and get the newest features
-and give feedback.
+透過每夜建置版，您可以測試最新版本、體驗新功能並提供意見。
 
-## Get the builds
+## 取得每夜建置版
 
-Go to the download pages of your platform.
-All nightly builds get also published as pre-release on github.
+請前往您所用平台的下載頁面。
+所有每夜建置版也會在 GitHub 上以預先發行版的形式發布。
 
-## 實驗功能
+## 實驗性功能
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+這些功能尚不適合在正式環境使用。
+這些功能預設為關閉。 您可以在設定的「實驗性功能」中啟用。
+這個分頁只會在每夜建置版中顯示。

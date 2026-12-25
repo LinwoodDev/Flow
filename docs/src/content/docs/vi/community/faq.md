@@ -1,26 +1,26 @@
 ---
-title: Frequently Asked Questions
+title: Câu hỏi thường gặp
 ---
 
-Here are some frequently asked questions.
+Dưới đây là một số câu hỏi thường gặp.
 
 ## Web
 
-### How do I install the web version?
+### Làm cách nào để cài đặt phiên bản web?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+Nhấp vào nút cài đặt trên thanh tiêu đề để cài phiên bản web.
+Sau đó, bạn có thể dùng ứng dụng khi ngoại tuyến.
 
-### Flow does not load on Brave
+### Flow không tải được trên Brave
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Nếu bạn đặt tùy chọn chặn nhận dạng thiết bị qua dấu vân tay trình duyệt trong Brave Shields ở mức nghiêm ngặt, hãy đổi sang mức tiêu chuẩn hoặc chỉ bật “Block Fingerprinting”.
+Nhấp vào biểu tượng chiếc khiên trên thanh địa chỉ để thay đổi cài đặt.
+Hãy thử cập nhật trình duyệt lên phiên bản mới nhất.
 
-## Di động
+## Thiết bị di động
 
-### iOS support
+### Hỗ trợ iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Flow có bản xem trước dành cho iOS. [Tải xuống tại đây](https://flow.linwood.dev/downloads/ios). [Tại sao ứng dụng không có trên App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

@@ -1,22 +1,22 @@
 ---
-title: Nightly Builds
+title: Éjszakai kiadások
 ---
 
 :::warning
 
-Do not use the nightly version of Flow for production.
+A Flow éjszakai verzióját ne használja éles környezetben.
 
 :::
 
-Nightly builds are designed to give you the option to test the latest version and get the newest features and give feedback.
+Az éjszakai kiadásokban kipróbálhatja a legújabb verziót és funkciókat, és visszajelzést küldhet.
 
-## Get the builds
+## A kiadások letöltése
 
-Go to the download pages of your platform.
-All nightly builds get also published as pre-release on github.
+Nyissa meg a platformjának megfelelő letöltési oldalt.
+Az éjszakai kiadásokat a GitHubon is közzétesszük előzetes verzióként.
 
 ## Kísérletek
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+A kísérleti funkciók még nem alkalmasak éles használatra.
+Alapértelmezés szerint ki vannak kapcsolva. A Beállítások Kísérletek részében kapcsolhatja be őket.
+Ez a lap csak az éjszakai verzióban látható.

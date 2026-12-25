@@ -1,23 +1,22 @@
 ---
-title: Yölliset Rakennukset
+title: Yöversiot
 ---
 
 :::warning
 
-Älä käytä Flow yöllistä versiota tuotantoa varten.
+Älä käytä Flow’n yöversiota tuotantoympäristössä.
 
 :::
 
-Nightly builds on suunniteltu antamaan sinulle mahdollisuuden testata uusinta versiota ja saada uusimmat ominaisuudet
-ja antaa palautetta.
+Yöversioissa pääset kokeilemaan uusinta versiota ja sen uusia ominaisuuksia sekä antamaan palautetta.
 
-## Hanki rakennukset
+## Lataa yöversio
 
-Mene alustasi lataussivujen luo.
-Kaikki yölliset rakennukset julkaistaan myös githubin esijulkaisuna.
+Siirry oman alustasi lataussivulle.
+Kaikki yöversiot julkaistaan myös GitHubissa ennakkoversioina.
 
-## Experiments
+## Kokeilut
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Kokeelliset ominaisuudet eivät ole vielä valmiita tuotantokäyttöön.
+Ne ovat oletuksena poissa käytöstä. Voit ottaa ne käyttöön asetusten Kokeilut-kohdassa.
+Tämä välilehti näkyy vain yöversiossa.

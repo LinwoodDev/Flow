@@ -1,22 +1,22 @@
 ---
-title: Nightly Builds
+title: Noćna izdanja
 ---
 
 :::warning
 
-Do not use the nightly version of Flow for production.
+Ne koristite noćnu verziju aplikacije Flow u produkciji.
 
 :::
 
-Nightly builds are designed to give you the option to test the latest version and get the newest features and give feedback.
+Noćna izdanja omogućavaju vam da isprobate najnoviju verziju i funkcije i pošaljete nam utiske.
 
-## Get the builds
+## Preuzimanje izdanja
 
-Go to the download pages of your platform.
-All nightly builds get also published as pre-release on github.
+Otvorite stranicu za preuzimanje za svoju platformu.
+Sva noćna izdanja objavljujemo i na GitHubu kao preliminarna izdanja.
 
 ## Eksperimenti
 
-Experiments are features that are not ready for production yet.
-Default they are disabled. You can enable them in the settings under `Experiments`.
-This tab is only visible in the nightly version.
+Eksperimentalne funkcije još nisu spremne za redovnu upotrebu.
+Podrazumevano su isključene. Uključite ih u odeljku Eksperimenti u podešavanjima.
+Ova kartica je vidljiva samo u noćnoj verziji.

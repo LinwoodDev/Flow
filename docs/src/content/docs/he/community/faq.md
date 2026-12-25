@@ -1,26 +1,26 @@
 ---
-title: Frequently Asked Questions
+title: שאלות נפוצות
 ---
 
-Here are some frequently asked questions.
+כאן ריכזנו תשובות לכמה שאלות נפוצות.
 
-## Web
+## דפדפן
 
-### How do I install the web version?
+### איך מתקינים את גרסת הדפדפן?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+להתקנה יש ללחוץ על כפתור ההתקנה בשורת הכותרת.
+אחרי ההתקנה אפשר להשתמש ביישום גם בלי חיבור לאינטרנט.
 
-### Flow does not load on Brave
+### Flow לא נטען בדפדפן Brave
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+אם האפשרות ״חסימת טביעת אצבע״ במגיני Brave מוגדרת ל״מחמירה״, יש לעבור ל״רגילה״ או להפעיל רק את ״חסימת טביעת אצבע״.
+אפשר לשנות את ההגדרה בלחיצה על סמל המגן בשורת הכתובת.
+כדאי לנסות לעדכן את הדפדפן לגרסה האחרונה.
 
-## נייד
+## מכשירים ניידים
 
-### iOS support
+### תמיכה ב־iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+ל־Flow יש גרסת תצוגה מקדימה ל־iOS. [להורדה מכאן](https://flow.linwood.dev/downloads/ios). [למה היישום לא נמצא ב־App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

@@ -1,13 +1,15 @@
 {
-  "downloads": "Downloads",
-  "community": "Community",
-  "home": "בית",
-  "branding": "Branding",
+  "guides": "מדריכים",
+  "introduction": "מבוא",
+  "downloads": "הורדות",
+  "community": "קהילה",
+  "home": "דף הבית",
+  "branding": "הנחיות מיתוג",
   "changelog": "יומן שינויים",
-  "contributing": "Contributing",
-  "code_of_conduct": "Code of conduct",
-  "faq": "FAQ",
-  "versions": "Versions",
-  "nightly": "לילי",
-  "privacy_policy": "מדיניות פרטיות"
+  "contributing": "תרומה למיזם",
+  "code_of_conduct": "קוד התנהגות",
+  "faq": "שאלות נפוצות",
+  "versions": "גרסאות",
+  "privacy_policy": "מדיניות פרטיות",
+  "nightly_builds": "גרסאות ליליות"
 }

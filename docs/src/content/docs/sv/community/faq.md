@@ -2,25 +2,25 @@
 title: Vanliga frågor
 ---
 
-Här är några vanliga frågor.
+Här hittar du svar på några vanliga frågor.
 
-## Webb
+## Webben
 
 ### Hur installerar jag webbversionen?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+Klicka på installationsknappen i namnlisten för att installera webbversionen.
+Sedan kan du använda appen offline.
 
-### Flow does not load on Brave
+### Flow laddas inte i Brave
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Om du har valt aggressivt skydd mot digitala fingeravtryck i Brave Shields behöver du byta till standardläget eller bara aktivera blockering av digitala fingeravtryck.
+Klicka på skölden i adressfältet för att ändra inställningen.
+Prova att uppdatera webbläsaren till den senaste versionen.
 
-## Mobil
+## Mobila enheter
 
-### iOS support
+### Stöd för iOS
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Flow finns som förhandsversion för iOS. [Hämta den här](https://flow.linwood.dev/downloads/ios). [Varför finns appen inte i App Store?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

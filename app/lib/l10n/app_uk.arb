@@ -1,15 +1,15 @@
 {
-  "dashboard": "Приладна дошка",
-  "translate": "Переклад",
+  "dashboard": "Огляд",
+  "translate": "Перекласти",
   "calendar": "Календар",
   "resources": "Ресурси",
-  "users": "Спільноти",
+  "users": "Користувачі",
   "user": "Користувач",
   "sources": "Джерела",
-  "sourceNameHint": "Optional, e.g. Work calendar",
-  "readOnly": "Read-only",
-  "readOnlySourceDescription": "This source is read-only. You can view its data, but cannot add, edit, or delete items.",
-  "storedItems": "{count, plural, =0{No stored items} =1{1 stored item} other{{count} stored items}}",
+  "sourceNameHint": "Необов’язково, наприклад «Робочий календар»",
+  "readOnly": "Лише для читання",
+  "readOnlySourceDescription": "Дані цього джерела можна переглядати, але не можна додавати, змінювати чи видаляти.",
+  "storedItems": "{count, plural, =0{Немає збережених елементів} =1{{count} збережений елемент} few{{count} збережені елементи} other{{count} збережених елементів}}",
   "@storedItems": {
     "placeholders": {
       "count": {
@@ -17,81 +17,85 @@
       }
     }
   },
-  "storedItemsDescription": "Counts reflect data stored on this device. Recurring calendar entries are counted once. Sync to update connected sources.",
-  "sourceCountsUnavailable": "Item counts unavailable",
-  "calendarEntries": "Calendar entries",
-  "syncNow": "Sync now",
-  "sourcesDescription": "Manage where your data is stored and keep your connected calendars up to date.",
-  "connectedSources": "Connected sources",
-  "noConnectedSources": "No connected sources yet",
-  "noConnectedSourcesDescription": "Connect a calendar to sync with another device or service. Your local data is always available here.",
-  "localSourceDescription": "Data stored on this device. Open to export your database or view storage details.",
-  "sourceDetails": "Source details",
-  "sourceType": "Source type",
-  "sourceBehavior": "How this source works",
-  "allDeviceCalendars": "All accessible calendars on this device",
-  "selectedCalendars": "Selected calendar IDs",
+  "storedItemsDescription": "Враховано лише дані на цьому пристрої. Повторювані записи календаря враховано один раз. Щоб оновити дані підключених джерел, запустіть синхронізацію.",
+  "sourceCountsUnavailable": "Кількість елементів недоступна",
+  "calendarEntries": "Записи календаря",
+  "syncNow": "Синхронізувати зараз",
+  "sourcesDescription": "Виберіть, де зберігати дані, й оновлюйте підключені календарі.",
+  "connectedSources": "Підключені джерела",
+  "noConnectedSources": "Поки немає підключених джерел",
+  "noConnectedSourcesDescription": "Підключіть календар для синхронізації з іншим пристроєм чи сервісом. Локальні дані завжди доступні тут.",
+  "localSourceDescription": "Дані на цьому пристрої. Відкрийте джерело, щоб експортувати базу даних або дізнатися, скільки місця вона займає.",
+  "sourceDetails": "Відомості про джерело",
+  "sourceType": "Тип джерела",
+  "sourceBehavior": "Як працює джерело",
+  "allDeviceCalendars": "Усі доступні календарі на цьому пристрої",
+  "selectedCalendars": "Ідентифікатори вибраних календарів",
   "settings": "Налаштування",
   "create": "Створити",
-  "information": "Інформація про нас",
+  "information": "Інформація",
   "source": "Джерело",
   "license": "Ліцензія",
   "thirdPartyLicenses": "Ліцензії третіх сторін",
   "documentation": "Документація",
   "privacyPolicy": "Політика конфіденційності",
-  "imprint": "Відомості",
-  "releaseNotes": "Примітки до релізу",
+  "imprint": "Відомості про видавця",
+  "releaseNotes": "Примітки до випуску",
   "changelog": "Список змін",
-  "legal": "Юридичні",
+  "legal": "Правова інформація",
   "personalization": "Персоналізація",
   "design": "Дизайн",
-  "language": "Мова:",
+  "language": "Мова",
   "theme": "Тема",
-  "classic": "Класичний",
-  "systemDefault": "Системна по замовчуванню",
+  "classic": "Класична",
+  "systemDefault": "Як у системі",
   "light": "Світла",
   "dark": "Темна",
   "createResource": "Створити ресурс",
   "cancel": "Скасувати",
-  "name": "Ім'я",
+  "name": "Назва",
   "description": "Опис",
-  "start": "Старт",
-  "next": "Уперед",
+  "start": "Почати",
+  "next": "Далі",
   "skip": "Пропустити",
-  "back": "Відмінити",
+  "back": "Назад",
   "today": "Сьогодні",
   "groups": "Групи",
   "createGroup": "Створити групу",
   "editGroup": "Редагувати групу",
   "list": "Список",
   "day": "День",
-  "week": "Тижні",
+  "week": "Тиждень",
   "month": "Місяць",
   "version": "Версія",
   "intro": "Вступ",
-  "caldavDescription": "Інтерфейс CalDAV надає доступ до ваших даних з будь-якого сервера CalDAV. Він має обмежену підтримку і підтримується тільки основні функції. Ви можете використовувати його для синхронізації ваших даних з іншими пристроями або сервісами.",
-  "webdavDescription": "Інтерфейс WebDAV дозволяє отримати доступ до ваших даних з будь-якого сервера WebDAV. Файли та директорії для зберігання даних. Ви можете використовувати їх для синхронізації ваших даних з іншими пристроями або сервісами.",
+  "caldavDescription": "Підключіться до будь-якого сервера CalDAV для синхронізації з іншими пристроями або сервісами. Доступні лише основні функції.",
+  "webdavDescription": "Синхронізуйте дані з іншими пристроями або сервісами через будь-який сервер WebDAV. Дані зберігаються у файлах і папках.",
   "server": "Сервер",
-  "serverDescription": "Синхронізація даних з рідним сервером Linwood Flow. Рекомендується для користувачів, які хочуть самотужки їх дані.",
-  "googleDescription": "Синхронізуйте ваші дані з Google. Це рекомендується для користувачів, які хочуть використовувати свій обліковий запис Google, щоб отримати доступ до їх даних. Не всі функції доступні для цієї опції.",
-  "microsoftDescription": "Синхронізуйте свої дані з Microsoft. Рекомендується для користувачів, які хочуть використовувати свій обліковий запис Microsoft, щоб отримати доступ до їх даних. Не всі функції доступні для цієї опції.",
+  "serverDescription": "Синхронізуйте дані із сервером Linwood Flow. Радимо цей варіант, якщо ви хочете зберігати дані на власному сервері.",
+  "googleDescription": "Використовуйте обліковий запис Google для доступу до даних і синхронізації. Деякі функції недоступні.",
+  "microsoftDescription": "Використовуйте обліковий запис Microsoft для доступу до даних і синхронізації. Деякі функції недоступні.",
   "addSource": "Додати джерело",
-  "local": "Місцевий",
+  "local": "Локальне",
   "close": "Закрити",
-  "unknown": "Не вказано",
+  "unknown": "Невідомо",
   "loading": "Завантаження",
   "export": "Експорт",
   "createEvent": "Створити подію",
   "save": "Зберегти",
-  "allSources": "Всі джерела",
+  "allSources": "Усі джерела",
   "editEvent": "Редагувати подію",
   "end": "Кінець",
-  "location": "Місцезнаходження",
+  "location": "Місце",
   "status": "Статус",
-  "confirmed": "Підтверджений",
-  "draft": "Креслення",
+  "color": "Колір",
+  "defaultColor": "Типовий колір",
+  "colorHex": "Колір у форматі HEX",
+  "invalidColorHex": "Введіть шестизначний код кольору у форматі HEX, наприклад #4CAF50.",
+  "confirmed": "Підтверджено",
+  "draft": "Чернетка",
   "cancelled": "Скасовано",
-  "general": "Загальні налаштування",
+  "general": "Загальні",
   "notes": "Нотатки",
   "createNote": "Створити нотатку",
   "editNote": "Редагувати нотатку",
@@ -102,8 +106,8 @@
   "indicatorErrorDescription": "Сталася помилка під час завантаження даних.",
   "tryAgain": "Спробуйте ще раз",
   "refresh": "Оновити",
-  "neverSynced": "Not synchronized yet",
-  "lastSuccessfulSync": "Last successful sync: {time}",
+  "neverSynced": "Синхронізація ще не виконувалася",
+  "lastSuccessfulSync": "Остання успішна синхронізація: {time}",
   "@lastSuccessfulSync": {
     "placeholders": {
       "time": {
@@ -111,9 +115,9 @@
       }
     }
   },
-  "invalidUrl": "Enter a valid HTTP or HTTPS URL",
-  "sourceAlreadyExists": "This source is already connected.",
-  "connectionFailed": "Connection failed: {error}",
+  "invalidUrl": "Введіть дійсну URL-адресу з протоколом HTTP або HTTPS",
+  "sourceAlreadyExists": "Це джерело вже підключено.",
+  "connectionFailed": "Не вдалося підключитися: {error}",
   "@connectionFailed": {
     "placeholders": {
       "error": {
@@ -121,14 +125,14 @@
       }
     }
   },
-  "showPassword": "Show password",
-  "hidePassword": "Hide password",
-  "endBeforeStart": "The end must not be before the start.",
-  "repeatUntilBeforeStart": "The repeat end must not be before the first occurrence.",
-  "saveFailed": "The changes could not be saved. Try again.",
-  "deleteFailed": "The item could not be deleted. Try again.",
-  "futureAlarmRequired": "An active alarm must be scheduled in the future.",
-  "deleteAlarm": "Delete alarm {name}",
+  "showPassword": "Показати пароль",
+  "hidePassword": "Приховати пароль",
+  "endBeforeStart": "Час завершення не може передувати часу початку.",
+  "repeatUntilBeforeStart": "Дата завершення повторів не може передувати першій події.",
+  "saveFailed": "Не вдалося зберегти зміни. Спробуйте ще раз.",
+  "deleteFailed": "Не вдалося видалити елемент. Спробуйте ще раз.",
+  "futureAlarmRequired": "Виберіть для ввімкненого будильника час у майбутньому.",
+  "deleteAlarm": "Видалити будильник «{name}»",
   "@deleteAlarm": {
     "placeholders": {
       "name": {
@@ -136,7 +140,7 @@
       }
     }
   },
-  "deleteAlarmDescription": "Are you sure you want to delete the alarm {name}?",
+  "deleteAlarmDescription": "Ви впевнені, що хочете видалити будильник «{name}»?",
   "@deleteAlarmDescription": {
     "placeholders": {
       "name": {
@@ -144,7 +148,7 @@
       }
     }
   },
-  "deleteCalendarItem": "Delete calendar item {name}",
+  "deleteCalendarItem": "Видалити запис «{name}» із календаря",
   "@deleteCalendarItem": {
     "placeholders": {
       "name": {
@@ -152,7 +156,7 @@
       }
     }
   },
-  "deleteCalendarItemDescription": "Are you sure you want to delete the calendar item {name}?",
+  "deleteCalendarItemDescription": "Ви впевнені, що хочете видалити запис «{name}» із календаря?",
   "@deleteCalendarItemDescription": {
     "placeholders": {
       "name": {
@@ -160,7 +164,7 @@
       }
     }
   },
-  "eventInfo": "{event} {date} о {time} в {location} ({status})",
+  "eventInfo": "{event}, {date} о {time}, {location} ({status})",
   "@eventInfo": {
     "placeholders": {
       "event": {
@@ -187,8 +191,8 @@
   },
   "filter": "Фільтр",
   "done": "Виконано",
-  "inProgress": "Обробка",
-  "note": "Примітка",
+  "inProgress": "У процесі",
+  "note": "Нотатка",
   "delete": "Видалити",
   "edit": "Редагувати",
   "deleteGroup": "Видалити групу {name}",
@@ -225,13 +229,13 @@
   "events": "Події",
   "past": "Минуле",
   "decentralized": "Децентралізовано",
-  "decentralizedDescription": "Децентралізований інтерфейс дозволяє отримати доступ до ваших даних з будь-якого децентралізованого сервера. Ви можете використовувати його для синхронізації ваших даних з іншими пристроями або сервісами.",
+  "decentralizedDescription": "Синхронізуйте дані з іншими пристроями або сервісами через будь-який децентралізований сервер.",
   "importFile": "Імпортувати файл",
-  "importFileDescription": "Імпортуйте файл з вашого пристрою. Ви можете імпортувати файл бази даних з іншого файлу Linwood Flow екземпляра або звичний файл календаря.",
-  "icalDescription": "Інтерфейс iCal дозволяє вам отримати доступ до ваших даних з будь-якого сервера iCal. Він може читати лише дані і не підтримує запис. Ви можете використати його для синхронізації даних з іншими пристроями чи службами, які не підтримують CalDAV.",
-  "deviceCalendar": "Device calendar",
-  "deviceCalendarDescription": "View and manage events in the calendars on this device.",
-  "resource": "Ресурси",
+  "importFileDescription": "Виберіть на пристрої файл бази даних з іншої інсталяції Linwood Flow або звичайний файл календаря.",
+  "icalDescription": "Підключіть календар із будь-якого сервера iCal у режимі читання. Так можна синхронізувати дані з пристроями й сервісами без підтримки CalDAV.",
+  "deviceCalendar": "Календар пристрою",
+  "deviceCalendarDescription": "Переглядайте події в календарях на цьому пристрої та керуйте ними.",
+  "resource": "Ресурс",
   "editResource": "Редагувати ресурс",
   "deleteResource": "Видалити ресурс {name}",
   "@deleteResource": {
@@ -275,12 +279,12 @@
       }
     }
   },
-  "pending": "Очікує підтвердження",
+  "pending": "Без дати",
   "removeEvent": "Видалити подію",
   "event": "Подія",
-  "nativeTitleBar": "Область заголовка",
+  "nativeTitleBar": "Системний рядок заголовка",
   "blocked": "Заблоковано",
-  "countEvents": "{count, plural, =0 {Немає подій} one {1 подія} other {{count} події}}",
+  "countEvents": "{count, plural, =0{Немає подій} one{{count} подія} few{{count} події} other{{count} подій}}",
   "@countEvents": {
     "placeholders": {
       "count": {
@@ -290,10 +294,10 @@
     }
   },
   "import": "Імпорт",
-  "confirmImport": "Ви впевнені, що хочете імпортувати його?",
+  "confirmImport": "Імпортувати вибрані дані?",
   "welcome": "Вітаємо",
-  "url": "Адреса",
-  "username": "Ім'я користувача",
+  "url": "URL-адреса",
+  "username": "Ім’я користувача",
   "password": "Пароль",
   "connect": "Підключитися",
   "data": "Дані",
@@ -301,11 +305,11 @@
   "synced": "Синхронізовано",
   "error": "Помилка",
   "always": "Завжди",
-  "noMobile": "Немає мобільного телефону",
+  "noMobile": "Без мобільного інтернету",
   "manual": "Вручну",
   "syncMode": "Режим синхронізації",
-  "todo": "Todo",
-  "appointment": "Посада",
+  "todo": "Завдання",
+  "appointment": "Зустріч",
   "moment": "Момент",
   "time": "Час",
   "deleteEvent": "Видалити подію {name}",
@@ -329,20 +333,20 @@
   "createAppointment": "Створити зустріч",
   "editAppointment": "Редагувати зустріч",
   "createMoment": "Створити момент",
-  "editMoment": "Змінити момент",
-  "convertToNote": "Конвертувати в нотатку",
-  "convertToTodo": "Перетворити на todo",
-  "open": "Відкриті",
+  "editMoment": "Редагувати момент",
+  "convertToNote": "Перетворити на нотатку",
+  "convertToTodo": "Перетворити на завдання",
+  "open": "Відкрити",
   "limited": "Обмежений",
   "notSet": "Не задано",
-  "createPending": "Створити в очікуванні",
-  "editPending": "Редагування в очікуванні",
-  "convertTo": "Конвертувати в",
-  "comingSoon": "Чекайте вже скоро",
+  "createPending": "Створити запис без дати",
+  "editPending": "Редагувати запис без дати",
+  "convertTo": "Перетворити на",
+  "comingSoon": "Незабаром",
   "notSupported": "Не підтримується",
   "databaseVersion": "Версія бази даних",
-  "minimize": "Minimize",
-  "maximize": "Maximize",
+  "minimize": "Згорнути",
+  "maximize": "Розгорнути",
   "restore": "Відновити",
   "markdownIsSupported": "Markdown підтримується",
   "createLabel": "Створити мітку",
@@ -368,35 +372,35 @@
       }
     }
   },
-  "bold": "Bold",
-  "italic": "Italic",
+  "bold": "Напівжирний",
+  "italic": "Курсив",
   "strikethrough": "Закреслений",
   "code": "Код",
-  "link": "Лінк",
+  "link": "Посилання",
   "codeBlock": "Блок коду",
-  "quote": "Цитувати",
+  "quote": "Цитата",
   "numberedList": "Нумерований список",
-  "density": "Густина",
-  "compact": "Компактний",
-  "comfortable": "Комфортний",
+  "density": "Щільність інтерфейсу",
+  "compact": "Компактна",
+  "comfortable": "Комфортна",
   "standard": "Стандартна",
   "highContrast": "Високий контраст",
   "labels": "Мітки",
-  "systemLocale": "Мова локалізації системи",
-  "notebooks": "Ноутбуки",
-  "createNotebook": "Створити зошит",
+  "systemLocale": "Мова системи",
+  "notebooks": "Блокноти",
+  "createNotebook": "Створити блокнот",
   "editNotebook": "Редагувати блокнот",
   "update": "Оновити",
   "currentVersion": "Поточна версія",
   "checkForUpdates": "Перевірити наявність оновлень",
-  "checkForUpdatesWarning": "Перевірка оновлень з’єднується з веб-сайтом Flow для отримання інформації.",
+  "checkForUpdatesWarning": "Щоб перевірити наявність оновлень, застосунок підключиться до сайту Flow.",
   "usingLatestStable": "Ви використовуєте останню стабільну версію",
   "usingLatestNightly": "Ви використовуєте останню нічну версію",
   "updateNow": "Оновити зараз",
-  "stable": "Стабільний",
+  "stable": "Стабільна",
   "nightly": "Нічна",
   "updateAvailable": "Доступне оновлення",
-  "countItems": "{count, plural, =0 {Немає елементів} one {1 об'єкт} other {{count} елементи}}",
+  "countItems": "{count, plural, =0{Немає елементів} one{{count} елемент} few{{count} елементи} other{{count} елементів}}",
   "@countItems": {
     "placeholders": {
       "count": {
@@ -409,11 +413,39 @@
   "desktop": "Стільниця",
   "restoreSettingsFromFile": "Відновити налаштування з файлу",
   "exportSettingsToFile": "Експорт налаштувань у файл",
-  "alarm": "Alarm",
+  "reminders": "Нагадування",
+  "defaultReminders": "Типові нагадування для нових записів календаря",
+  "atStart": "На початку",
+  "minutesBefore": "{count, plural, =1{За {count} хвилину} few{За {count} хвилини} other{За {count} хвилин}}",
+  "@minutesBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursBefore": "{count, plural, =1{За {count} годину} few{За {count} години} other{За {count} годин}}",
+  "@hoursBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysBefore": "{count, plural, =1{За {count} день} few{За {count} дні} other{За {count} днів}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderFailed": "Не вдалося оновити сповіщення календаря. Перевірте дозволи на надсилання сповіщень і встановлення будильників.",
+  "alarm": "Будильник",
   "enabled": "Увімкнено",
   "countdown": "Зворотний відлік",
-  "unlink": "Розірвання зв'язку",
-  "removeSource": "Remove source {name}",
+  "unlink": "Від’єднати",
+  "removeSource": "Видалити джерело «{name}»",
   "@removeSource": {
     "placeholders": {
       "name": {
@@ -421,7 +453,7 @@
       }
     }
   },
-  "removeSourceDescription": "Remove {name} from Flow? Its account settings and saved credentials will be removed.",
+  "removeSourceDescription": "Видалити джерело «{name}» з Flow? Налаштування облікового запису й збережені дані для входу буде видалено.",
   "@removeSourceDescription": {
     "placeholders": {
       "name": {
@@ -429,19 +461,19 @@
       }
     }
   },
-  "noAlarms": "Немає будильників для відображення.",
+  "noAlarms": "Немає будильників.",
   "allDay": "Увесь день",
-  "repeat": "Repeat",
-  "repeatFrequency": "Frequency",
-  "repeatInterval": "Interval",
-  "repeatIntervalHelper": "Repeat every n periods",
-  "repeatDaily": "Daily",
-  "repeatWeekly": "Weekly",
-  "repeatMonthly": "Monthly",
-  "repeatYearly": "Yearly",
-  "repeatWeekdays": "Weekdays",
-  "repeatMonthDays": "Month days",
-  "repeatOccurrences": "Occurrences (optional)",
-  "repeatOccurrencesHelper": "Leave empty for no count limit",
-  "repeatUntil": "Until (optional)"
+  "repeat": "Повторювати",
+  "repeatFrequency": "Частота",
+  "repeatInterval": "Інтервал",
+  "repeatIntervalHelper": "Через скільки періодів повторювати",
+  "repeatDaily": "Щодня",
+  "repeatWeekly": "Щотижня",
+  "repeatMonthly": "Щомісяця",
+  "repeatYearly": "Щороку",
+  "repeatWeekdays": "Дні тижня",
+  "repeatMonthDays": "Дні місяця",
+  "repeatOccurrences": "Кількість повторів (необов’язково)",
+  "repeatOccurrencesHelper": "Залиште поле порожнім, щоб не обмежувати кількість повторів",
+  "repeatUntil": "До (необов’язково)"
 }

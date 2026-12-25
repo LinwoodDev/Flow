@@ -1,26 +1,26 @@
 ---
-title: Frequently Asked Questions
+title: Gyakori kérdések
 ---
 
-Here are some frequently asked questions.
+Itt megtalálja a gyakori kérdésekre adott válaszokat.
 
 ## Web
 
-### How do I install the web version?
+### Hogyan telepíthetem a webes verziót?
 
-You can install the web version by clicking on the install button in the title bar.
-After that you can use this app offline.
+Kattintson a címsorban lévő telepítés gombra.
+Ezután internetkapcsolat nélkül is használhatja az alkalmazást.
 
-### Flow does not load on Brave
+### A Flow nem töltődik be a Brave böngészőben
 
-Brave Users who have set the 'Block Fingerprinting' Shield setting to Aggressive, need to change it to 'Standard' or just plain 'Block Fingerprinting'.
-Click on the shield icon in the address bar to change the setting.
-Try updating your browser to the latest version.
+Ha a Brave pajzsainál az ujjlenyomat-képzés tiltását agresszívre állította, váltson normál módra, vagy egyszerűen kapcsolja be az ujjlenyomat-képzés tiltását.
+A beállítás módosításához kattintson a címsorban lévő pajzsra.
+Próbálja meg frissíteni a böngészőt a legújabb verzióra.
 
-## Mobil
+## Mobileszközök
 
-### iOS support
+### iOS-támogatás
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+A Flow előzetes verziója iOS-en is elérhető. [Innen töltheti le](https://flow.linwood.dev/downloads/ios). [Miért nincs az App Store-ban?](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+תכנון אירועים, ניהול משימות וכתיבת פתקים בלוח שנה אחד

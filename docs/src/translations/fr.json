@@ -1,13 +1,15 @@
 {
+  "guides": "Guides",
+  "introduction": "Introduction",
   "downloads": "Téléchargements",
   "community": "Communauté",
-  "home": "Domicile",
-  "branding": "Image de marque",
+  "home": "Accueil",
+  "branding": "Identité visuelle",
   "changelog": "Historique des modifications",
   "contributing": "Contribuer",
   "code_of_conduct": "Code de conduite",
-  "faq": "Foire Aux Questions",
+  "faq": "Foire aux questions",
   "versions": "Versions",
-  "nightly": "Nuit",
-  "privacy_policy": "Politique de confidentialité"
+  "privacy_policy": "Politique de confidentialité",
+  "nightly_builds": "Versions de développement"
 }

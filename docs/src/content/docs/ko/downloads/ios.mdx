@@ -2,19 +2,20 @@
 title: iOS
 ---
 
-![Nightly release version](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+![나이틀리 버전](https://img.shields.io/badge/dynamic/yaml?color=f7d28c&label=Nightly&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FLinwoodDev%2FFlow%2Fnightly%2Fapp%2Fpubspec.yaml&style=for-the-badge)
+
 
 import {CardGrid, TabItem, Tabs} from '@astrojs/starlight/components';
 import DownloadButton from '/src/components/DownloadButton.astro';
 
 :::warning
 
-The iOS version of Flow is in preview and may not work as expected.
-Click [here](https://github.com/LinwoodDev/Flow/issues/244) to visit the issue on GitHub to find current known bugs and updates. Please report any issues there.
+Flow의 iOS 버전은 아직 미리 보기 단계이므로 제대로 작동하지 않을 수 있습니다.
+[GitHub에서 알려진 문제와 업데이트를 확인하세요](https://github.com/LinwoodDev/Flow/issues/244). 문제가 발생하면 그곳에 제보해 주세요.
 
 :::
 
-## Links
+## 링크
 
 <Tabs>
 <TabItem label="Nightly">
@@ -24,26 +25,26 @@ Click [here](https://github.com/LinwoodDev/Flow/issues/244) to visit the issue o
 </TabItem>
 </Tabs>
 
-Read more about the nightly version of Flow [here](/community/nightly).
+[Flow 나이틀리 버전에 대해 자세히 알아보세요](/community/nightly).
 
-## Installing
+## 설치
 
-The IPA file we distribute is unsigned. This means you'll have to sign it yourself before being able to install it onto your iOS device. \
-Fortunately, there are projects like [AltStore](https://altstore.io) (open source) or [sideloadly](https://sideloadly.io) (closed source). \
+배포하는 IPA 파일은 서명되지 않았습니다. 따라서 iOS 기기에 설치하기 전에 직접 서명해야 합니다. \
+[AltStore](https://altstore.io)나 [Sideloadly](https://sideloadly.io) 등을 사용할 수 있습니다. \
 \
-You do need an Apple ID for sideloading Flow. We recommend creating a new one especially for this purpose. Please log into [Apple Developer](https://developer.apple.com) at least once and accept their terms.
+Flow를 사이드로드하려면 Apple ID가 필요합니다. 전용 Apple ID를 새로 만드는 것이 좋습니다. [Apple Developer](https://developer.apple.com)에 한 번 이상 로그인하고 약관에 동의하세요.
 \
-If your device is running iOS 16.0 or newer, enable developer mode in Settings/Privacy/Developer Mode.
+iOS 16.0 이상에서는 ‘설정’ → ‘개인정보 보호 및 보안’ → ‘개발자 모드’에서 개발자 모드를 켜세요.
 
-## Installing (AltStore)
+## 설치 (AltStore)
 
-1. Set up AltStore using the instructions provided on the AltStore website.
-2. Get a copy of the IPA file onto your device. The best way is to download it using a web browser or sending a zip file containing the IPA to yourself. Do not use Airdrop. Also, do not send the file directly to yourself. You might not be able to open it.
-3. Open the IPA file, use the "share" menu and tap "AltStore". If your device is connected to your PC running AltServer (wired or wirelessly) it'll install automatically.
+1. AltStore 웹사이트의 안내에 따라 AltStore를 설정하세요.
+2. 기기에 IPA 파일을 복사하세요. 웹 브라우저로 다운로드하거나 IPA 파일을 ZIP으로 압축해 자신에게 보내는 것이 좋습니다. AirDrop은 사용하지 마세요. IPA 파일을 압축하지 않고 자신에게 바로 보내지도 마세요. 파일을 열 수 없을 수도 있습니다.
+3. IPA 파일을 열고 공유 메뉴에서 ‘AltStore’를 탭하세요. 기기가 AltServer를 실행하는 PC에 유선 또는 무선으로 연결되어 있으면 앱이 자동으로 설치됩니다.
 
-## Installing (Sideloadly)
+## 설치 (Sideloadly)
 
-1. Set up Sideloadly using the guides provided on sideloadly.io.
-2. Open sideloadly on your PC.
-3. Add the IPA in the top right corner, select your device and Apple ID. Click Start. The app will be installed onto your device.
-   If you get a popup saying a developer isn't trusted go to Settings/General/VPN and Device Management and change that.
+1. sideloadly.io의 안내에 따라 Sideloadly를 설정하세요.
+2. PC에서 Sideloadly를 여세요.
+3. 오른쪽 위에서 IPA 파일을 추가하고 기기와 Apple ID를 선택하세요. ‘Start’를 클릭하세요. 기기에 앱이 설치됩니다.
+신뢰할 수 없는 개발자라는 알림이 뜨면 ‘설정’ → ‘일반’ → ‘VPN 및 기기 관리’에서 해당 개발자를 신뢰하도록 설정하세요.

@@ -1,22 +1,22 @@
 ---
-title: Community
+title: 社群
 ---
 
-Welcome to the community section.
+歡迎來到社群專區。
 
-## Acknowledgements
+## 致謝
 
-A special thanks goes to:
+特別感謝以下專案的協助
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) 提供跨平台使用者介面框架
+* [window_manager](https://github.com/leanflutter/window_manager) 提供桌面視窗管理功能
+* [Starlight](https://github.com/withastro/starlight) 提供說明文件框架
+* [Phosphor Icons](https://phosphoricons.com/) 提供圖示
 
-All other licenses can you found in the settings.
+您可以在設定中查看其他所有授權條款。
 
-## Useful links
+## 實用連結
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

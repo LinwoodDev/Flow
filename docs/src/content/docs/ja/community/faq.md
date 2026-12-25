@@ -1,26 +1,26 @@
 ---
-title: よく寄せられる質問
+title: よくある質問
 ---
 
-よくある質問をいくつか紹介します。
+よく寄せられる質問とその回答をまとめました。
 
-## ウェブ
+## ウェブ版
 
-### Webバージョンをインストールするにはどうすればいいですか?
+### ウェブ版をインストールするには？
 
-タイトルバーにあるインストールボタンをクリックして、Web版をインストールすることができます。
-その後、このアプリをオフラインで使用できます。
+タイトルバーのインストールボタンをクリックしてください。
+インストール後はオフラインでも利用できます。
 
-### Flow does not load on Brave
+### Brave で Flow を読み込めない
 
-「指紋認証をブロックする」シールドを攻撃的に設定したユーザーは、単に「標準」または「指紋認証をブロック」に変更する必要があります。
-アドレスバーのシールドアイコンをクリックして設定を変更します。
-ブラウザを最新バージョンに更新してみてください。
+Brave Shields の「フィンガープリントをブロック」を「厳格」に設定している場合は、「標準」または通常の「フィンガープリントをブロック」に変更してください。
+アドレスバーの盾のアイコンをクリックすると設定を変更できます。
+ブラウザーを最新版に更新してみてください。
 
 ## モバイル
 
-### iOS support
+### iOS への対応
 
 > [#244](https://github.com/LinwoodDev/Butterfly/issues/244)
 
-Flow is available on iOS as preview. Click [here](https://flow.linwood.dev/downloads/ios) to download it. See [here](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878) why it's not available on the App Store.
+Flow の iOS 版はプレビューとして提供しています。 [こちらからダウンロードできます](https://flow.linwood.dev/downloads/ios)。 [App Store で配信していないのはなぜですか？](https://github.com/LinwoodDev/Butterfly/issues/244#issuecomment-1935460878)

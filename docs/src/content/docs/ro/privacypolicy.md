@@ -1,71 +1,62 @@
 ---
-title: Politica de confidenţialitate
+title: Politica de confidențialitate
 tableOfContents: false
 ---
 
-Aceasta este politica de confidențialitate a aplicației. Vă rugăm să o citiţi cu atenţie.
-Click [here](https://go.linwood.dev/privacypolicy) to read the privacy policy of the website.
+Aceasta este politica de confidențialitate a aplicației. Te rugăm să o citești cu atenție.
+[Citește politica de confidențialitate a site-ului](https://go.linwood.dev/privacypolicy).
 
-CodeDoctor a construit aplicația Flow ca aplicație Open Source. Acest SERVICE este furnizat de CodeDoctor fără costuri și este destinat utilizării așa cum este.
+CodeDoctor a creat Flow ca aplicație cu sursă deschisă. CodeDoctor oferă acest SERVICIU gratuit, pentru a fi folosit ca atare.
 
-Această pagină este folosită pentru a informa vizitatorii cu privire la politicile mele cu privire la colecție, utilizarea și divulgarea de informații personale în cazul în care cineva a decis să folosească serviciul meu.
+Pe această pagină le explic vizitatorilor cum colectez, folosesc și divulg datele personale ale celor care aleg să îmi folosească Serviciul.
 
-Dacă alegi să folosești serviciul meu, atunci ești de acord cu colectarea și utilizarea informațiilor legate de această politică. Informațiile personale pe care le colectez sunt folosite pentru furnizarea și îmbunătățirea
-Serviciului. Nu voi folosi și nici nu voi împărtăși informațiile tale cu nimeni, cu excepția celor descrise în această Politică de confidențialitate.
+Dacă folosești Serviciul, accepți colectarea și folosirea informațiilor conform acestei politici. Folosesc datele personale colectate pentru a furniza și a îmbunătăți Serviciul. Nu îți voi folosi sau comunica datele altor persoane decât în situațiile descrise în această politică.
 
-Termenii utilizaţi în această Politică de Confidenţialitate au aceleaşi înţelesuri ca în Termenii şi Condiţiile noastre, care este accesibil în Flux, cu excepția cazului în care se prevede altfel în prezenta politică de confidențialitate.
+Dacă această politică de confidențialitate nu prevede altfel, termenii au același sens ca în Termenii și condițiile noastre, disponibile în Flow.
 
-**Colectarea și utilizarea informațiilor**
+**Colectarea și folosirea informațiilor**
 
-Pentru o experiență mai bună, în timp ce folosesc serviciul nostru, vă pot cere să ne furnizați anumite informații care pot fi identificate personal. Informațiile pe care le solicit vor fi păstrate pe dispozitivul dvs. și
-nu sunt colectate de mine în niciun fel.
+Pentru o experiență mai bună, îți pot solicita anumite informații care permit identificarea ta în timpul folosirii Serviciului. Informațiile cerute rămân pe dispozitivul tău și nu le colectez în niciun fel.
 
-Aplicația folosește servicii terțe care pot colecta informații folosite pentru a vă identifica.
+Aplicația folosește servicii terțe care pot colecta informații pentru a te identifica.
 
-Link către politica de confidențialitate a furnizorilor terți de servicii utilizați de aplicație
+Linkuri către politicile de confidențialitate ale furnizorilor terți de servicii folosiți de aplicație
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+* [Google Play Services](https://www.google.com/policies/privacy/)
 
-**Cookies**
+**Module cookie**
 
-Cookie-urile sunt fișiere cu o cantitate mică de date care sunt utilizate în mod curent ca identificatori unici anonimi. Acestea sunt trimise browser-ului tău de pe site-urile pe care le vizitezi și sunt stocate pe
-memoria internă a dispozitivului.
+Modulele cookie sunt fișiere cu un volum mic de date, folosite de obicei ca identificatori anonimi unici. Site-urile pe care le vizitezi le trimit browserului, iar acesta le salvează în memoria internă a dispozitivului.
 
-Acest serviciu nu folosește aceste „cookies” în mod explicit. Cu toate acestea, aplicația poate utiliza codul și bibliotecile terțe care folosesc "cookies" pentru a colecta informații și a îmbunătăți serviciile lor. Aveți opțiunea
-de a accepta sau refuza aceste cookie-uri și de a ști când un cookie este trimis pe dispozitivul dvs. Dacă alegeți să refuzați cookie-urile noastre, este posibil să nu puteți utiliza unele porțiuni din acest serviciu.
+Serviciul nu folosește direct aceste module cookie. Aplicația poate folosi însă cod și biblioteci terțe care utilizează module cookie pentru a colecta informații și a-și îmbunătăți serviciile. Poți accepta sau refuza aceste module cookie și poți afla când sunt trimise pe dispozitivul tău. Dacă refuzi modulele noastre cookie, este posibil să nu poți folosi anumite părți ale Serviciului.
 
 **Furnizori de servicii**
 
-Pot angaja societăți terțe și persoane fizice din următoarele motive:
+Pot apela la firme și persoane din afara organizației în următoarele scopuri.
 
-- Pentru a facilita serviciul nostru;
-- Furnizarea serviciului în numele nostru;
-- Pentru a efectua servicii conexe serviciilor sau
-- Pentru a ne ajuta în analizarea modului în care este folosit serviciul nostru.
+* Pentru a facilita funcționarea Serviciului,
+* pentru a furniza Serviciul în numele nostru,
+* pentru a presta servicii conexe sau
+* pentru a ne ajuta să analizăm modul de utilizare a Serviciului.
 
-Doresc să informez utilizatorii acestui serviciu că aceşti terţi au acces la informaţiile dumneavoastră personale. Motivul este de a îndeplini sarcinile care le-au fost atribuite în numele nostru. Cu toate acestea, ei sunt obligați
-să nu dezvăluie sau să folosească informațiile în alt scop.
+Doresc să informez utilizatorii Serviciului că acești terți au acces la datele lor personale. Accesul le este necesar pentru a îndeplini sarcinile încredințate în numele nostru. Au însă obligația să nu divulge sau să folosească datele în alte scopuri.
 
-**Security**
+**Securitate**
 
-Apreciez încrederea dvs. în furnizarea de informații personale, astfel că ne străduim să folosim mijloace acceptabile din punct de vedere comercial de protejare a acestora. Reţineţi însă că nu există nicio metodă de transmitere prin internet,
-sau metoda de stocare electronică este 100% sigură și fiabilă și nu îi pot garanta securitatea absolută.
+Apreciez încrederea pe care ne-o acorzi oferindu-ne datele tale personale, așa că încercăm să le protejăm prin mijloace acceptate în practica comercială. Nicio metodă de transmitere prin internet sau de stocare electronică nu este complet sigură și fiabilă, deci nu pot garanta securitatea absolută.
 
-**Link-uri către alte site-uri**
+**Linkuri către alte site-uri**
 
-Acest serviciu poate conține link-uri către alte site-uri. Dacă faceți clic pe un link terț, veți fi direcționat către acel site. Reţineţi că aceste site-uri externe nu sunt exploatate de mine. Prin urmare, vă sfătuiesc insistent
-să revizuiţi Politica de confidenţialitate a acestor site-uri. Nu am control și nu îmi asum nicio responsabilitate pentru conținutul, politicile de confidențialitate sau practicile niciunui site sau serviciu terț.
+Serviciul poate conține linkuri către alte site-uri. Dacă accesezi un link extern, vei ajunge pe site-ul respectiv. Nu administrez acele site-uri externe. Îți recomand insistent să le consulți politicile de confidențialitate. Nu controlez conținutul, politicile de confidențialitate sau practicile site-urilor și serviciilor terțe și nu îmi asum răspunderea pentru acestea.
 
-**Modificări ale acestei Politici de confidenţialitate**
+**Modificări ale politicii de confidențialitate**
 
-Pot actualiza Politica noastră de confidențialitate din când în când. De aceea, vi se recomandă să revizuiţi periodic această pagină pentru a vedea orice modificări. Vă voi notifica orice modificări postând noua Politică de Confidențialitate pe această pagină
-.
+Pot actualiza periodic politica noastră de confidențialitate. Îți recomand să verifici din când în când dacă au apărut schimbări pe această pagină. Te voi informa despre modificări publicând noua politică de confidențialitate pe această pagină.
 
-Această politică este eficientă începând cu 2021-02-07.
+Această politică este în vigoare din 7 februarie 2021.
 
-**Contact Us**
+**Contactează-ne**
 
-Dacă aveți întrebări sau sugestii despre Politica mea de confidențialitate, nu ezitați să mă contactați la contact@linwood.dev.
+Pentru întrebări sau sugestii despre politica mea de confidențialitate, scrie-mi la contact@linwood.dev.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated
-by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Această politică a fost creată pe [privacypolicytemplate.net](https://privacypolicytemplate.net) și adaptată cu [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

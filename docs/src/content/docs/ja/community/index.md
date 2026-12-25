@@ -2,21 +2,21 @@
 title: コミュニティ
 ---
 
-コミュニティセクションへようこそ。
+コミュニティへようこそ。
 
 ## 謝辞
 
-特別な感謝は次のとおりです:
+特に以下のプロジェクトに感謝します。
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter)（クロスプラットフォームの UI フレームワーク）
+* [window_manager](https://github.com/leanflutter/window_manager)（デスクトップのウィンドウ管理）
+* [Starlight](https://github.com/withastro/starlight)（ドキュメント用フレームワーク）
+* [Phosphor Icons](https://phosphoricons.com/)（アイコン）
 
-他のすべてのライセンスは、設定で見つけることができます。
+その他のライセンスはすべて設定で確認できます。
 
-## 有用なリンク
+## 便利なリンク
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

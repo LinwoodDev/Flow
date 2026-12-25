@@ -2,21 +2,21 @@
 title: Gemeenschap
 ---
 
-Welkom bij de community sectie.
+Welkom bij de Flow-gemeenschap.
 
-## Erkenningen
+## Dankwoord
 
-Een speciale dank aan:
+We bedanken in het bijzonder:
 
-- [Flutter](https://github.com/flutter/flutter) for providing this useful crossplatform ui framework
-- [window_manager](https://github.com/leanflutter/window_manager) for all this useful desktop window features
-- [Starlight](https://github.com/withastro/starlight) for an easy-to-use static react documentation framework
-- [Phosphor Icons](https://phosphoricons.com/) for the beautiful icons
+* [Flutter](https://github.com/flutter/flutter) voor het framework voor platformonafhankelijke gebruikersinterfaces
+* [window_manager](https://github.com/leanflutter/window_manager) voor het vensterbeheer op de desktop
+* [Starlight](https://github.com/withastro/starlight) voor het documentatieframework
+* [Phosphor Icons](https://phosphoricons.com/) voor de pictogrammen
 
 Alle andere licenties vind je in de instellingen.
 
-## Nuttige links
+## Handige links
 
-- [GitHub](https://github.com/LinwoodDev/Flow)
-- [Discord](https://go.linwood.dev/discord)
-- [Matrix](https://go.linwood.dev/matrix)
+* [GitHub](https://github.com/LinwoodDev/Flow)
+* [Discord](https://go.linwood.dev/discord)
+* [Matrix](https://go.linwood.dev/matrix)

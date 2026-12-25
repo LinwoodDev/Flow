@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Lên kế hoạch cho sự kiện, quản lý việc cần làm và ghi chú trong cùng một lịch

@@ -1,4 +1,6 @@
 {
+  "guides": "Guides",
+  "introduction": "Introduction",
   "downloads": "Downloads",
   "community": "Community",
   "home": "Home",
@@ -8,6 +10,6 @@
   "code_of_conduct": "Code of conduct",
   "faq": "FAQ",
   "versions": "Versions",
-  "nightly": "Nightly",
+  "nightly_builds": "Nightly builds",
   "privacy_policy": "Privacy policy"
 }

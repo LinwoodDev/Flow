@@ -1,13 +1,15 @@
 {
+  "guides": "الأدلة",
+  "introduction": "مقدمة",
   "downloads": "التنزيلات",
   "community": "المجتمع",
-  "home": "المنزل",
-  "branding": "العلامة",
-  "changelog": "تغيير",
+  "home": "الرئيسية",
+  "branding": "الهوية البصرية",
+  "changelog": "سجل التغييرات",
   "contributing": "المساهمة",
   "code_of_conduct": "مدونة قواعد السلوك",
-  "faq": "أسئلة متكررة",
+  "faq": "الأسئلة الشائعة",
   "versions": "الإصدارات",
-  "nightly": "ليلي",
-  "privacy_policy": "سياسة الخصوصية"
+  "privacy_policy": "سياسة الخصوصية",
+  "nightly_builds": "الإصدارات الليلية"
 }

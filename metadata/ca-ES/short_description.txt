@@ -1,1 +1,1 @@
-Feature rich event, group and time management system
+Planifica esdeveniments, gestiona tasques i pren notes en un sol calendari
